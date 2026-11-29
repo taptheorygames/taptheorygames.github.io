@@ -1,0 +1,19 @@
+:root{--accent:#e63946;--blue:#3a6fe0;--ink:#1b1b22;--muted:#5d5a52;--line:#1b1b22;--bg:#fdf3d8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+header{padding:28px 20px 8px;text-align:center}
+header a.brand{color:var(--muted);text-decoration:none;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+main{max-width:720px;margin:0 auto;padding:8px 20px 48px}
+h1{font:800 34px/1.15 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:8px 0 6px;color:var(--accent)}
+h2{font-size:20px;margin:32px 0 8px;color:var(--blue)}
+h3{font-size:16px;margin:20px 0 4px}
+p,li{font-size:16px}
+.lede{font-size:18px;color:var(--muted)}
+.card{background:#fff;border:3px solid var(--line);border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 0 var(--line)}
+.pill{display:inline-block;background:#fff;border:2px solid var(--line);border-radius:999px;padding:3px 12px;margin:3px 2px;font-size:14px;font-weight:600}
+a{color:var(--blue)}
+nav.links{text-align:center;margin:18px 0}
+nav.links a{margin:0 10px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 20px 40px;border-top:2px solid var(--line)}
+.meta{color:var(--muted);font-size:14px}

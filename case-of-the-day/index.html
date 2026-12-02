@@ -2,23 +2,268 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Case of the Day · TapTheory Games</title>
-<meta name="description" content="Case of the Day, a daily detective mystery for iPhone by TapTheory Games. One case a day, one accusation.">
-<link rel="stylesheet" href="../assets/case-of-the-day.css">
+<meta name="description" content="One mystery every day. Catch the lie before midnight. Cosy daily mysteries · No ads · Plays offline.">
+<link rel="canonical" href="https://taptheorygames.github.io/case-of-the-day/">
+<meta name="theme-color" content="#060b16">
+<meta property="og:site_name" content="TapTheory Games">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Case of the Day · TapTheory Games">
+<meta property="og:description" content="One mystery every day. Catch the lie before midnight. Cosy daily mysteries · No ads · Plays offline.">
+<meta property="og:url" content="https://taptheorygames.github.io/case-of-the-day/">
+<meta property="og:image" content="https://taptheorygames.github.io/assets/media/case-of-the-day/shot-1.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Case of the Day · TapTheory Games">
+<meta name="twitter:description" content="One mystery every day. Catch the lie before midnight. Cosy daily mysteries · No ads · Plays offline.">
+<meta name="twitter:image" content="https://taptheorygames.github.io/assets/media/case-of-the-day/shot-1.webp">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/studio.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Case of the Day",
+  "description": "A short, cosy noir detective game set in rainy harbour towns. Search the painted scene, question suspects, spot the single lie, and make your one accusation.",
+  "genre": "Daily Detective",
+  "operatingSystem": "iOS",
+  "applicationCategory": "Game",
+  "publisher": {
+    "@type": "Organization",
+    "name": "TapTheory Games",
+    "url": "https://taptheorygames.github.io"
+  },
+  "image": "https://taptheorygames.github.io/assets/media/case-of-the-day/icon.webp",
+  "url": "https://taptheorygames.github.io/case-of-the-day/"
+}
+</script>
 </head>
 <body>
-<header><a class="brand" href="../">TapTheory Games</a></header>
-<main>
-<div class="kicker">One case a day</div>
-<h1>Case of the Day</h1>
-<p class="lede">A new mystery every day. Search the scene, question the suspects, catch the lie and make your one accusation before the case closes at midnight.</p>
-<div class="card">
-<p>A short, cosy detective game for iPhone, set in the rainy harbour towns of Port Vesper and Lantern Quay. Each case takes about 10 minutes and has its own hand-painted scene and suspects. Sgt. Moss is there with hints when you are stuck.</p>
-<p>Free. No adverts, no purchases, no account. Plays offline, and your progress stays on your phone.</p>
-</div>
-<nav class="links"><a href="support/">Support</a> · <a href="privacy/">Privacy Policy</a></nav>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand-mark" href="/" aria-label="TapTheory Games home">
+      <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
+      <span class="brand-wordmark">
+        <span class="brand-title">TapTheory</span>
+        <span class="brand-sub">Games</span>
+      </span>
+    </a>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="nav-links" class="nav-links" aria-label="Primary">
+      <a href="/#live-games">Out Now</a>
+      <a href="/#in-review">Coming Next</a>
+      <a href="/#story">Our Story</a>
+      <a href="/press/">Press Kit</a>
+      <a href="/support.html">Support</a>
+      <a class="nav-cta" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+        <span>App Store</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <section class="game-hero">
+    <div class="container">
+      <a class="breadcrumb" href="/">← All TapTheory Games</a>
+      <div class="game-hero-layout">
+        <div class="game-hero-head">
+          <img class="app-icon app-icon-lg" src="/assets/media/case-of-the-day/icon.webp" alt="Case of the Day app icon" width="84" height="84">
+          <div>
+            <span class="status-tag status-upcoming">Coming Soon</span>
+            <h1 class="game-hero-title">Case of the Day</h1>
+            <p class="game-hero-lede">One mystery every day. Catch the lie before midnight.</p>
+            <div class="hero-actions" style="margin-bottom:0">
+              
+          <a class="btn btn-primary" href="/#live-games">
+            <span>Explore Games Out Now</span>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
+          </a>
+          <a class="btn btn-secondary" href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener">
+            <span>Watch Previews on YouTube</span>
+          </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-facts-strip">
+        <div class="fact-item">
+          <span>Genre</span>
+          <strong>Daily Detective</strong>
+        </div>
+        <div class="fact-item">
+          <span>Platform</span>
+          <strong>iPhone (iOS)</strong>
+        </div>
+        <div class="fact-item">
+          <span>Age Rating</span>
+          <strong>4+</strong>
+        </div>
+        <div class="fact-item">
+          <span>Status</span>
+          <strong>Coming Soon</strong>
+        </div>
+        <div class="fact-item">
+          <span>Model</span>
+          <strong>Cosy daily mysteries · No ads · Plays offline</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-section" aria-label="Game screenshots">
+    <div class="container">
+      <p class="section-kicker">Screenshots · Tap any frame to enlarge</p>
+      <div class="gallery-rail">
+        
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/case-of-the-day/shot-1.webp" data-lightbox-caption="A new rainy-harbour case every day" aria-label="Enlarge screenshot 1: A new rainy-harbour case every day">
+            <div class="gallery-frame">
+              <img src="/assets/media/case-of-the-day/shot-1.webp" alt="Case of the Day — A new rainy-harbour case every day" fetchpriority="high">
+            </div>
+            <span class="gallery-caption">A new rainy-harbour case every day</span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/case-of-the-day/shot-2.webp" data-lightbox-caption="Search hand-painted scenes for clues" aria-label="Enlarge screenshot 2: Search hand-painted scenes for clues">
+            <div class="gallery-frame">
+              <img src="/assets/media/case-of-the-day/shot-2.webp" alt="Case of the Day — Search hand-painted scenes for clues" fetchpriority="high">
+            </div>
+            <span class="gallery-caption">Search hand-painted scenes for clues</span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/case-of-the-day/shot-3.webp" data-lightbox-caption="Question every suspect closely" aria-label="Enlarge screenshot 3: Question every suspect closely">
+            <div class="gallery-frame">
+              <img src="/assets/media/case-of-the-day/shot-3.webp" alt="Case of the Day — Question every suspect closely" loading="lazy">
+            </div>
+            <span class="gallery-caption">Question every suspect closely</span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/case-of-the-day/shot-4.webp" data-lightbox-caption="Catch the lie and make your accusation" aria-label="Enlarge screenshot 4: Catch the lie and make your accusation">
+            <div class="gallery-frame">
+              <img src="/assets/media/case-of-the-day/shot-4.webp" alt="Case of the Day — Catch the lie and make your accusation" loading="lazy">
+            </div>
+            <span class="gallery-caption">Catch the lie and make your accusation</span>
+          </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container detail-grid">
+      <div class="detail-prose">
+        <h2>About Case of the Day</h2>
+        <p>A fresh detective mystery every single day, set along the rainy cobbles of Port Vesper and Lantern Quay. Each case takes around ten minutes and features its own hand-painted crime scene and cast of suspects.</p><p>Search the room for clues, compare every alibi word for word, ask Sgt. Moss for a nudge if needed, and commit to your single accusation before the case closes at midnight.</p>
+        <h2 style="margin-top:34px">Highlights</h2>
+        <ul class="highlight-list">
+          <li>Bite-sized 10-minute detective mysteries with hand-painted scenes</li><li>Question colourful suspects in Port Vesper and Lantern Quay</li><li>Catch the contradiction and make one decisive accusation</li><li>Gentle hints from Sgt. Moss, zero ads, and offline ready</li>
+        </ul>
+      </div>
+
+      <aside class="fair-deal-panel" aria-label="Fair deal and support links">
+        <h2>The Fair Deal</h2>
+        <div class="pill-row"><span class="pill">10-minute cases</span><span class="pill">Painted scenes</span><span class="pill">No ads</span><span class="pill">No accounts</span><span class="pill">Plays offline</span></div>
+        <p>No adverts, no accounts, and completely playable offline — progress stays privately on your phone.</p>
+        
+        <div class="panel-links">
+          <a href="/case-of-the-day/support/"><span>Game Support &amp; FAQ</span><span>→</span></a>
+          <a href="/case-of-the-day/privacy/"><span>Privacy Policy</span><span>→</span></a>
+          <a href="mailto:taptheorygames@gmail.com?subject=Case of the Day Support"><span>Email taptheorygames@gmail.com</span><span>→</span></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section-tight section-band">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:28px">
+        <div>
+          <p class="section-kicker">More from TapTheory</p>
+          <h2 class="section-title" style="font-size:clamp(24px,3vw,32px)">Keep exploring the studio</h2>
+        </div>
+        <a class="btn btn-ghost" href="/">View all games →</a>
+      </div>
+      <div class="workshop-grid">
+        
+          <a class="workshop-card" href="/lighthouse-keeper/">
+            <div class="workshop-top">
+              <img class="app-icon app-icon-sm" src="/assets/media/lighthouse-keeper/icon.webp" alt="Lighthouse Keeper: Mystery icon" width="48" height="48" loading="lazy">
+              <div>
+                <span class="status-tag status-live">Out Now · iPhone</span>
+                <h3 style="margin-top:6px">Lighthouse Keeper: Mystery</h3>
+              </div>
+            </div>
+            <p class="workshop-copy">Turn the mirrors. Guide the light. Mend a forgotten island.</p>
+            <div class="workshop-foot">
+              <span>Calm Puzzle · Story</span>
+              <span class="review-more">Explore →</span>
+            </div>
+          </a>
+          <a class="workshop-card" href="/runefall/">
+            <div class="workshop-top">
+              <img class="app-icon app-icon-sm" src="/assets/media/runefall/icon.webp" alt="Runefall icon" width="48" height="48" loading="lazy">
+              <div>
+                <span class="status-tag status-live">Out Now · iPhone</span>
+                <h3 style="margin-top:6px">Runefall</h3>
+              </div>
+            </div>
+            <p class="workshop-copy">Topple standing stones. Wake the runes.</p>
+            <div class="workshop-foot">
+              <span>Calm Puzzle</span>
+              <span class="review-more">Explore →</span>
+            </div>
+          </a>
+          <a class="workshop-card" href="/one-job/">
+            <div class="workshop-top">
+              <img class="app-icon app-icon-sm" src="/assets/media/one-job/icon.webp" alt="One Job: Strict Teacher icon" width="48" height="48" loading="lazy">
+              <div>
+                <span class="status-tag status-live">Out Now · iPhone</span>
+                <h3 style="margin-top:6px">One Job: Strict Teacher</h3>
+              </div>
+            </div>
+            <p class="workshop-copy">One instruction at a time. Do exactly what Teacher says. Nothing more.</p>
+            <div class="workshop-foot">
+              <span>Rage &amp; Arcade</span>
+              <span class="review-more">Explore →</span>
+            </div>
+          </a>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>© 2026 TapTheory Games · <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a></footer>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <a class="brand-mark" href="/" aria-label="TapTheory Games home">
+        <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
+        <span class="brand-wordmark">
+          <span class="brand-title">TapTheory</span>
+          <span class="brand-sub">Small games. Big ideas.</span>
+        </span>
+      </a>
+      <div class="footer-links" aria-label="Footer navigation">
+        <a href="/#live-games">Out Now</a>
+        <a href="/#in-review">In Review</a>
+        <a href="/#workshop">Workshop</a>
+        <a href="/#story">Our Story</a>
+        <a href="/press/">Press Kit</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.tiktok.com/@showmesomewhereclips" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 TapTheory Games · Independent studio in Abu Dhabi.</span>
+      <span>Contact: <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/studio.js" defer></script>
 </body>
 </html>

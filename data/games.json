@@ -162,7 +162,7 @@
         "Daily Stone free",
         "Plays offline"
       ],
-      "fairDealNote": "Chapter I and the Daily Stone are free. One optional purchase unlocks all 200 islands and Trials forever. No accounts, no tracking, and fully playable offline.",
+      "fairDealNote": "Chapter I and the Daily Stone are free. One optional purchase unlocks all 200 islands and Trials forever — no accounts required, and fully playable offline.",
       "privacyPath": "/runefall/privacy/",
       "supportPath": "/runefall/support/",
       "icon": "/assets/media/runefall/icon.webp",
@@ -235,7 +235,7 @@
         "Shareable notes home",
         "Plays offline"
       ],
-      "fairDealNote": "Levels 1–15 are free to play. One optional purchase unlocks all 110 levels permanently. No accounts, no tracking, and completely playable offline.",
+      "fairDealNote": "Levels 1–15 are free to play. One optional purchase unlocks all 110 levels permanently — no accounts required, and completely playable offline.",
       "privacyPath": "/one-job/privacy/",
       "supportPath": "/one-job/support/",
       "icon": "/assets/media/one-job/icon.webp",
@@ -848,7 +848,7 @@
         "Calm, glowing deep-sea physics with a press-GO payoff",
         "100 puzzles across ten zones, each with its own look and sound",
         "Three stars per level: reach the clam, light every anemone, solve at par",
-        "No timers, no ads and completely offline"
+        "Zero timers and completely offline"
       ],
       "pills": [
         "First 10 levels free",

@@ -596,7 +596,7 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
           <div class="promise-cell">
             <span class="promise-num">01</span>
             <h3>Free to start</h3>
-            <p>Download and try every game right away with clear, straightforward options — never sneaky subscriptions or surprise traps.</p>
+            <p>Download and try our games right away with clear, honest options — no accounts or hoops to jump through.</p>
           </div>
           <div class="promise-cell">
             <span class="promise-num">02</span>

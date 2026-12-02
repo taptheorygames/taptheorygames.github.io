@@ -1,0 +1,40 @@
+name: Sync App Store Releases
+
+on:
+  schedule:
+    # Runs daily at 06:00 UTC (10:00 AM Dubai time)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install image & QR dependencies
+        run: python -m pip install --quiet pillow qrcode
+
+      - name: Sync live App Store games & rebuild site
+        run: python3 scripts/sync_appstore.py
+
+      - name: Commit and publish if new games went live
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "TapTheory Bot"
+            git config user.email "taptheorygames@gmail.com"
+            git add -A
+            git commit -m "Auto-sync: update website with newly released App Store games"
+            git push
+          else
+            echo "No changes to commit."
+          fi

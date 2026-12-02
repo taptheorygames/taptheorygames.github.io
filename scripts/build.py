@@ -214,10 +214,11 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
     pipeline = [g for g in games if g["status"] == "pipeline"]
     public_games = live + pipeline
 
-    # Hero interactive stage slides with real looping gameplay videos
+    # Hero interactive stage slides with real looping gameplay videos (up to 3 featured)
+    hero_live = [g for g in live if g.get("featured")][:3] or live[:3]
     stage_slides = []
     stage_tabs = []
-    for idx, g in enumerate(live):
+    for idx, g in enumerate(hero_live):
         active_cls = " is-active" if idx == 0 else ""
         poster = g["screenshots"][0]["src"]
         vid = g.get("video")
@@ -352,18 +353,32 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
         g_qr = (
             f'<button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="{e(g["qrCode"])}" data-qr-title="{e(g["title"])}">'
             f'{QR_SVG}<span>QR</span></button>'
+            if g.get("qrCode")
+            else ""
         )
-        twin_cards.append(f"""
-        <article class="live-card reveal" data-categories="{e(g_cats)}">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="{e(g['screenshots'][0]['src'])}" alt="{e(g['screenshots'][0]['caption'])}" loading="lazy">
+        shots = g.get("screenshots", [])
+        left_shot = shots[0] if len(shots) > 0 else {"src": g["icon"], "caption": g["title"]}
+        mid_shot = shots[1] if len(shots) > 1 else left_shot
+        right_shot = shots[2] if len(shots) > 2 else mid_shot
+        if g.get("video"):
+            center_media = f"""
             <div class="live-card-video-frame">
-              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="{e(g['screenshots'][1]['src'])}" aria-label="{e(g['title'])} gameplay clip">
+              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="{e(mid_shot['src'])}" aria-label="{e(g['title'])} gameplay clip">
                 <source src="{e(g['video'])}" type="video/mp4">
               </video>
               <span class="video-badge">Gameplay</span>
-            </div>
-            <img class="phone-shot" src="{e(g['screenshots'][2]['src'])}" alt="{e(g['screenshots'][2]['caption'])}" loading="lazy">
+            </div>"""
+        else:
+            center_media = f"""
+            <div class="live-card-video-frame">
+              <img src="{e(mid_shot['src'])}" alt="{e(mid_shot['caption'])}" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+            </div>"""
+        twin_cards.append(f"""
+        <article class="live-card reveal" data-categories="{e(g_cats)}">
+          <div class="live-card-visual">
+            <img class="phone-shot" src="{e(left_shot['src'])}" alt="{e(left_shot['caption'])}" loading="lazy">
+            {center_media}
+            <img class="phone-shot" src="{e(right_shot['src'])}" alt="{e(right_shot['caption'])}" loading="lazy">
           </div>
           <div class="live-card-content">
             <div class="flagship-title-row">

@@ -54,13 +54,20 @@
       "shortTitle": "Lighthouse Keeper",
       "tagline": "Turn the mirrors. Guide the light. Mend a forgotten island.",
       "status": "live",
-      "categories": ["puzzles", "mystery"],
+      "categories": [
+        "puzzles",
+        "mystery"
+      ],
       "categoryLabel": "Calm Puzzle · Story",
       "appStoreId": "6834683093",
       "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "Free to start · Chapters 1–3 & Night Watch free",
-      "craftStats": ["98 solver-checked puzzles", "10 chapters", "Daily Night Watch"],
+      "craftStats": [
+        "98 solver-checked puzzles",
+        "10 chapters",
+        "Daily Night Watch"
+      ],
       "accent": "#f0be5b",
       "featured": true,
       "summary": "The great lamp on Kestrel Rock has been dark for eleven winters. Turn the mirrors, split beams through coloured prisms, restore a painted coastal island, and uncover the letters the old keeper left behind.",
@@ -90,12 +97,30 @@
       "video": "/assets/media/lighthouse-keeper/preview.mp4",
       "qrCode": "/assets/media/lighthouse-keeper/qr.svg",
       "screenshots": [
-        { "src": "/assets/media/lighthouse-keeper/shot-1.webp", "caption": "Kestrel Rock at dusk" },
-        { "src": "/assets/media/lighthouse-keeper/shot-2.webp", "caption": "Turn mirrors to guide the beam" },
-        { "src": "/assets/media/lighthouse-keeper/shot-3.webp", "caption": "Split light through prisms and glass" },
-        { "src": "/assets/media/lighthouse-keeper/shot-4.webp", "caption": "Uncover letters left in the tower" },
-        { "src": "/assets/media/lighthouse-keeper/shot-5.webp", "caption": "Navigate fog, tides, and lock gates" },
-        { "src": "/assets/media/lighthouse-keeper/shot-6.webp", "caption": "Watch the painted island come back to life" }
+        {
+          "src": "/assets/media/lighthouse-keeper/shot-1.webp",
+          "caption": "Kestrel Rock at dusk"
+        },
+        {
+          "src": "/assets/media/lighthouse-keeper/shot-2.webp",
+          "caption": "Turn mirrors to guide the beam"
+        },
+        {
+          "src": "/assets/media/lighthouse-keeper/shot-3.webp",
+          "caption": "Split light through prisms and glass"
+        },
+        {
+          "src": "/assets/media/lighthouse-keeper/shot-4.webp",
+          "caption": "Uncover letters left in the tower"
+        },
+        {
+          "src": "/assets/media/lighthouse-keeper/shot-5.webp",
+          "caption": "Navigate fog, tides, and lock gates"
+        },
+        {
+          "src": "/assets/media/lighthouse-keeper/shot-6.webp",
+          "caption": "Watch the painted island come back to life"
+        }
       ]
     },
     {
@@ -104,13 +129,19 @@
       "shortTitle": "Runefall",
       "tagline": "Topple standing stones. Wake the runes.",
       "status": "live",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Calm Puzzle",
       "appStoreId": "6838557057",
       "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "Free to start · Chapter I & Daily Stone free",
-      "craftStats": ["200 floating islands", "20 chapters", "Daily Stone"],
+      "craftStats": [
+        "200 floating islands",
+        "20 chapters",
+        "Daily Stone"
+      ],
       "accent": "#d9a554",
       "featured": true,
       "summary": "A stone falls exactly as far as it is tall, knocking over everything it lands on. Line up a single push to trigger a glowing chain reaction across 200 floating islands.",
@@ -139,12 +170,30 @@
       "video": "/assets/media/runefall/preview.mp4",
       "qrCode": "/assets/media/runefall/qr.svg",
       "screenshots": [
-        { "src": "/assets/media/runefall/shot-1.webp", "caption": "One push starts the chain" },
-        { "src": "/assets/media/runefall/shot-2.webp", "caption": "Ignite every rune across the island" },
-        { "src": "/assets/media/runefall/shot-3.webp", "caption": "Master rollstones and basalt blocks" },
-        { "src": "/assets/media/runefall/shot-4.webp", "caption": "Leap gaps with skystones" },
-        { "src": "/assets/media/runefall/shot-5.webp", "caption": "Clean par clears and chain scores" },
-        { "src": "/assets/media/runefall/shot-6.webp", "caption": "20 chapters of floating islands" }
+        {
+          "src": "/assets/media/runefall/shot-1.webp",
+          "caption": "One push starts the chain"
+        },
+        {
+          "src": "/assets/media/runefall/shot-2.webp",
+          "caption": "Ignite every rune across the island"
+        },
+        {
+          "src": "/assets/media/runefall/shot-3.webp",
+          "caption": "Master rollstones and basalt blocks"
+        },
+        {
+          "src": "/assets/media/runefall/shot-4.webp",
+          "caption": "Leap gaps with skystones"
+        },
+        {
+          "src": "/assets/media/runefall/shot-5.webp",
+          "caption": "Clean par clears and chain scores"
+        },
+        {
+          "src": "/assets/media/runefall/shot-6.webp",
+          "caption": "20 chapters of floating islands"
+        }
       ]
     },
     {
@@ -153,13 +202,19 @@
       "shortTitle": "One Job",
       "tagline": "One instruction at a time. Do exactly what Teacher says. Nothing more.",
       "status": "live",
-      "categories": ["rage"],
+      "categories": [
+        "rage"
+      ],
       "categoryLabel": "Rage & Arcade",
       "appStoreId": "6840025324",
       "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "Free to start · Levels 1–15 free",
-      "craftStats": ["110 classroom levels", "Instant retries", "Shareable notes home"],
+      "craftStats": [
+        "110 classroom levels",
+        "Instant retries",
+        "Shareable notes home"
+      ],
       "accent": "#e06452",
       "featured": true,
       "summary": "\"Tap the green button.\" Easy. \"Now do nothing.\" Harder than it sounds. Then the lying Substitute arrives, the Principal hijacks the speakers, and Dylan heckles from the back row.",
@@ -188,12 +243,30 @@
       "video": "/assets/media/one-job/preview.mp4",
       "qrCode": "/assets/media/one-job/qr.svg",
       "screenshots": [
-        { "src": "/assets/media/one-job/shot-1.webp", "caption": "Watch out when the Substitute walks in" },
-        { "src": "/assets/media/one-job/shot-2.webp", "caption": "One mistake and class starts over" },
-        { "src": "/assets/media/one-job/shot-3.webp", "caption": "Shareable notes sent home by Teacher" },
-        { "src": "/assets/media/one-job/shot-4.webp", "caption": "The Principal overrules everything" },
-        { "src": "/assets/media/one-job/shot-5.webp", "caption": "Ignore Dylan's terrible advice" },
-        { "src": "/assets/media/one-job/shot-6.webp", "caption": "Earn top marks across 110 levels" }
+        {
+          "src": "/assets/media/one-job/shot-1.webp",
+          "caption": "Watch out when the Substitute walks in"
+        },
+        {
+          "src": "/assets/media/one-job/shot-2.webp",
+          "caption": "One mistake and class starts over"
+        },
+        {
+          "src": "/assets/media/one-job/shot-3.webp",
+          "caption": "Shareable notes sent home by Teacher"
+        },
+        {
+          "src": "/assets/media/one-job/shot-4.webp",
+          "caption": "The Principal overrules everything"
+        },
+        {
+          "src": "/assets/media/one-job/shot-5.webp",
+          "caption": "Ignore Dylan's terrible advice"
+        },
+        {
+          "src": "/assets/media/one-job/shot-6.webp",
+          "caption": "Earn top marks across 110 levels"
+        }
       ]
     },
     {
@@ -202,12 +275,18 @@
       "shortTitle": "Little Pink Dragon",
       "tagline": "A gentle, magical bubble adventure for little hands, made to be played together.",
       "status": "pipeline",
-      "categories": ["kids"],
+      "categories": [
+        "kids"
+      ],
       "categoryLabel": "For Kids 3+",
       "releaseDate": "In the Pipeline",
       "ageRating": "4+ (Kids)",
       "priceSummary": "World 1 free · Parent-gated unlock · No ads",
-      "craftStats": ["20 enchanted worlds", "140 gentle scenes", "Zero losing"],
+      "craftStats": [
+        "20 enchanted worlds",
+        "140 gentle scenes",
+        "Zero losing"
+      ],
       "accent": "#f08db4",
       "summary": "Join the Little Pink Dragon through 20 enchanted worlds and 140 warm scenes where every tap sparkles and there is never a way to lose.",
       "storyParagraphs": [
@@ -233,10 +312,22 @@
       "supportPath": "/little-pink-dragon/support/",
       "icon": "/assets/media/little-pink-dragon/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/little-pink-dragon/shot-1.webp", "caption": "Meet the Little Pink Dragon" },
-        { "src": "/assets/media/little-pink-dragon/shot-2.webp", "caption": "Pop sparkling bubbles in sunlit gardens" },
-        { "src": "/assets/media/little-pink-dragon/shot-3.webp", "caption": "Explore 20 bright, magical worlds" },
-        { "src": "/assets/media/little-pink-dragon/shot-4.webp", "caption": "Every scene ends in a celebration" }
+        {
+          "src": "/assets/media/little-pink-dragon/shot-1.webp",
+          "caption": "Meet the Little Pink Dragon"
+        },
+        {
+          "src": "/assets/media/little-pink-dragon/shot-2.webp",
+          "caption": "Pop sparkling bubbles in sunlit gardens"
+        },
+        {
+          "src": "/assets/media/little-pink-dragon/shot-3.webp",
+          "caption": "Explore 20 bright, magical worlds"
+        },
+        {
+          "src": "/assets/media/little-pink-dragon/shot-4.webp",
+          "caption": "Every scene ends in a celebration"
+        }
       ]
     },
     {
@@ -245,12 +336,18 @@
       "shortTitle": "Escape the Manor",
       "tagline": "23 hand-painted rooms, hidden family letters, and quiet mysteries behind every lock.",
       "status": "pipeline",
-      "categories": ["mystery"],
+      "categories": [
+        "mystery"
+      ],
       "categoryLabel": "Story & Mystery",
       "releaseDate": "In the Pipeline",
       "ageRating": "4+",
       "priceSummary": "First 3 rooms free · Optional full-manor unlock",
-      "craftStats": ["23 painted rooms", "Hidden coin hunt", "Cosy family mystery"],
+      "craftStats": [
+        "23 painted rooms",
+        "Hidden coin hunt",
+        "Cosy family mystery"
+      ],
       "accent": "#d9ad5e",
       "summary": "A cosy chapter-based room-escape adventure through 23 richly painted rooms — uncover heirloom contraptions, collect hidden coins, and unlock Eleanor's Letter Room.",
       "storyParagraphs": [
@@ -275,10 +372,22 @@
       "supportPath": "/escape-the-manor/support.html",
       "icon": "/assets/media/escape-the-manor/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/escape-the-manor/shot-1.webp", "caption": "Welcome to the Manor" },
-        { "src": "/assets/media/escape-the-manor/shot-2.webp", "caption": "Inspect clues inside the Study" },
-        { "src": "/assets/media/escape-the-manor/shot-3.webp", "caption": "Chart secrets in the Map Room" },
-        { "src": "/assets/media/escape-the-manor/shot-4.webp", "caption": "Unlock the Heart of the Manor" }
+        {
+          "src": "/assets/media/escape-the-manor/shot-1.webp",
+          "caption": "Welcome to the Manor"
+        },
+        {
+          "src": "/assets/media/escape-the-manor/shot-2.webp",
+          "caption": "Inspect clues inside the Study"
+        },
+        {
+          "src": "/assets/media/escape-the-manor/shot-3.webp",
+          "caption": "Chart secrets in the Map Room"
+        },
+        {
+          "src": "/assets/media/escape-the-manor/shot-4.webp",
+          "caption": "Unlock the Heart of the Manor"
+        }
       ]
     },
     {
@@ -287,12 +396,18 @@
       "shortTitle": "Tapnetic",
       "tagline": "Tap a magnet. Everything in line moves.",
       "status": "pipeline",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "In the Pipeline",
       "ageRating": "4+",
       "priceSummary": "Chapters 1–2 & Daily Puzzle free",
-      "craftStats": ["Chain-reaction logic", "Daily Puzzle", "Endless Free Play"],
+      "craftStats": [
+        "Chain-reaction logic",
+        "Daily Puzzle",
+        "Endless Free Play"
+      ],
       "accent": "#5ca7f2",
       "summary": "Red magnets pull every loose piece in their row and column; blue magnets shove them away. Then live magnets begin triggering each other in crisp chain reactions.",
       "storyParagraphs": [
@@ -317,10 +432,22 @@
       "supportPath": "/tapnetic/support/",
       "icon": "/assets/media/tapnetic/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/tapnetic/shot-1.webp", "caption": "Clean magnetic boards with tactile feedback" },
-        { "src": "/assets/media/tapnetic/shot-2.webp", "caption": "Trigger live-magnet chain reactions" },
-        { "src": "/assets/media/tapnetic/shot-3.webp", "caption": "Portals and layered polarity challenges" },
-        { "src": "/assets/media/tapnetic/shot-4.webp", "caption": "A fresh Daily Puzzle every day" }
+        {
+          "src": "/assets/media/tapnetic/shot-1.webp",
+          "caption": "Clean magnetic boards with tactile feedback"
+        },
+        {
+          "src": "/assets/media/tapnetic/shot-2.webp",
+          "caption": "Trigger live-magnet chain reactions"
+        },
+        {
+          "src": "/assets/media/tapnetic/shot-3.webp",
+          "caption": "Portals and layered polarity challenges"
+        },
+        {
+          "src": "/assets/media/tapnetic/shot-4.webp",
+          "caption": "A fresh Daily Puzzle every day"
+        }
       ]
     },
     {
@@ -329,7 +456,9 @@
       "shortTitle": "Fallwise",
       "tagline": "Everything falls. You decide which way.",
       "status": "hidden",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Physics Puzzle",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -347,16 +476,33 @@
         "Daily Drop puzzle plus the open Tinker Table sandbox included free",
         "Solution replay hints, instant undo, and offline play"
       ],
-      "pills": ["Chapter 1 free", "200 puzzles", "Daily Drop free", "Plays offline"],
+      "pills": [
+        "Chapter 1 free",
+        "200 puzzles",
+        "Daily Drop free",
+        "Plays offline"
+      ],
       "fairDealNote": "Chapter 1 (10 rooms), the Daily Drop, and the Tinker Table are free. One optional purchase unlocks Chapters 2–20 forever.",
       "privacyPath": "/fallwise/privacy/",
       "supportPath": "/fallwise/support/",
       "icon": "/assets/media/fallwise/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/fallwise/shot-1.webp", "caption": "Every object obeys its own gravity" },
-        { "src": "/assets/media/fallwise/shot-2.webp", "caption": "Swipe in any of eight directions" },
-        { "src": "/assets/media/fallwise/shot-3.webp", "caption": "Set off tumbling physics chains" },
-        { "src": "/assets/media/fallwise/shot-4.webp", "caption": "Clockwork chapters and intricate rooms" }
+        {
+          "src": "/assets/media/fallwise/shot-1.webp",
+          "caption": "Every object obeys its own gravity"
+        },
+        {
+          "src": "/assets/media/fallwise/shot-2.webp",
+          "caption": "Swipe in any of eight directions"
+        },
+        {
+          "src": "/assets/media/fallwise/shot-3.webp",
+          "caption": "Set off tumbling physics chains"
+        },
+        {
+          "src": "/assets/media/fallwise/shot-4.webp",
+          "caption": "Clockwork chapters and intricate rooms"
+        }
       ]
     },
     {
@@ -365,7 +511,9 @@
       "shortTitle": "Foldwright",
       "tagline": "Turn the garden. Let the golden medallion fall home.",
       "status": "hidden",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -383,16 +531,33 @@
         "Original koto-and-flute ambient score tailored to each chapter",
         "Daily Jewel puzzle and Encore mode with zero timers"
       ],
-      "pills": ["First 3 gardens free", "Daily Jewel free", "100 puzzles", "Plays offline"],
+      "pills": [
+        "First 3 gardens free",
+        "Daily Jewel free",
+        "100 puzzles",
+        "Plays offline"
+      ],
       "fairDealNote": "The first three gardens and Daily Jewel are free. One optional purchase opens all ten gardens and the Encore forever.",
       "privacyPath": "/foldwright/privacy/",
       "supportPath": "/foldwright/support/",
       "icon": "/assets/media/foldwright/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/foldwright/shot-1.webp", "caption": "Rotate through shimmering mirror portals" },
-        { "src": "/assets/media/foldwright/shot-2.webp", "caption": "Unfold paper bridges to guide the fall" },
-        { "src": "/assets/media/foldwright/shot-3.webp", "caption": "Copper magnets and brass shutters" },
-        { "src": "/assets/media/foldwright/shot-4.webp", "caption": "Ten handcrafted jewel gardens to master" }
+        {
+          "src": "/assets/media/foldwright/shot-1.webp",
+          "caption": "Rotate through shimmering mirror portals"
+        },
+        {
+          "src": "/assets/media/foldwright/shot-2.webp",
+          "caption": "Unfold paper bridges to guide the fall"
+        },
+        {
+          "src": "/assets/media/foldwright/shot-3.webp",
+          "caption": "Copper magnets and brass shutters"
+        },
+        {
+          "src": "/assets/media/foldwright/shot-4.webp",
+          "caption": "Ten handcrafted jewel gardens to master"
+        }
       ]
     },
     {
@@ -401,7 +566,9 @@
       "shortTitle": "Over Easy",
       "tagline": "One egg. One kitchen. 1,000 metres. Zero mercy.",
       "status": "hidden",
-      "categories": ["rage"],
+      "categories": [
+        "rage"
+      ],
       "categoryLabel": "Rage & Arcade",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -418,16 +585,32 @@
         "Deadpan narration by Sir Alistair Crumb on every dramatic tumble",
         "Instant restarts, fair physics, and offline play"
       ],
-      "pills": ["First 25m free", "1,000m tower", "Offline play"],
+      "pills": [
+        "First 25m free",
+        "1,000m tower",
+        "Offline play"
+      ],
       "fairDealNote": "The first 25 metres are free. One optional purchase unlocks the entire 1,000m tower forever.",
       "privacyPath": "/over-easy/privacy/",
       "supportPath": "/over-easy/support/",
       "icon": "/assets/media/over-easy/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/over-easy/shot-1.webp", "caption": "Climb 1,000 metres out of the kitchen" },
-        { "src": "/assets/media/over-easy/shot-2.webp", "caption": "Precision fling-and-tuck physics" },
-        { "src": "/assets/media/over-easy/shot-3.webp", "caption": "Sponges, butter, honey, and sneaky glass" },
-        { "src": "/assets/media/over-easy/shot-4.webp", "caption": "One slip means a long way down" }
+        {
+          "src": "/assets/media/over-easy/shot-1.webp",
+          "caption": "Climb 1,000 metres out of the kitchen"
+        },
+        {
+          "src": "/assets/media/over-easy/shot-2.webp",
+          "caption": "Precision fling-and-tuck physics"
+        },
+        {
+          "src": "/assets/media/over-easy/shot-3.webp",
+          "caption": "Sponges, butter, honey, and sneaky glass"
+        },
+        {
+          "src": "/assets/media/over-easy/shot-4.webp",
+          "caption": "One slip means a long way down"
+        }
       ]
     },
     {
@@ -436,7 +619,9 @@
       "shortTitle": "Trust Issues",
       "tagline": "1,000 rooms that lie to you.",
       "status": "hidden",
-      "categories": ["rage"],
+      "categories": [
+        "rage"
+      ],
       "categoryLabel": "Rage & Arcade",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -453,16 +638,32 @@
         "Commentary from PATCH, your suspiciously cheerful UX assistant",
         "200 rooms free to start and completely offline"
       ],
-      "pills": ["Rooms 1–200 free", "1,000 rooms", "Offline play"],
+      "pills": [
+        "Rooms 1–200 free",
+        "1,000 rooms",
+        "Offline play"
+      ],
       "fairDealNote": "Rooms 1–200 are free. One optional purchase unlocks all 1,000 rooms permanently.",
       "privacyPath": "/trust-issues/privacy/",
       "supportPath": "/trust-issues/support/",
       "icon": "/assets/media/trust-issues/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/trust-issues/shot-1.webp", "caption": "Nothing in this maze plays fair" },
-        { "src": "/assets/media/trust-issues/shot-2.webp", "caption": "PATCH is here to 'help'" },
-        { "src": "/assets/media/trust-issues/shot-3.webp", "caption": "Question every wall and arrow" },
-        { "src": "/assets/media/trust-issues/shot-4.webp", "caption": "1,000 handcrafted troll rooms" }
+        {
+          "src": "/assets/media/trust-issues/shot-1.webp",
+          "caption": "Nothing in this maze plays fair"
+        },
+        {
+          "src": "/assets/media/trust-issues/shot-2.webp",
+          "caption": "PATCH is here to 'help'"
+        },
+        {
+          "src": "/assets/media/trust-issues/shot-3.webp",
+          "caption": "Question every wall and arrow"
+        },
+        {
+          "src": "/assets/media/trust-issues/shot-4.webp",
+          "caption": "1,000 handcrafted troll rooms"
+        }
       ]
     },
     {
@@ -471,7 +672,9 @@
       "shortTitle": "Don't Lift",
       "tagline": "One thumb. One rule. Never lift.",
       "status": "hidden",
-      "categories": ["rage"],
+      "categories": [
+        "rage"
+      ],
       "categoryLabel": "Rage & Arcade",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -488,16 +691,32 @@
         "Free Daily Gauntlet to test your composure against fresh corridors",
         "Instant retries and completely playable offline"
       ],
-      "pills": ["Trials 1–150 free", "Daily Gauntlet free", "Offline play"],
+      "pills": [
+        "Trials 1–150 free",
+        "Daily Gauntlet free",
+        "Offline play"
+      ],
       "fairDealNote": "Trials 1–150 and the Daily Gauntlet are free. One optional purchase unlocks all 1,000 trials permanently.",
       "privacyPath": "/dont-lift/privacy/",
       "supportPath": "/dont-lift/support/",
       "icon": "/assets/media/dont-lift/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/dont-lift/shot-1.webp", "caption": "Hold the brass pad and don't flinch" },
-        { "src": "/assets/media/dont-lift/shot-2.webp", "caption": "Thread saws and tight corridors" },
-        { "src": "/assets/media/dont-lift/shot-3.webp", "caption": "Dr. Marlow tests your focus" },
-        { "src": "/assets/media/dont-lift/shot-4.webp", "caption": "1,000 trials plus the Daily Gauntlet" }
+        {
+          "src": "/assets/media/dont-lift/shot-1.webp",
+          "caption": "Hold the brass pad and don't flinch"
+        },
+        {
+          "src": "/assets/media/dont-lift/shot-2.webp",
+          "caption": "Thread saws and tight corridors"
+        },
+        {
+          "src": "/assets/media/dont-lift/shot-3.webp",
+          "caption": "Dr. Marlow tests your focus"
+        },
+        {
+          "src": "/assets/media/dont-lift/shot-4.webp",
+          "caption": "1,000 trials plus the Daily Gauntlet"
+        }
       ]
     },
     {
@@ -506,7 +725,9 @@
       "shortTitle": "Stillwell",
       "tagline": "Shape the water. Guide the beads home.",
       "status": "hidden",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Physics Puzzle",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -523,16 +744,32 @@
         "Oil slicks, thermal currents, wax rims, opal prisms, and twin-locks",
         "Serene offline play with zero timers"
       ],
-      "pills": ["First 10 levels free", "125 puzzles", "Offline play"],
+      "pills": [
+        "First 10 levels free",
+        "125 puzzles",
+        "Offline play"
+      ],
       "fairDealNote": "The first 10 levels are free. One optional purchase unlocks all 125 puzzles permanently.",
       "privacyPath": "/stillwell/privacy/",
       "supportPath": "/stillwell/support/",
       "icon": "/assets/media/stillwell/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/stillwell/shot-1.webp", "caption": "Stillwell glass-dish fluid physics" },
-        { "src": "/assets/media/stillwell/shot-2.webp", "caption": "Raise a Dome or pull a Dip" },
-        { "src": "/assets/media/stillwell/shot-3.webp", "caption": "Steer around annealed glass walls" },
-        { "src": "/assets/media/stillwell/shot-4.webp", "caption": "Opal prisms and luminous wells" }
+        {
+          "src": "/assets/media/stillwell/shot-1.webp",
+          "caption": "Stillwell glass-dish fluid physics"
+        },
+        {
+          "src": "/assets/media/stillwell/shot-2.webp",
+          "caption": "Raise a Dome or pull a Dip"
+        },
+        {
+          "src": "/assets/media/stillwell/shot-3.webp",
+          "caption": "Steer around annealed glass walls"
+        },
+        {
+          "src": "/assets/media/stillwell/shot-4.webp",
+          "caption": "Opal prisms and luminous wells"
+        }
       ]
     },
     {
@@ -541,7 +778,9 @@
       "shortTitle": "Moonlock",
       "tagline": "Three vessels. One tide. Never the same direction.",
       "status": "hidden",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -558,51 +797,85 @@
         "Sluice gates, anchor beds, paired tunnels, and pressure doors",
         "8 expert Tide Trials and a fresh Daily Tide every day"
       ],
-      "pills": ["Chapter 1 free", "Daily Tide", "Offline play"],
+      "pills": [
+        "Chapter 1 free",
+        "Daily Tide",
+        "Offline play"
+      ],
       "fairDealNote": "Chapter 1 is free. One optional purchase unlocks the full observatory and Tide Trials forever.",
       "privacyPath": "/moonlock/privacy/",
       "supportPath": "/moonlock/support/",
       "icon": "/assets/media/moonlock/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/moonlock/shot-1.webp", "caption": "The flooded observatory" },
-        { "src": "/assets/media/moonlock/shot-2.webp", "caption": "Sun, Moon, and Star shift together" },
-        { "src": "/assets/media/moonlock/shot-3.webp", "caption": "Unlock sluices and stone channels" },
-        { "src": "/assets/media/moonlock/shot-4.webp", "caption": "Five hand-painted tidal chapters" }
+        {
+          "src": "/assets/media/moonlock/shot-1.webp",
+          "caption": "The flooded observatory"
+        },
+        {
+          "src": "/assets/media/moonlock/shot-2.webp",
+          "caption": "Sun, Moon, and Star shift together"
+        },
+        {
+          "src": "/assets/media/moonlock/shot-3.webp",
+          "caption": "Unlock sluices and stone channels"
+        },
+        {
+          "src": "/assets/media/moonlock/shot-4.webp",
+          "caption": "Five hand-painted tidal chapters"
+        }
       ]
     },
     {
-      "slug": "tensionworks",
-      "title": "Tensionworks",
-      "shortTitle": "Tensionworks",
-      "tagline": "Stretch a wire. Let it go. Ring every chime.",
+      "slug": "glowtide",
+      "title": "Glowtide",
+      "shortTitle": "Glowtide",
+      "tagline": "Place the parts. Press GO. Guide the pearl home.",
       "status": "hidden",
-      "categories": ["puzzles"],
-      "categoryLabel": "Clockwork Physics",
+      "categories": [
+        "puzzles"
+      ],
+      "categoryLabel": "Deep-Sea Physics Puzzle",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
       "priceSummary": "First 10 levels free · 100 puzzles",
-      "accent": "#5fc98c",
-      "summary": "Wire up brass orbs and pins, press Release, and watch your clockwork contraption fling, tumble, and catapult until every emerald chime rings.",
+      "accent": "#5ff2ff",
+      "summary": "Drag coral ramps, current jets, bubble lifts and pufferfish onto glowing rings, press GO and guide a glowing pearl into its clam across 100 deep-sea puzzles.",
       "storyParagraphs": [
-        "Drag a wire from a brass orb to a pin, press Release, and watch your clockwork machine spring to life: orbs fling, dominoes tumble, levers catapult, and pendulums swing until every green chime rings.",
-        "100 physics puzzles across five workshops introduce continuous tethers, breakable glass, bumpers, spinning gears, the heavy Coil wire, iron orbs, and Aether blast crates."
+        "A glowing pearl sinks through the water. Drag coral ramps, ledges, current jets, bubble lifts and pufferfish onto glowing rings, turn them, then press GO and watch the pearl roll, bounce and drift into its clam.",
+        "100 puzzles across ten deep-sea zones bring something new every few levels: kelp, crab-button gates, whirlpools, jellyfish, volcanic vents, urchins, twin pearls and the deep drift of the Abyss."
       ],
       "highlights": [
-        "Rube Goldberg brass contraptions with crisp tactile wire physics",
-        "100 puzzles across five mechanical workshops",
-        "Solve with as few wires as possible to earn three-star mastery",
-        "Zero timers and completely offline"
+        "Calm, glowing deep-sea physics with a press-GO payoff",
+        "100 puzzles across ten zones, each with its own look and sound",
+        "Three stars per level: reach the clam, light every anemone, solve at par",
+        "No timers, no ads and completely offline"
       ],
-      "pills": ["First 10 levels free", "100 puzzles", "Offline play"],
-      "fairDealNote": "The first 10 levels are free. One optional purchase unlocks all 100 workshop puzzles permanently.",
-      "privacyPath": "/tensionworks/privacy/",
-      "supportPath": "/tensionworks/support/",
-      "icon": "/assets/media/tensionworks/icon.webp",
+      "pills": [
+        "First 10 levels free",
+        "100 puzzles",
+        "Offline play"
+      ],
+      "fairDealNote": "The first 10 levels are free. One optional purchase unlocks all 100 puzzles permanently.",
+      "privacyPath": "/glowtide/privacy/",
+      "supportPath": "/glowtide/support/",
+      "icon": "/assets/media/glowtide/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/tensionworks/shot-1.webp", "caption": "Wire up brass orbs and clockwork pins" },
-        { "src": "/assets/media/tensionworks/shot-2.webp", "caption": "Release tension to ring every chime" },
-        { "src": "/assets/media/tensionworks/shot-3.webp", "caption": "Dominoes, levers, gears, and springs" },
-        { "src": "/assets/media/tensionworks/shot-4.webp", "caption": "100 puzzles across five workshops" }
+        {
+          "src": "/assets/media/glowtide/shot-1.webp",
+          "caption": "Guide the glowing pearl home"
+        },
+        {
+          "src": "/assets/media/glowtide/shot-2.webp",
+          "caption": "Place parts on glowing rings"
+        },
+        {
+          "src": "/assets/media/glowtide/shot-3.webp",
+          "caption": "Whirlpools, jellyfish and pufferfish"
+        },
+        {
+          "src": "/assets/media/glowtide/shot-4.webp",
+          "caption": "Ten deep-sea zones"
+        }
       ]
     },
     {
@@ -611,7 +884,9 @@
       "shortTitle": "Cradle & Cog",
       "tagline": "Draw a cable, feel the tension, let go at the right moment.",
       "status": "hidden",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Clockwork Physics",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -628,16 +903,32 @@
         "Built-in live physics demo replay when you want a gentle nudge",
         "Zero timers and completely offline"
       ],
-      "pills": ["Stages 1–10 free", "54 stages", "Offline play"],
+      "pills": [
+        "Stages 1–10 free",
+        "54 stages",
+        "Offline play"
+      ],
       "fairDealNote": "Stages 1–10 are free. One optional purchase unlocks all 54 stages forever.",
       "privacyPath": "/cradle-and-cog/privacy.html",
       "supportPath": "/cradle-and-cog/support.html",
       "icon": "/assets/media/cradle-and-cog/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/cradle-and-cog/shot-1.webp", "caption": "Swing the crystal core on tensioned ropes" },
-        { "src": "/assets/media/cradle-and-cog/shot-2.webp", "caption": "Stretch springs and release at the peak" },
-        { "src": "/assets/media/cradle-and-cog/shot-3.webp", "caption": "Shatter glass barriers with momentum" },
-        { "src": "/assets/media/cradle-and-cog/shot-4.webp", "caption": "54 handcrafted brass-and-glass stages" }
+        {
+          "src": "/assets/media/cradle-and-cog/shot-1.webp",
+          "caption": "Swing the crystal core on tensioned ropes"
+        },
+        {
+          "src": "/assets/media/cradle-and-cog/shot-2.webp",
+          "caption": "Stretch springs and release at the peak"
+        },
+        {
+          "src": "/assets/media/cradle-and-cog/shot-3.webp",
+          "caption": "Shatter glass barriers with momentum"
+        },
+        {
+          "src": "/assets/media/cradle-and-cog/shot-4.webp",
+          "caption": "54 handcrafted brass-and-glass stages"
+        }
       ]
     },
     {
@@ -646,7 +937,9 @@
       "shortTitle": "Solstice",
       "tagline": "Umbra can only stand in shade. Turn the sun and lead the shadow home.",
       "status": "hidden",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -663,16 +956,32 @@
         "Pushable obelisks, bronze seals, ember braziers, and crumbling floors",
         "First 15 courtyards free and offline play"
       ],
-      "pills": ["First 15 free", "60 courtyards", "Offline play"],
+      "pills": [
+        "First 15 free",
+        "60 courtyards",
+        "Offline play"
+      ],
       "fairDealNote": "The first 15 courtyards are free. One optional purchase unlocks all 60 courtyards and unlimited hints forever.",
       "privacyPath": "/solstice/privacy/",
       "supportPath": "/solstice/support/",
       "icon": "/assets/media/solstice/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/solstice/shot-1.webp", "caption": "The Outer Courtyard" },
-        { "src": "/assets/media/solstice/shot-2.webp", "caption": "Sculpt shadow paths in the Stone Garden" },
-        { "src": "/assets/media/solstice/shot-3.webp", "caption": "Braziers and light in the Ember Halls" },
-        { "src": "/assets/media/solstice/shot-4.webp", "caption": "Reach the Moon Gate at Solstice" }
+        {
+          "src": "/assets/media/solstice/shot-1.webp",
+          "caption": "The Outer Courtyard"
+        },
+        {
+          "src": "/assets/media/solstice/shot-2.webp",
+          "caption": "Sculpt shadow paths in the Stone Garden"
+        },
+        {
+          "src": "/assets/media/solstice/shot-3.webp",
+          "caption": "Braziers and light in the Ember Halls"
+        },
+        {
+          "src": "/assets/media/solstice/shot-4.webp",
+          "caption": "Reach the Moon Gate at Solstice"
+        }
       ]
     },
     {
@@ -681,7 +990,9 @@
       "shortTitle": "Astrolabe",
       "tagline": "Swing and swap your brass astrolabe to ignite every star.",
       "status": "hidden",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -698,16 +1009,32 @@
         "Warp lenses, dual-end constraints, and a fresh Daily Puzzle",
         "No account needed; progress stays on your phone"
       ],
-      "pills": ["50 levels", "Daily puzzle", "Optional ad-free unlock"],
+      "pills": [
+        "50 levels",
+        "Daily puzzle",
+        "Optional ad-free unlock"
+      ],
       "fairDealNote": "Free to play with adverts; one optional purchase removes them forever. No account required.",
       "privacyPath": "/astrolabe/privacy/",
       "supportPath": "/astrolabe/support/",
       "icon": "/assets/media/astrolabe/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/astrolabe/shot-1.webp", "caption": "Celestial brass charts" },
-        { "src": "/assets/media/astrolabe/shot-2.webp", "caption": "Swing and swap pivots to ignite stars" },
-        { "src": "/assets/media/astrolabe/shot-3.webp", "caption": "Bend routes through warp lenses" },
-        { "src": "/assets/media/astrolabe/shot-4.webp", "caption": "Balance sun and moon constellations" }
+        {
+          "src": "/assets/media/astrolabe/shot-1.webp",
+          "caption": "Celestial brass charts"
+        },
+        {
+          "src": "/assets/media/astrolabe/shot-2.webp",
+          "caption": "Swing and swap pivots to ignite stars"
+        },
+        {
+          "src": "/assets/media/astrolabe/shot-3.webp",
+          "caption": "Bend routes through warp lenses"
+        },
+        {
+          "src": "/assets/media/astrolabe/shot-4.webp",
+          "caption": "Balance sun and moon constellations"
+        }
       ]
     },
     {
@@ -716,7 +1043,9 @@
       "shortTitle": "Afterwing",
       "tagline": "Two moths share one wind: Gold flies now, Blue follows one turn later.",
       "status": "hidden",
-      "categories": ["puzzles"],
+      "categories": [
+        "puzzles"
+      ],
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -733,14 +1062,24 @@
         "Silk threads, chiming bells, and starlit garden gates",
         "Glasshouse chapter free and offline play"
       ],
-      "pills": ["First chapter free", "104 puzzles", "Offline play"],
+      "pills": [
+        "First chapter free",
+        "104 puzzles",
+        "Offline play"
+      ],
       "fairDealNote": "The Glasshouse chapter is free. One optional purchase unlocks all five chapters and Moonflight routes forever.",
       "privacyPath": "/afterwing/privacy/",
       "supportPath": "/afterwing/support/",
       "icon": "/assets/media/afterwing/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/afterwing/shot-1.webp", "caption": "Guide Gold and Blue through the Waking Tree" },
-        { "src": "/assets/media/afterwing/shot-2.webp", "caption": "Plan one turn ahead on every gust of wind" }
+        {
+          "src": "/assets/media/afterwing/shot-1.webp",
+          "caption": "Guide Gold and Blue through the Waking Tree"
+        },
+        {
+          "src": "/assets/media/afterwing/shot-2.webp",
+          "caption": "Plan one turn ahead on every gust of wind"
+        }
       ]
     },
     {
@@ -749,7 +1088,9 @@
       "shortTitle": "The Last Message",
       "tagline": "At 2:17 AM, a message arrives from a wife declared dead three years ago.",
       "status": "hidden",
-      "categories": ["mystery"],
+      "categories": [
+        "mystery"
+      ],
       "categoryLabel": "Evidence Thriller",
       "releaseDate": "Coming Soon",
       "ageRating": "13+",
@@ -766,16 +1107,32 @@
         "Tightly paced 20-minute opening case, completely free",
         "Age rating 13+ (mystery themes, no graphic violence), offline"
       ],
-      "pills": ["Case 001 free", "Age 13+", "Offline play"],
+      "pills": [
+        "Case 001 free",
+        "Age 13+",
+        "Offline play"
+      ],
       "fairDealNote": "Case 001 is free. No accounts required, and your investigation stays privately on your device.",
       "privacyPath": "/the-last-message/privacy/",
       "supportPath": "/the-last-message/support/",
       "icon": "/assets/media/the-last-message/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/the-last-message/shot-1.webp", "caption": "Case 001 begins at 2:17 AM" },
-        { "src": "/assets/media/the-last-message/shot-2.webp", "caption": "Seal verified links on the evidence board" },
-        { "src": "/assets/media/the-last-message/shot-3.webp", "caption": "File warrants and unlock hidden records" },
-        { "src": "/assets/media/the-last-message/shot-4.webp", "caption": "Confront the truth when every piece aligns" }
+        {
+          "src": "/assets/media/the-last-message/shot-1.webp",
+          "caption": "Case 001 begins at 2:17 AM"
+        },
+        {
+          "src": "/assets/media/the-last-message/shot-2.webp",
+          "caption": "Seal verified links on the evidence board"
+        },
+        {
+          "src": "/assets/media/the-last-message/shot-3.webp",
+          "caption": "File warrants and unlock hidden records"
+        },
+        {
+          "src": "/assets/media/the-last-message/shot-4.webp",
+          "caption": "Confront the truth when every piece aligns"
+        }
       ]
     },
     {
@@ -784,7 +1141,9 @@
       "shortTitle": "Case of the Day",
       "tagline": "One mystery every day. Catch the lie before midnight.",
       "status": "hidden",
-      "categories": ["mystery"],
+      "categories": [
+        "mystery"
+      ],
       "categoryLabel": "Daily Detective",
       "releaseDate": "Coming Soon",
       "ageRating": "4+",
@@ -801,16 +1160,32 @@
         "Catch the contradiction and make one decisive accusation",
         "Gentle hints from Sgt. Moss and offline ready"
       ],
-      "pills": ["10-minute cases", "Painted scenes", "Offline play"],
+      "pills": [
+        "10-minute cases",
+        "Painted scenes",
+        "Offline play"
+      ],
       "fairDealNote": "No accounts required, and completely playable offline — progress stays privately on your device.",
       "privacyPath": "/case-of-the-day/privacy/",
       "supportPath": "/case-of-the-day/support/",
       "icon": "/assets/media/case-of-the-day/icon.webp",
       "screenshots": [
-        { "src": "/assets/media/case-of-the-day/shot-1.webp", "caption": "A new rainy-harbour case every day" },
-        { "src": "/assets/media/case-of-the-day/shot-2.webp", "caption": "Search hand-painted scenes for clues" },
-        { "src": "/assets/media/case-of-the-day/shot-3.webp", "caption": "Question every suspect closely" },
-        { "src": "/assets/media/case-of-the-day/shot-4.webp", "caption": "Catch the lie and make your accusation" }
+        {
+          "src": "/assets/media/case-of-the-day/shot-1.webp",
+          "caption": "A new rainy-harbour case every day"
+        },
+        {
+          "src": "/assets/media/case-of-the-day/shot-2.webp",
+          "caption": "Search hand-painted scenes for clues"
+        },
+        {
+          "src": "/assets/media/case-of-the-day/shot-3.webp",
+          "caption": "Question every suspect closely"
+        },
+        {
+          "src": "/assets/media/case-of-the-day/shot-4.webp",
+          "caption": "Catch the lie and make your accusation"
+        }
       ]
     }
   ]

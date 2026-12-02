@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taptheorygames.github.io/sitemap.xml

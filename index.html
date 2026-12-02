@@ -3,97 +3,580 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TapTheory Games</title>
-<meta name="description" content="TapTheory Games: calm, thoughtful puzzle games for your phone.">
-<link rel="stylesheet" href="assets/site.css">
+<title>TapTheory Games — Small games. Big ideas.</title>
+<meta name="description" content="Independent mobile game studio crafting handcrafted puzzle, rage, mystery, and kids games. Play Lighthouse Keeper: Mystery, Runefall, and One Job: Strict Teacher — Android coming soon.">
+<link rel="canonical" href="https://taptheorygames.github.io/">
+<meta name="theme-color" content="#060b16">
+<meta property="og:site_name" content="TapTheory Games">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TapTheory Games — Small games. Big ideas.">
+<meta property="og:description" content="Independent mobile game studio crafting handcrafted puzzle, rage, mystery, and kids games. Play Lighthouse Keeper: Mystery, Runefall, and One Job: Strict Teacher — Android coming soon.">
+<meta property="og:url" content="https://taptheorygames.github.io/">
+<meta property="og:image" content="https://taptheorygames.github.io/assets/media/og-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TapTheory Games — Small games. Big ideas.">
+<meta name="twitter:description" content="Independent mobile game studio crafting handcrafted puzzle, rage, mystery, and kids games. Play Lighthouse Keeper: Mystery, Runefall, and One Job: Strict Teacher — Android coming soon.">
+<meta name="twitter:image" content="https://taptheorygames.github.io/assets/media/og-card.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/studio.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "TapTheory Games",
+  "url": "https://taptheorygames.github.io",
+  "logo": "https://taptheorygames.github.io/assets/favicon.svg",
+  "email": "taptheorygames@gmail.com",
+  "description": "Handcrafted puzzles, mysteries, and mischief for mobile \u2014 easy to pick up, built to play anywhere, and free to start.",
+  "sameAs": [
+    "https://www.instagram.com/taptheorygames/",
+    "https://www.youtube.com/@taptheorygames",
+    "https://www.tiktok.com/@showmesomewhereclips",
+    "https://apps.apple.com/us/developer/alexander-jacobs/id6834683095"
+  ]
+}
+</script>
 </head>
 <body>
-<main>
-<header>
-  <div class="kicker">TapTheory Games</div>
-  <h1>Calm, thoughtful games for your phone</h1>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand-mark" href="/" aria-label="TapTheory Games home">
+      <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
+      <span class="brand-wordmark">
+        <span class="brand-title">TapTheory</span>
+        <span class="brand-sub">Games</span>
+      </span>
+    </a>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="nav-links" class="nav-links" aria-label="Primary">
+      <a href="/#live-games" aria-current="page">Out Now</a>
+      <a href="/#pipeline">In the Pipeline</a>
+      <a href="/#story">Our Story</a>
+      <a href="/press/">Press Kit</a>
+      <a href="/support.html">Support</a>
+      <a class="nav-cta" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+        <span>App Store</span>
+      </a>
+    </nav>
+  </div>
 </header>
-<div class="card">
-  <h2 style="margin-top:0">The Lighthouse Keeper</h2>
-  <p>You inherit a broken lighthouse on Kestrel Rock. Turn the mirrors, guide the light, and follow the letters your grandfather left behind. A calm light-beam puzzle game with a story.</p>
-  <p class="small">Coming to Google Play and the App Store.</p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Tapnetic: Magnet Puzzle</h2>
-  <p>Tap a magnet and everything in line moves. Pull, push and set off chain reactions across 24 levels and a new daily puzzle. Chapters 1–2 free, no ads, fully offline.</p>
-  <p class="small"><a href="tapnetic/">About</a> · <a href="tapnetic/support/">Support</a> · <a href="tapnetic/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Astrolabe: Clockwork Puzzle</h2>
-  <p>Swing and swap your brass astrolabe to ignite every star. 50 handcrafted levels, a daily puzzle and a calm painted night sky. Free with ads; one purchase removes them.</p>
-  <p class="small"><a href="astrolabe/">About</a> · <a href="astrolabe/support/">Support</a> · <a href="astrolabe/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Afterwing: The Waking Tree</h2>
-  <p>Two moths share one wind: Gold flies now, Blue follows a turn later. A calm, hand-painted logic puzzle across five night gardens. The first chapter is free, no ads, fully offline.</p>
-  <p class="small"><a href="afterwing/">About</a> · <a href="afterwing/support/">Support</a> · <a href="afterwing/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Cradle &amp; Cog</h2>
-  <p>Draw a cable, feel the tension, let go at the right moment. 54 handcrafted brass-and-glass physics puzzles. First 10 stages free, one purchase unlocks all 54. No ads, fully offline.</p>
-  <p class="small"><a href="cradle-and-cog/support.html">Support</a> · <a href="cradle-and-cog/privacy.html">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Fallwise</h2>
-  <p>Swipe any object and that way becomes its own down. 200 physics puzzles in 20 chapters. Chapter 1 free, no ads, fully offline.</p>
-  <p class="small"><a href="fallwise/support/">Support</a> · <a href="fallwise/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Tensionworks</h2>
-  <p>Stretch a wire, let it go and ring every chime. 100 brass clockwork physics puzzles. First 10 levels free, no ads, fully offline.</p>
-  <p class="small"><a href="tensionworks/">About</a> · <a href="tensionworks/support/">Support</a> · <a href="tensionworks/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Stillwell: Water Puzzle</h2>
-  <p>Shape the water in a glass dish to guide blue and amber beads home. 125 calm physics puzzles, first 10 levels free, no ads, fully offline.</p>
-  <p class="small"><a href="stillwell/">About</a> · <a href="stillwell/support/">Support</a> · <a href="stillwell/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Moonlock: Tide Puzzle</h2>
-  <p>Swipe the tide and guide Sun, Moon and Star home through a flooded observatory. Chapter 1 free, no ads, fully offline.</p>
-  <p class="small"><a href="moonlock/">About</a> · <a href="moonlock/support/">Support</a> · <a href="moonlock/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">The Little Pink Dragon</h2>
-  <p>A gentle, magical bubble adventure for little hands. 20 worlds, no losing, no ads, no purchases and fully offline.</p>
-  <p class="small"><a href="little-pink-dragon/">About</a> · <a href="little-pink-dragon/support/">Support</a> · <a href="little-pink-dragon/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">The Last Message: Case Files</h2>
-  <p>At 2:17 AM, a man gets a message from his wife, three years after her funeral. An offline evidence thriller: examine, connect and challenge until the truth holds up.</p>
-  <p class="small"><a href="the-last-message/">About</a> · <a href="the-last-message/support/">Support</a> · <a href="the-last-message/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Case of the Day</h2>
-  <p>A new detective mystery every day. Search the scene, question the suspects, catch the lie and make your one accusation before midnight.</p>
-  <p class="small"><a href="case-of-the-day/">About</a> · <a href="case-of-the-day/support/">Support</a> · <a href="case-of-the-day/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Foldwright: Jewel Garden</h2>
-  <p>Turn the whole garden and let gravity guide a golden medallion home. 100 calm puzzles across ten jewel gardens. First three gardens free, no ads, fully offline.</p>
-  <p class="small"><a href="foldwright/">About</a> · <a href="foldwright/support/">Support</a> · <a href="foldwright/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Solstice: Shadow Puzzle</h2>
-  <p>Umbra can only stand in shade. Turn the sun and lead the shadow home across 60 isometric courtyards. First 15 free, no ads, fully offline.</p>
-  <p class="small"><a href="solstice/">About</a> · <a href="solstice/support/">Support</a> · <a href="solstice/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">One Job: Strict Teacher</h2>
-  <p>One instruction at a time. Do exactly what Teacher says, and nothing more. 110 levels, a lying Substitute and a Principal who overrules everything. First 15 levels free, no ads, fully offline.</p>
-  <p class="small"><a href="one-job/">About</a> · <a href="one-job/support/">Support</a> · <a href="one-job/privacy/">Privacy Policy</a></p>
-</div>
-<div class="card">
-  <h2 style="margin-top:0">Embergrid: Relic Blocks</h2>
-  <p>Drag cut gemstones onto a 7×7 obsidian forge, chain 60 synergistic Relics into massive scoring cascades, and conquer 12 Bosses. Standard Mode and Daily Forge free, zero forced ads, works offline.</p>
-  <p class="small"><a href="embergrid/">About</a> · <a href="embergrid/support/">Support</a> · <a href="embergrid/privacy/">Privacy Policy</a></p>
-</div>
-<footer><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a></footer>
+
+<main id="main-content">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="hero-eyebrow">Independent Mobile Game Studio</p>
+        <h1 class="hero-title">Small games.<br><em>Big ideas.</em></h1>
+        <p class="hero-copy">Handcrafted puzzles, mysteries, and mischief for mobile — easy to pick up, built to play anywhere, and free to start.</p>
+        <div class="hero-actions">
+          <a id="cta-explore-live" class="btn btn-primary" href="#live-games">
+            <span>Explore Live Games</span>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
+          </a>
+          <a id="cta-app-store-dev" class="btn btn-secondary" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+            <span>All Games on App Store</span>
+          </a>
+        </div>
+        <p class="hero-platform-note"><strong>Available on iOS</strong> · Android coming soon</p>
+        <div class="hero-facts" aria-label="Studio highlights">
+          <div>
+            <span class="hero-fact-num">3</span>
+            <span class="hero-fact-label">Games out now</span>
+          </div>
+          <div>
+            <span class="hero-fact-num">4</span>
+            <span class="hero-fact-label">Distinct genres</span>
+          </div>
+          <div>
+            <span class="hero-fact-num">Offline</span>
+            <span class="hero-fact-label">Built to play anywhere</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="hero-stage" class="hero-stage" aria-label="Featured live games">
+        <div class="stage-frame">
+          
+          <div class="stage-slide is-active">
+            <div class="stage-phone">
+              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="/assets/media/lighthouse-keeper/shot-1.webp" aria-label="Lighthouse Keeper: Mystery gameplay preview"><source src="/assets/media/lighthouse-keeper/preview.mp4" type="video/mp4"></video><span class="video-badge">Gameplay</span>
+            </div>
+            <div class="stage-meta">
+              <span class="status-tag status-live">Out Now · iOS</span>
+              <div class="stage-head">
+                <img class="app-icon app-icon-sm" src="/assets/media/lighthouse-keeper/icon.webp" alt="Lighthouse Keeper: Mystery icon" width="46" height="46">
+                <h2>Lighthouse Keeper: Mystery</h2>
+              </div>
+              <p class="stage-tagline">Turn the mirrors. Guide the light. Mend a forgotten island.</p>
+              <p class="stage-price">Free to start · Chapters 1–3 &amp; Night Watch free</p>
+              <div class="stage-cta-row">
+                <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6834683093?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+                  <span>App Store</span>
+                </a>
+                <a class="btn btn-secondary btn-sm" href="/lighthouse-keeper/">
+                  <span>Details</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/lighthouse-keeper/qr.svg" data-qr-title="Lighthouse Keeper: Mystery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
+              </div>
+            </div>
+          </div>
+          <div class="stage-slide">
+            <div class="stage-phone">
+              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="/assets/media/runefall/shot-1.webp" aria-label="Runefall gameplay preview"><source src="/assets/media/runefall/preview.mp4" type="video/mp4"></video><span class="video-badge">Gameplay</span>
+            </div>
+            <div class="stage-meta">
+              <span class="status-tag status-live">Out Now · iOS</span>
+              <div class="stage-head">
+                <img class="app-icon app-icon-sm" src="/assets/media/runefall/icon.webp" alt="Runefall icon" width="46" height="46">
+                <h2>Runefall</h2>
+              </div>
+              <p class="stage-tagline">Topple standing stones. Wake the runes.</p>
+              <p class="stage-price">Free to start · Chapter I &amp; Daily Stone free</p>
+              <div class="stage-cta-row">
+                <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6838557057?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+                  <span>App Store</span>
+                </a>
+                <a class="btn btn-secondary btn-sm" href="/runefall/">
+                  <span>Details</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/runefall/qr.svg" data-qr-title="Runefall"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
+              </div>
+            </div>
+          </div>
+          <div class="stage-slide">
+            <div class="stage-phone">
+              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="/assets/media/one-job/shot-1.webp" aria-label="One Job: Strict Teacher gameplay preview"><source src="/assets/media/one-job/preview.mp4" type="video/mp4"></video><span class="video-badge">Gameplay</span>
+            </div>
+            <div class="stage-meta">
+              <span class="status-tag status-live">Out Now · iOS</span>
+              <div class="stage-head">
+                <img class="app-icon app-icon-sm" src="/assets/media/one-job/icon.webp" alt="One Job: Strict Teacher icon" width="46" height="46">
+                <h2>One Job: Strict Teacher</h2>
+              </div>
+              <p class="stage-tagline">One instruction at a time. Do exactly what Teacher says. Nothing more.</p>
+              <p class="stage-price">Free to start · Levels 1–15 free</p>
+              <div class="stage-cta-row">
+                <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6840025324?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+                  <span>App Store</span>
+                </a>
+                <a class="btn btn-secondary btn-sm" href="/one-job/">
+                  <span>Details</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/one-job/qr.svg" data-qr-title="One Job: Strict Teacher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="stage-trio-label">Playable Today — Tap to Preview</p>
+        <div class="stage-switcher" role="tablist" aria-label="Choose featured live game">
+          
+          <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" id="stage-tab-lighthouse-keeper">
+            <img src="/assets/media/lighthouse-keeper/icon.webp" alt="" width="36" height="36">
+            <span class="stage-tab-text">
+              <span class="stage-tab-title">Lighthouse Keeper</span>
+              <span class="stage-tab-cat">Calm Puzzle · Story</span>
+            </span>
+          </button>
+          <button type="button" class="stage-tab" role="tab" aria-selected="false" id="stage-tab-runefall">
+            <img src="/assets/media/runefall/icon.webp" alt="" width="36" height="36">
+            <span class="stage-tab-text">
+              <span class="stage-tab-title">Runefall</span>
+              <span class="stage-tab-cat">Calm Puzzle</span>
+            </span>
+          </button>
+          <button type="button" class="stage-tab" role="tab" aria-selected="false" id="stage-tab-one-job">
+            <img src="/assets/media/one-job/icon.webp" alt="" width="36" height="36">
+            <span class="stage-tab-text">
+              <span class="stage-tab-title">One Job</span>
+              <span class="stage-tab-cat">Rage &amp; Arcade</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Browse by Category -->
+  <section id="categories" class="genre-strip-section" aria-label="Browse games by category">
+    <div class="container">
+      <div class="genre-strip-head">
+        <p class="section-kicker" style="margin:0">Browse by Mood &amp; Genre</p>
+        <span class="android-note">Filter live releases and pipeline previews</span>
+      </div>
+      <div id="genre-grid" class="genre-grid" role="group" aria-label="Game categories">
+        
+        <button type="button" class="genre-card is-active" data-genre="all" aria-pressed="true">
+          <div class="genre-card-top">
+            <span class="genre-name">All Games</span>
+            <span class="genre-count">6</span>
+          </div>
+          <span class="genre-blurb">Every live release &amp; upcoming spotlight</span>
+        </button>
+        <button type="button" class="genre-card" data-genre="puzzles" aria-pressed="false">
+          <div class="genre-card-top">
+            <span class="genre-name">Calm Puzzles</span>
+            <span class="genre-count">3</span>
+          </div>
+          <span class="genre-blurb">Light beams, falling stones, magnets &amp; clever physics</span>
+        </button>
+        <button type="button" class="genre-card" data-genre="rage" aria-pressed="false">
+          <div class="genre-card-top">
+            <span class="genre-name">Rage &amp; Arcade</span>
+            <span class="genre-count">1</span>
+          </div>
+          <span class="genre-blurb">Strict rules, split-second reflexes &amp; chaotic laughs</span>
+        </button>
+        <button type="button" class="genre-card" data-genre="mystery" aria-pressed="false">
+          <div class="genre-card-top">
+            <span class="genre-name">Story &amp; Mystery</span>
+            <span class="genre-count">2</span>
+          </div>
+          <span class="genre-blurb">Hidden letters, locked rooms &amp; coastal secrets</span>
+        </button>
+        <button type="button" class="genre-card" data-genre="kids" aria-pressed="false">
+          <div class="genre-card-top">
+            <span class="genre-name">For Kids</span>
+            <span class="genre-count">1</span>
+          </div>
+          <span class="genre-blurb">Gentle worlds with zero fail states, made to play together</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Out Now -->
+  <section id="live-games" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">01 · Play Today</p>
+          <h2 class="section-title">Out now</h2>
+          <p class="section-lead">Download free and jump straight in — crafted around crisp mechanics you grasp in seconds. Available on the App Store, with Android versions coming soon.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">
+          <span>Developer Page on App Store</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
+        </a>
+      </div>
+
+      
+      <article class="flagship-card reveal" data-categories="puzzles,mystery">
+        <div class="flagship-media">
+          <img class="flagship-media-bg" src="/assets/media/lighthouse-keeper/hero.webp" alt="Kestrel Rock painted lighthouse at night" loading="lazy">
+          <div class="flagship-media-fade"></div>
+          <div class="flagship-video-phone">
+            <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="/assets/media/lighthouse-keeper/shot-2.webp" aria-label="Lighthouse Keeper: Mystery gameplay clip">
+              <source src="/assets/media/lighthouse-keeper/preview.mp4" type="video/mp4">
+            </video>
+            <span class="video-badge">Gameplay</span>
+          </div>
+        </div>
+        <div class="flagship-body">
+          <span class="status-tag status-live">Flagship · Out Now</span>
+          <div class="flagship-title-row">
+            <img class="app-icon app-icon-md" src="/assets/media/lighthouse-keeper/icon.webp" alt="Lighthouse Keeper: Mystery app icon" width="58" height="58" loading="lazy">
+            <div>
+              <h3>Lighthouse Keeper: Mystery</h3>
+              <p class="flagship-sub">Calm Puzzle · Story</p>
+            </div>
+          </div>
+          <p class="craft-specs"><span>98 solver-checked puzzles</span><span>10 chapters</span><span>Daily Night Watch</span></p>
+          <p class="flagship-desc">The great lamp on Kestrel Rock has been dark for eleven winters. Turn the mirrors, split beams through coloured prisms, restore a painted coastal island, and uncover the letters the old keeper left behind.</p>
+          <div class="pill-row"><span class="pill">Chapters 1–3 free</span><span class="pill">Night Watch free</span><span class="pill">Optional full unlock</span><span class="pill">Plays offline</span></div>
+          <div class="flagship-actions">
+            <a class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6834683093?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+              <span>Download on App Store</span>
+            </a>
+            <a class="btn btn-secondary" href="/lighthouse-keeper/">
+              <span>Explore Game</span>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
+            </a>
+            <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/lighthouse-keeper/qr.svg" data-qr-title="Lighthouse Keeper: Mystery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>Scan QR</span></button>
+          </div>
+          <p class="android-note">Available on iOS · Android coming soon</p>
+        </div>
+      </article>
+
+      <div class="live-twin-grid">
+        
+        <article class="live-card reveal" data-categories="puzzles">
+          <div class="live-card-visual">
+            <img class="phone-shot" src="/assets/media/runefall/shot-1.webp" alt="One push starts the chain" loading="lazy">
+            <div class="live-card-video-frame">
+              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="/assets/media/runefall/shot-2.webp" aria-label="Runefall gameplay clip">
+                <source src="/assets/media/runefall/preview.mp4" type="video/mp4">
+              </video>
+              <span class="video-badge">Gameplay</span>
+            </div>
+            <img class="phone-shot" src="/assets/media/runefall/shot-3.webp" alt="Master rollstones and basalt blocks" loading="lazy">
+          </div>
+          <div class="live-card-content">
+            <div class="flagship-title-row">
+              <img class="app-icon app-icon-md" src="/assets/media/runefall/icon.webp" alt="Runefall app icon" width="58" height="58" loading="lazy">
+              <div>
+                <span class="status-tag status-live">Out Now</span>
+                <h3>Runefall</h3>
+                <p class="flagship-sub">Calm Puzzle</p>
+              </div>
+            </div>
+            <p class="craft-specs"><span>200 floating islands</span><span>20 chapters</span><span>Daily Stone</span></p>
+            <p class="card-copy">A stone falls exactly as far as it is tall, knocking over everything it lands on. Line up a single push to trigger a glowing chain reaction across 200 floating islands.</p>
+            <div class="pill-row"><span class="pill">Chapter I free</span><span class="pill">200 islands</span><span class="pill">Daily Stone free</span><span class="pill">Plays offline</span></div>
+            <div class="flagship-actions">
+              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6838557057?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+                <span>Download on App Store</span>
+              </a>
+              <a class="btn btn-secondary btn-sm" href="/runefall/">
+                <span>Explore Game</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
+              </a>
+              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/runefall/qr.svg" data-qr-title="Runefall"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
+            </div>
+            <p class="android-note">Available on iOS · Android coming soon</p>
+          </div>
+        </article>
+        <article class="live-card reveal" data-categories="rage">
+          <div class="live-card-visual">
+            <img class="phone-shot" src="/assets/media/one-job/shot-1.webp" alt="Watch out when the Substitute walks in" loading="lazy">
+            <div class="live-card-video-frame">
+              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="/assets/media/one-job/shot-2.webp" aria-label="One Job: Strict Teacher gameplay clip">
+                <source src="/assets/media/one-job/preview.mp4" type="video/mp4">
+              </video>
+              <span class="video-badge">Gameplay</span>
+            </div>
+            <img class="phone-shot" src="/assets/media/one-job/shot-3.webp" alt="Shareable notes sent home by Teacher" loading="lazy">
+          </div>
+          <div class="live-card-content">
+            <div class="flagship-title-row">
+              <img class="app-icon app-icon-md" src="/assets/media/one-job/icon.webp" alt="One Job: Strict Teacher app icon" width="58" height="58" loading="lazy">
+              <div>
+                <span class="status-tag status-live">Out Now</span>
+                <h3>One Job: Strict Teacher</h3>
+                <p class="flagship-sub">Rage &amp; Arcade</p>
+              </div>
+            </div>
+            <p class="craft-specs"><span>110 classroom levels</span><span>Instant retries</span><span>Shareable notes home</span></p>
+            <p class="card-copy">&quot;Tap the green button.&quot; Easy. &quot;Now do nothing.&quot; Harder than it sounds. Then the lying Substitute arrives, the Principal hijacks the speakers, and Dylan heckles from the back row.</p>
+            <div class="pill-row"><span class="pill">Levels 1–15 free</span><span class="pill">110 levels</span><span class="pill">Shareable notes home</span><span class="pill">Plays offline</span></div>
+            <div class="flagship-actions">
+              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6840025324?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+                <span>Download on App Store</span>
+              </a>
+              <a class="btn btn-secondary btn-sm" href="/one-job/">
+                <span>Explore Game</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
+              </a>
+              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/one-job/qr.svg" data-qr-title="One Job: Strict Teacher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
+            </div>
+            <p class="android-note">Available on iOS · Android coming soon</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: In the Pipeline (3 Curated Games) -->
+  <section id="pipeline" class="section section-band">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">02 · Coming Next</p>
+          <h2 class="section-title">In the pipeline</h2>
+          <p class="section-lead">A look at the next three worlds taking shape at TapTheory — from a gentle bubble adventure for little hands to a 23-room mystery manor and magnetic chain reactions.</p>
+        </div>
+      </div>
+
+      <div class="pipeline-grid">
+        
+        <a class="pipeline-card reveal" href="/little-pink-dragon/" data-categories="kids">
+          <div class="pipeline-visual">
+            <img class="preview-shot" src="/assets/media/little-pink-dragon/shot-1.webp" alt="Meet the Little Pink Dragon" loading="lazy"><img class="preview-shot" src="/assets/media/little-pink-dragon/shot-2.webp" alt="Pop sparkling bubbles in sunlit gardens" loading="lazy">
+          </div>
+          <div class="pipeline-body">
+            <span class="status-tag status-pipeline">In the Pipeline</span>
+            <div class="pipeline-head">
+              <img class="app-icon app-icon-sm" src="/assets/media/little-pink-dragon/icon.webp" alt="The Little Pink Dragon icon" width="46" height="46" loading="lazy">
+              <div>
+                <h3>The Little Pink Dragon</h3>
+                <span class="pipeline-cat">For Kids 3+</span>
+              </div>
+            </div>
+            <p class="pipeline-desc">Join the Little Pink Dragon through 20 enchanted worlds and 140 warm scenes where every tap sparkles and there is never a way to lose.</p>
+            <div class="pipeline-foot">
+              <span>20 enchanted worlds · 140 gentle scenes</span>
+              <span class="link-more">Preview →</span>
+            </div>
+          </div>
+        </a>
+        <a class="pipeline-card reveal" href="/escape-the-manor/" data-categories="mystery">
+          <div class="pipeline-visual">
+            <img class="preview-shot" src="/assets/media/escape-the-manor/shot-1.webp" alt="Welcome to the Manor" loading="lazy"><img class="preview-shot" src="/assets/media/escape-the-manor/shot-2.webp" alt="Inspect clues inside the Study" loading="lazy">
+          </div>
+          <div class="pipeline-body">
+            <span class="status-tag status-pipeline">In the Pipeline</span>
+            <div class="pipeline-head">
+              <img class="app-icon app-icon-sm" src="/assets/media/escape-the-manor/icon.webp" alt="Escape the Manor icon" width="46" height="46" loading="lazy">
+              <div>
+                <h3>Escape the Manor</h3>
+                <span class="pipeline-cat">Story &amp; Mystery</span>
+              </div>
+            </div>
+            <p class="pipeline-desc">A cosy chapter-based room-escape adventure through 23 richly painted rooms — uncover heirloom contraptions, collect hidden coins, and unlock Eleanor&#x27;s Letter Room.</p>
+            <div class="pipeline-foot">
+              <span>23 painted rooms · Hidden coin hunt</span>
+              <span class="link-more">Preview →</span>
+            </div>
+          </div>
+        </a>
+        <a class="pipeline-card reveal" href="/tapnetic/" data-categories="puzzles">
+          <div class="pipeline-visual">
+            <img class="preview-shot" src="/assets/media/tapnetic/shot-1.webp" alt="Clean magnetic boards with tactile feedback" loading="lazy"><img class="preview-shot" src="/assets/media/tapnetic/shot-2.webp" alt="Trigger live-magnet chain reactions" loading="lazy">
+          </div>
+          <div class="pipeline-body">
+            <span class="status-tag status-pipeline">In the Pipeline</span>
+            <div class="pipeline-head">
+              <img class="app-icon app-icon-sm" src="/assets/media/tapnetic/icon.webp" alt="Tapnetic: Magnet Puzzle icon" width="46" height="46" loading="lazy">
+              <div>
+                <h3>Tapnetic: Magnet Puzzle</h3>
+                <span class="pipeline-cat">Calm Puzzle</span>
+              </div>
+            </div>
+            <p class="pipeline-desc">Red magnets pull every loose piece in their row and column; blue magnets shove them away. Then live magnets begin triggering each other in crisp chain reactions.</p>
+            <div class="pipeline-foot">
+              <span>Chain-reaction logic · Daily Puzzle</span>
+              <span class="link-more">Preview →</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Studio Story & Flexible Craft Promise -->
+  <section id="story" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">03 · The Studio</p>
+          <h2 class="section-title">Built to respect your time</h2>
+        </div>
+      </div>
+
+      <div class="story-grid">
+        <div class="story-prose reveal">
+          <p><strong>TapTheory Games is an independent mobile studio run by one creator — Alex — out of Abu Dhabi.</strong> It started with a simple goal: make compact, memorable mobile games built around genuinely clever ideas instead of clutter and busywork.</p>
+          <p>Every game on this workbench begins with one tactile rule you can understand in three seconds without reading a manual. Turn a mirror. Topple a standing stone. Follow one strict instruction. Then we push that rule as far as it can go — testing puzzles thoroughly so every win feels fair and earned.</p>
+          <p>Whether you want ten quiet minutes on a flight, a cosy mystery before bed, or a chaotic arcade laugh with friends, our goal stays the same: small games with big ideas that earn their spot on your home screen.</p>
+          <div class="story-signature">
+            <div>
+              <div class="sig-name">Alex · TapTheory Games</div>
+              <div class="sig-role">Independent mobile game developer · Abu Dhabi</div>
+            </div>
+            <a class="btn btn-ghost" href="/press/">Press &amp; Fact Sheet →</a>
+          </div>
+        </div>
+
+        <div class="promise-ledger reveal" aria-label="How we make games">
+          <div class="promise-cell">
+            <span class="promise-num">01</span>
+            <h3>Free to start</h3>
+            <p>Download and try every game right away with clear, straightforward options — never sneaky subscriptions or surprise traps.</p>
+          </div>
+          <div class="promise-cell">
+            <span class="promise-num">02</span>
+            <h3>Understood in 3 seconds</h3>
+            <p>Every title teaches through play rather than text walls, so your very first tap feels immediately intuitive.</p>
+          </div>
+          <div class="promise-cell">
+            <span class="promise-num">03</span>
+            <h3>Made to play anywhere</h3>
+            <p>Designed for flights, commutes, and quiet breaks — quick to resume, offline friendly, and no account hoops.</p>
+          </div>
+          <div class="promise-cell">
+            <span class="promise-num">04</span>
+            <h3>Original mechanics</h3>
+            <p>Every game starts from a fresh physical, logical, or comedic twist — never a reskinned copycat.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Follow & Android Updates -->
+  <section id="connect" class="section-tight">
+    <div class="container">
+      <div class="connect-band reveal">
+        <div>
+          <p class="section-kicker">Follow the Journey</p>
+          <h2>New releases &amp; Android launch updates</h2>
+          <p>We post daily gameplay clips, puzzle challenges, and launch announcements on our studio channels — follow along to catch new releases and Android launch dates first.</p>
+        </div>
+        <div class="social-links">
+          <a class="social-pill" href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            <span>Instagram<small>@taptheorygames</small></span>
+          </a>
+          <a class="social-pill" href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+            <span>YouTube<small>@taptheorygames</small></span>
+          </a>
+          <a class="social-pill" href="https://www.tiktok.com/@showmesomewhereclips" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            <span>TikTok<small>Daily game clips</small></span>
+          </a>
+          <a class="social-pill" href="mailto:taptheorygames@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+            <span>Email Support<small>taptheorygames@gmail.com</small></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <a class="brand-mark" href="/" aria-label="TapTheory Games home">
+        <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
+        <span class="brand-wordmark">
+          <span class="brand-title">TapTheory</span>
+          <span class="brand-sub">Small games. Big ideas.</span>
+        </span>
+      </a>
+      <div class="footer-links" aria-label="Footer navigation">
+        <a href="/#live-games">Out Now</a>
+        <a href="/#pipeline">In the Pipeline</a>
+        <a href="/#story">Our Story</a>
+        <a href="/press/">Press Kit</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.tiktok.com/@showmesomewhereclips" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 TapTheory Games · Independent mobile game studio in Abu Dhabi.</span>
+      <span>Contact: <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/studio.js" defer></script>
 </body>
 </html>

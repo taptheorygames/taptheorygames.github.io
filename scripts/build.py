@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-TapTheory Games — Static Site Generator
+TapTheory Games — Static Site Generator (v2)
 Reads data/games.json and generates:
-  - index.html (studio home page)
-  - <slug>/index.html (all 20 game showcase pages; never touches privacy/support files)
-  - press/index.html (press & creator kit)
-  - 404.html
-  - sitemap.xml & robots.txt
+  - index.html (studio home page: 3 Live + 3 In the Pipeline, Genre browsing, looping video previews, desktop QR)
+  - <slug>/index.html (all 20 game showcase pages; never touches privacy/support subpages)
+  - support.html (Studio Support Hub + complete Lighthouse Keeper FAQ)
+  - press/index.html (Press & Creator Kit)
+  - 404.html, sitemap.xml, robots.txt
 
 Usage:
   python3 scripts/build.py
@@ -25,6 +25,13 @@ DATA_PATH = ROOT / "data" / "games.json"
 APPLE_SVG = (
     '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
     '<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/>'
+    "</svg>"
+)
+
+QR_SVG = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>'
+    '<path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/>'
     "</svg>"
 )
 
@@ -92,9 +99,9 @@ def app_store_url(game: dict, studio: dict) -> str | None:
 def status_badge(game: dict) -> str:
     st = game["status"]
     if st == "live":
-        return '<span class="status-tag status-live">Out Now · iPhone</span>'
-    if st == "review":
-        return '<span class="status-tag status-review">In Apple Review</span>'
+        return '<span class="status-tag status-live">Out Now</span>'
+    if st == "pipeline":
+        return '<span class="status-tag status-pipeline">In the Pipeline</span>'
     return '<span class="status-tag status-upcoming">Coming Soon</span>'
 
 
@@ -156,10 +163,10 @@ def render_header(studio: dict, active: str = "") -> str:
     </button>
     <nav id="nav-links" class="nav-links" aria-label="Primary">
       <a href="/#live-games"{' aria-current="page"' if active == 'games' else ''}>Out Now</a>
-      <a href="/#in-review">Coming Next</a>
+      <a href="/#pipeline">In the Pipeline</a>
       <a href="/#story">Our Story</a>
       <a href="/press/"{' aria-current="page"' if active == 'press' else ''}>Press Kit</a>
-      <a href="/support.html">Support</a>
+      <a href="/support.html"{' aria-current="page"' if active == 'support' else ''}>Support</a>
       <a class="nav-cta" href="{e(studio['appStoreDeveloperUrl'])}" target="_blank" rel="noopener">
         {APPLE_SVG}
         <span>App Store</span>
@@ -183,8 +190,7 @@ def render_footer(studio: dict) -> str:
       </a>
       <div class="footer-links" aria-label="Footer navigation">
         <a href="/#live-games">Out Now</a>
-        <a href="/#in-review">In Review</a>
-        <a href="/#workshop">Workshop</a>
+        <a href="/#pipeline">In the Pipeline</a>
         <a href="/#story">Our Story</a>
         <a href="/press/">Press Kit</a>
         <a href="/support.html">Support</a>
@@ -195,7 +201,7 @@ def render_footer(studio: dict) -> str:
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 {e(studio['name'])} · Independent studio in {e(studio['location'])}.</span>
+      <span>© 2026 {e(studio['name'])} · Independent mobile game studio in {e(studio['location'])}.</span>
       <span>Contact: <a href="mailto:{e(studio['email'])}">{e(studio['email'])}</a></span>
     </div>
   </div>
@@ -203,29 +209,43 @@ def render_footer(studio: dict) -> str:
 <script src="/assets/studio.js" defer></script>"""
 
 
-def render_home(studio: dict, games: list[dict]) -> str:
+def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
     live = [g for g in games if g["status"] == "live"]
-    review = [g for g in games if g["status"] == "review"]
-    upcoming = [g for g in games if g["status"] == "upcoming"]
+    pipeline = [g for g in games if g["status"] == "pipeline"]
+    public_games = live + pipeline
 
-    # Hero interactive stage slides for the 3 live games
+    # Hero interactive stage slides with real looping gameplay videos
     stage_slides = []
     stage_tabs = []
-    first_backdrop = live[0].get("heroImage") or live[0]["screenshots"][0]["src"]
     for idx, g in enumerate(live):
         active_cls = " is-active" if idx == 0 else ""
-        shot = g["screenshots"][0]["src"]
-        backdrop = g.get("heroImage") or shot
+        poster = g["screenshots"][0]["src"]
+        vid = g.get("video")
         store_link = app_store_url(g, studio)
+        qr = g.get("qrCode")
+        media_el = (
+            f'<video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="{e(poster)}" aria-label="{e(g["title"])} gameplay preview">'
+            f'<source src="{e(vid)}" type="video/mp4">'
+            f"</video>"
+            f'<span class="video-badge">Gameplay</span>'
+            if vid
+            else f'<img src="{e(poster)}" alt="{e(g["title"])} gameplay screenshot">'
+        )
+        qr_btn = (
+            f'<button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="{e(qr)}" data-qr-title="{e(g["title"])}">'
+            f'{QR_SVG}<span>QR</span></button>'
+            if qr
+            else ""
+        )
         stage_slides.append(f"""
-          <div class="stage-slide{active_cls}" data-backdrop="{e(backdrop)}">
+          <div class="stage-slide{active_cls}">
             <div class="stage-phone">
-              <img src="{e(shot)}" alt="{e(g['title'])} gameplay screenshot"{' fetchpriority="high"' if idx == 0 else ' loading="lazy"'}>
+              {media_el}
             </div>
             <div class="stage-meta">
-              <span class="status-tag status-live">Out Now · iPhone</span>
+              <span class="status-tag status-live">Out Now · iOS</span>
               <div class="stage-head">
-                <img class="app-icon app-icon-sm" src="{e(g['icon'])}" alt="{e(g['title'])} icon" width="48" height="48">
+                <img class="app-icon app-icon-sm" src="{e(g['icon'])}" alt="{e(g['title'])} icon" width="46" height="46">
                 <h2>{e(g['title'])}</h2>
               </div>
               <p class="stage-tagline">{e(g['tagline'])}</p>
@@ -238,41 +258,74 @@ def render_home(studio: dict, games: list[dict]) -> str:
                 <a class="btn btn-secondary btn-sm" href="/{e(g['slug'])}/">
                   <span>Details</span>
                 </a>
+                {qr_btn}
               </div>
             </div>
           </div>""")
+
         stage_tabs.append(f"""
           <button type="button" class="stage-tab{active_cls}" role="tab" aria-selected="{'true' if idx == 0 else 'false'}" id="stage-tab-{e(g['slug'])}">
-            <img src="{e(g['icon'])}" alt="" width="30" height="30">
-            <span>{e(g['shortTitle'])}</span>
+            <img src="{e(g['icon'])}" alt="" width="36" height="36">
+            <span class="stage-tab-text">
+              <span class="stage-tab-title">{e(g['shortTitle'])}</span>
+              <span class="stage-tab-cat">{e(g['categoryLabel'])}</span>
+            </span>
           </button>""")
+
+    # Category Browse Cards (All + 4 distinct genres)
+    genre_cards = [
+        f"""
+        <button type="button" class="genre-card is-active" data-genre="all" aria-pressed="true">
+          <div class="genre-card-top">
+            <span class="genre-name">All Games</span>
+            <span class="genre-count">{len(public_games)}</span>
+          </div>
+          <span class="genre-blurb">Every live release &amp; upcoming spotlight</span>
+        </button>"""
+    ]
+    for cat in categories:
+        count = sum(1 for g in public_games if cat["id"] in g["categories"])
+        genre_cards.append(f"""
+        <button type="button" class="genre-card" data-genre="{e(cat['id'])}" aria-pressed="false">
+          <div class="genre-card-top">
+            <span class="genre-name">{e(cat['label'])}</span>
+            <span class="genre-count">{count}</span>
+          </div>
+          <span class="genre-blurb">{e(cat['blurb'])}</span>
+        </button>""")
 
     # Section 1: Flagship Lead Card (Lighthouse Keeper) + Twin Cards (Runefall & One Job)
     lead = live[0]
     lead_store = app_store_url(lead, studio)
     lead_pills = "".join(f'<span class="pill">{e(p)}</span>' for p in lead["pills"])
-    lead_thumbs = "".join(
-        f'<img src="{e(s["src"])}" alt="{e(s["caption"])}" loading="lazy">'
-        for s in lead["screenshots"][1:4]
+    lead_stats = "".join(f"<span>{e(s)}</span>" for s in lead.get("craftStats", []))
+    lead_cats = ",".join(lead["categories"])
+    lead_qr = (
+        f'<button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="{e(lead["qrCode"])}" data-qr-title="{e(lead["title"])}">'
+        f'{QR_SVG}<span>Scan QR</span></button>'
     )
     flagship_html = f"""
-      <article class="flagship-card reveal">
+      <article class="flagship-card reveal" data-categories="{e(lead_cats)}">
         <div class="flagship-media">
           <img class="flagship-media-bg" src="{e(lead['heroImage'])}" alt="Kestrel Rock painted lighthouse at night" loading="lazy">
           <div class="flagship-media-fade"></div>
-          <div class="flagship-strip" aria-hidden="true">
-            {lead_thumbs}
+          <div class="flagship-video-phone">
+            <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="{e(lead['screenshots'][1]['src'])}" aria-label="{e(lead['title'])} gameplay clip">
+              <source src="{e(lead['video'])}" type="video/mp4">
+            </video>
+            <span class="video-badge">Gameplay</span>
           </div>
         </div>
         <div class="flagship-body">
-          <span class="status-tag status-live">Flagship · Out Now on iPhone</span>
+          <span class="status-tag status-live">Flagship · Out Now</span>
           <div class="flagship-title-row">
-            <img class="app-icon app-icon-md" src="{e(lead['icon'])}" alt="{e(lead['title'])} app icon" width="60" height="60" loading="lazy">
+            <img class="app-icon app-icon-md" src="{e(lead['icon'])}" alt="{e(lead['title'])} app icon" width="58" height="58" loading="lazy">
             <div>
               <h3>{e(lead['title'])}</h3>
-              <p class="flagship-sub">{e(lead['categoryLabel'])} · {e(lead['releaseDate'])}</p>
+              <p class="flagship-sub">{e(lead['categoryLabel'])}</p>
             </div>
           </div>
+          <p class="craft-specs">{lead_stats}</p>
           <p class="flagship-desc">{e(lead['summary'])}</p>
           <div class="pill-row">{lead_pills}</div>
           <div class="flagship-actions">
@@ -284,35 +337,44 @@ def render_home(studio: dict, games: list[dict]) -> str:
               <span>Explore Game</span>
               {ARROW_RIGHT_SVG}
             </a>
+            {lead_qr}
           </div>
+          <p class="android-note">Available on iOS · Android coming soon</p>
         </div>
       </article>"""
 
     twin_cards = []
     for g in live[1:]:
         g_store = app_store_url(g, studio)
-        pills_html = "".join(f'<span class="pill">{e(p)}</span>' for p in g["pills"][:4])
-        shots_preview = g["screenshots"][:3]
-        bg_shot = shots_preview[0]["src"]
-        phones_html = "".join(
-            f'<img class="phone-shot" src="{e(s["src"])}" alt="{e(s["caption"])}" loading="lazy">'
-            for s in shots_preview
+        pills_html = "".join(f'<span class="pill">{e(p)}</span>' for p in g["pills"])
+        stats_html = "".join(f"<span>{e(s)}</span>" for s in g.get("craftStats", []))
+        g_cats = ",".join(g["categories"])
+        g_qr = (
+            f'<button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="{e(g["qrCode"])}" data-qr-title="{e(g["title"])}">'
+            f'{QR_SVG}<span>QR</span></button>'
         )
         twin_cards.append(f"""
-        <article class="live-card reveal">
+        <article class="live-card reveal" data-categories="{e(g_cats)}">
           <div class="live-card-visual">
-            <img class="bg-blur" src="{e(bg_shot)}" alt="" aria-hidden="true" loading="lazy">
-            {phones_html}
+            <img class="phone-shot" src="{e(g['screenshots'][0]['src'])}" alt="{e(g['screenshots'][0]['caption'])}" loading="lazy">
+            <div class="live-card-video-frame">
+              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="{e(g['screenshots'][1]['src'])}" aria-label="{e(g['title'])} gameplay clip">
+                <source src="{e(g['video'])}" type="video/mp4">
+              </video>
+              <span class="video-badge">Gameplay</span>
+            </div>
+            <img class="phone-shot" src="{e(g['screenshots'][2]['src'])}" alt="{e(g['screenshots'][2]['caption'])}" loading="lazy">
           </div>
           <div class="live-card-content">
             <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="{e(g['icon'])}" alt="{e(g['title'])} app icon" width="60" height="60" loading="lazy">
+              <img class="app-icon app-icon-md" src="{e(g['icon'])}" alt="{e(g['title'])} app icon" width="58" height="58" loading="lazy">
               <div>
-                <span class="status-tag status-live">Out Now · iPhone</span>
+                <span class="status-tag status-live">Out Now</span>
                 <h3>{e(g['title'])}</h3>
                 <p class="flagship-sub">{e(g['categoryLabel'])}</p>
               </div>
             </div>
+            <p class="craft-specs">{stats_html}</p>
             <p class="card-copy">{e(g['summary'])}</p>
             <div class="pill-row">{pills_html}</div>
             <div class="flagship-actions">
@@ -324,64 +386,41 @@ def render_home(studio: dict, games: list[dict]) -> str:
                 <span>Explore Game</span>
                 {ARROW_RIGHT_SVG}
               </a>
+              {g_qr}
             </div>
+            <p class="android-note">Available on iOS · Android coming soon</p>
           </div>
         </article>""")
 
-    # Section 2: 5 Games in Apple Review
-    review_cards = []
-    for g in review:
+    # Section 2: 3 Curated Games In the Pipeline
+    pipeline_cards = []
+    for g in pipeline:
+        p_cats = ",".join(g["categories"])
         shots_2 = g["screenshots"][:2]
-        bg_s = shots_2[0]["src"]
         previews = "".join(
             f'<img class="preview-shot" src="{e(s["src"])}" alt="{e(s["caption"])}" loading="lazy">'
             for s in shots_2
         )
-        review_cards.append(f"""
-        <a class="review-card reveal" href="/{e(g['slug'])}/">
-          <div class="review-visual">
-            <img class="bg-blur" src="{e(bg_s)}" alt="" aria-hidden="true" loading="lazy">
+        stats_line = " · ".join(g.get("craftStats", [])[:2])
+        pipeline_cards.append(f"""
+        <a class="pipeline-card reveal" href="/{e(g['slug'])}/" data-categories="{e(p_cats)}">
+          <div class="pipeline-visual">
             {previews}
           </div>
-          <div class="review-body">
-            <span class="status-tag status-review">In Apple Review</span>
-            <div class="review-head">
-              <img class="app-icon app-icon-sm" src="{e(g['icon'])}" alt="{e(g['title'])} icon" width="48" height="48" loading="lazy">
+          <div class="pipeline-body">
+            <span class="status-tag status-pipeline">In the Pipeline</span>
+            <div class="pipeline-head">
+              <img class="app-icon app-icon-sm" src="{e(g['icon'])}" alt="{e(g['title'])} icon" width="46" height="46" loading="lazy">
               <div>
                 <h3>{e(g['title'])}</h3>
-                <span class="review-cat">{e(g['categoryLabel'])}</span>
+                <span class="pipeline-cat">{e(g['categoryLabel'])}</span>
               </div>
             </div>
-            <p class="review-desc">{e(g['summary'])}</p>
-            <div class="review-foot">
-              <span>{e(g['priceSummary'].split('·')[0].strip())}</span>
-              <span class="review-more">Preview →</span>
+            <p class="pipeline-desc">{e(g['summary'])}</p>
+            <div class="pipeline-foot">
+              <span>{e(stats_line)}</span>
+              <span class="link-more">Preview →</span>
             </div>
-          </div>
-        </a>""")
-
-    # Section 3: Workshop / Coming Soon (12 games with category filters)
-    cat_counts = {
-        "all": len(upcoming),
-        "puzzles": sum(1 for g in upcoming if g["category"] == "puzzles"),
-        "rage": sum(1 for g in upcoming if g["category"] == "rage"),
-        "mystery": sum(1 for g in upcoming if g["category"] == "mystery"),
-    }
-    workshop_cards = []
-    for g in upcoming:
-        workshop_cards.append(f"""
-        <a class="workshop-card reveal" href="/{e(g['slug'])}/" data-category="{e(g['category'])}">
-          <div class="workshop-top">
-            <img class="app-icon app-icon-sm" src="{e(g['icon'])}" alt="{e(g['title'])} icon" width="48" height="48" loading="lazy">
-            <div>
-              <h3>{e(g['title'])}</h3>
-              <div class="workshop-meta">{e(g['categoryLabel'])}</div>
-            </div>
-          </div>
-          <p class="workshop-copy">{e(g['tagline'])}</p>
-          <div class="workshop-foot">
-            <span>{e(g['priceSummary'].split('·')[0].strip())} · Offline</span>
-            <span class="review-more">View →</span>
           </div>
         </a>""")
 
@@ -404,7 +443,7 @@ def render_home(studio: dict, games: list[dict]) -> str:
 
     head = render_head(
         title="TapTheory Games — Small games. Big ideas.",
-        description="Independent mobile game studio crafting fair, offline puzzle, mystery, and arcade games for iPhone. Play Lighthouse Keeper: Mystery, Runefall, and One Job: Strict Teacher.",
+        description="Independent mobile game studio crafting handcrafted puzzle, rage, mystery, and kids games. Play Lighthouse Keeper: Mystery, Runefall, and One Job: Strict Teacher — Android coming soon.",
         canonical_path="/",
         studio=studio,
         json_ld=org_ld,
@@ -419,7 +458,7 @@ def render_home(studio: dict, games: list[dict]) -> str:
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <p class="hero-eyebrow">Independent iPhone Game Studio</p>
+        <p class="hero-eyebrow">Independent Mobile Game Studio</p>
         <h1 class="hero-title">Small games.<br><em>Big ideas.</em></h1>
         <p class="hero-copy">{e(studio['subhead'])}</p>
         <div class="hero-actions">
@@ -432,30 +471,44 @@ def render_home(studio: dict, games: list[dict]) -> str:
             <span>All Games on App Store</span>
           </a>
         </div>
+        <p class="hero-platform-note"><strong>Available on iOS</strong> · Android coming soon</p>
         <div class="hero-facts" aria-label="Studio highlights">
           <div>
             <span class="hero-fact-num">{len(live)}</span>
-            <span class="hero-fact-label">Out now on iPhone</span>
+            <span class="hero-fact-label">Games out now</span>
           </div>
           <div>
-            <span class="hero-fact-num">{len(review)}</span>
-            <span class="hero-fact-label">Waiting for Apple review</span>
+            <span class="hero-fact-num">{len(categories)}</span>
+            <span class="hero-fact-label">Distinct genres</span>
           </div>
           <div>
-            <span class="hero-fact-num">Zero</span>
-            <span class="hero-fact-label">Subscriptions or energy timers</span>
+            <span class="hero-fact-num">Offline</span>
+            <span class="hero-fact-label">Built to play anywhere</span>
           </div>
         </div>
       </div>
 
       <div id="hero-stage" class="hero-stage" aria-label="Featured live games">
         <div class="stage-frame">
-          <div class="stage-backdrop" style="background-image:url('{e(first_backdrop)}')"></div>
           {''.join(stage_slides)}
         </div>
+        <p class="stage-trio-label">Playable Today — Tap to Preview</p>
         <div class="stage-switcher" role="tablist" aria-label="Choose featured live game">
           {''.join(stage_tabs)}
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Browse by Category -->
+  <section id="categories" class="genre-strip-section" aria-label="Browse games by category">
+    <div class="container">
+      <div class="genre-strip-head">
+        <p class="section-kicker" style="margin:0">Browse by Mood &amp; Genre</p>
+        <span class="android-note">Filter live releases and pipeline previews</span>
+      </div>
+      <div id="genre-grid" class="genre-grid" role="group" aria-label="Game categories">
+        {''.join(genre_cards)}
       </div>
     </div>
   </section>
@@ -466,8 +519,8 @@ def render_home(studio: dict, games: list[dict]) -> str:
       <div class="section-header">
         <div>
           <p class="section-kicker">01 · Play Today</p>
-          <h2 class="section-title">Out now on the App Store</h2>
-          <p class="section-lead">Download free, play the opening chapters with zero strings attached, and unlock the full game with one simple purchase if it clicks.</p>
+          <h2 class="section-title">Out now</h2>
+          <p class="section-lead">Download free and jump straight in — crafted around crisp mechanics you grasp in seconds. Available on the App Store, with Android versions coming soon.</p>
         </div>
         <a class="btn btn-ghost" href="{e(studio['appStoreDeveloperUrl'])}" target="_blank" rel="noopener">
           <span>Developer Page on App Store</span>
@@ -483,104 +536,81 @@ def render_home(studio: dict, games: list[dict]) -> str:
     </div>
   </section>
 
-  <!-- Section 2: In Apple Review -->
-  <section id="in-review" class="section section-band">
+  <!-- Section 2: In the Pipeline (3 Curated Games) -->
+  <section id="pipeline" class="section section-band">
     <div class="container">
       <div class="section-header">
         <div>
-          <p class="section-kicker">02 · Arriving Next</p>
-          <h2 class="section-title">Waiting for Apple approval</h2>
-          <p class="section-lead">Five finished games currently in App Store review — from a cosy 23-room mystery manor to a gentle bubble adventure for little hands.</p>
+          <p class="section-kicker">02 · Coming Next</p>
+          <h2 class="section-title">In the pipeline</h2>
+          <p class="section-lead">A look at the next three worlds taking shape at TapTheory — from a gentle bubble adventure for little hands to a 23-room mystery manor and magnetic chain reactions.</p>
         </div>
       </div>
 
-      <div class="review-grid">
-        {''.join(review_cards)}
+      <div class="pipeline-grid">
+        {''.join(pipeline_cards)}
       </div>
     </div>
   </section>
 
-  <!-- Section 3: In the Workshop -->
-  <section id="workshop" class="section">
+  <!-- Section 3: Studio Story & Flexible Craft Promise -->
+  <section id="story" class="section">
     <div class="container">
       <div class="section-header">
         <div>
-          <p class="section-kicker">03 · Coming Soon</p>
-          <h2 class="section-title">In the workshop</h2>
-          <p class="section-lead">Near-launch titles currently in TestFlight and final polish — spanning clockwork physics, shadow courtyards, noir mysteries, and chaotic arcade challenges.</p>
-        </div>
-        <div id="workshop-filters" class="filter-bar" role="group" aria-label="Filter upcoming games by genre">
-          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All ({cat_counts['all']})</button>
-          <button type="button" class="filter-btn" data-filter="puzzles" aria-pressed="false">Calm Puzzles ({cat_counts['puzzles']})</button>
-          <button type="button" class="filter-btn" data-filter="rage" aria-pressed="false">Rage &amp; Arcade ({cat_counts['rage']})</button>
-          <button type="button" class="filter-btn" data-filter="mystery" aria-pressed="false">Story &amp; Mystery ({cat_counts['mystery']})</button>
-        </div>
-      </div>
-
-      <div id="workshop-grid" class="workshop-grid">
-        {''.join(workshop_cards)}
-      </div>
-    </div>
-  </section>
-
-  <!-- Section 4: Studio Story & Promise -->
-  <section id="story" class="section section-band">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <p class="section-kicker">04 · The Studio</p>
+          <p class="section-kicker">03 · The Studio</p>
           <h2 class="section-title">Built to respect your time</h2>
         </div>
       </div>
 
       <div class="story-grid">
         <div class="story-prose reveal">
-          <p><strong>TapTheory Games is an independent studio run by one creator — Alex — out of Abu Dhabi.</strong> It started with a simple frustration: too many mobile games feel designed around timers, pop-ups, and dark patterns instead of a genuinely clever idea.</p>
-          <p>Every game on this workbench begins with a single tactile rule you can grasp in three seconds without reading a manual. Turn a mirror. Topple a standing stone. Follow one strict instruction. Then we push that rule as far as it can go — checking every puzzle with a solver so a solution is always fair and earned.</p>
-          <p>Whether you want ten quiet minutes with a cup of tea on a flight or a chaotic arcade laugh with friends, our goal is the same: small, memorable games you are genuinely glad to keep on your home screen.</p>
+          <p><strong>TapTheory Games is an independent mobile studio run by one creator — Alex — out of Abu Dhabi.</strong> It started with a simple goal: make compact, memorable mobile games built around genuinely clever ideas instead of clutter and busywork.</p>
+          <p>Every game on this workbench begins with one tactile rule you can understand in three seconds without reading a manual. Turn a mirror. Topple a standing stone. Follow one strict instruction. Then we push that rule as far as it can go — testing puzzles thoroughly so every win feels fair and earned.</p>
+          <p>Whether you want ten quiet minutes on a flight, a cosy mystery before bed, or a chaotic arcade laugh with friends, our goal stays the same: small games with big ideas that earn their spot on your home screen.</p>
           <div class="story-signature">
             <div>
               <div class="sig-name">Alex · TapTheory Games</div>
-              <div class="sig-role">Solo indie developer · Abu Dhabi</div>
+              <div class="sig-role">Independent mobile game developer · Abu Dhabi</div>
             </div>
-            <a class="btn btn-ghost" href="/press/">Read Press &amp; Fact Sheet →</a>
+            <a class="btn btn-ghost" href="/press/">Press &amp; Fact Sheet →</a>
           </div>
         </div>
 
-        <div class="promise-ledger reveal" aria-label="The TapTheory Promise">
+        <div class="promise-ledger reveal" aria-label="How we make games">
           <div class="promise-cell">
             <span class="promise-num">01</span>
-            <h3>Play first, buy once</h3>
-            <p>Try opening chapters and daily puzzles free. One optional purchase unlocks the complete game forever. Never a subscription.</p>
+            <h3>Free to start</h3>
+            <p>Download and try every game right away with clear, straightforward options — never sneaky subscriptions or surprise traps.</p>
           </div>
           <div class="promise-cell">
             <span class="promise-num">02</span>
-            <h3>Built for offline</h3>
-            <p>Flights, commutes, and quiet nights. No accounts to register, no forced logins, and your progress stays privately on your iPhone.</p>
+            <h3>Understood in 3 seconds</h3>
+            <p>Every title teaches through play rather than text walls, so your very first tap feels immediately intuitive.</p>
           </div>
           <div class="promise-cell">
             <span class="promise-num">03</span>
-            <h3>No dark patterns</h3>
-            <p>No energy timers, no loot boxes, no fake countdowns, and no pay-to-win walls. Most titles have zero ads of any kind.</p>
+            <h3>Made to play anywhere</h3>
+            <p>Designed for flights, commutes, and quiet breaks — quick to resume, offline friendly, and no account hoops.</p>
           </div>
           <div class="promise-cell">
             <span class="promise-num">04</span>
             <h3>Original mechanics</h3>
-            <p>Every title is crafted around its own fresh physical or logical verb — never a reskinned copycat.</p>
+            <p>Every game starts from a fresh physical, logical, or comedic twist — never a reskinned copycat.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Section 5: Follow & Support -->
+  <!-- Section 4: Follow & Android Updates -->
   <section id="connect" class="section-tight">
     <div class="container">
       <div class="connect-band reveal">
         <div>
-          <p class="section-kicker">Follow the Releases</p>
-          <h2>Watch new worlds take shape</h2>
-          <p>We share daily puzzle clips, launch announcements, and behind-the-scenes previews across our studio channels — or reach out directly anytime for player support or press inquiries.</p>
+          <p class="section-kicker">Follow the Journey</p>
+          <h2>New releases &amp; Android launch updates</h2>
+          <p>We post daily gameplay clips, puzzle challenges, and launch announcements on our studio channels — follow along to catch new releases and Android launch dates first.</p>
         </div>
         <div class="social-links">
           <a class="social-pill" href="{e(soc['instagram']['url'])}" target="_blank" rel="noopener">
@@ -616,7 +646,6 @@ def render_game_page(game: dict, studio: dict, all_games: list[dict]) -> str:
     canonical_path = f"/{game['slug']}/"
     og_img = game.get("heroImage") or game["screenshots"][0]["src"]
 
-    # Primary CTA depends honestly on real launch status
     if game["status"] == "live" and store_link:
         cta_html = f"""
           <a id="game-download-btn" class="btn btn-primary" href="{e(store_link)}" target="_blank" rel="noopener">
@@ -626,29 +655,32 @@ def render_game_page(game: dict, studio: dict, all_games: list[dict]) -> str:
           <button type="button" class="btn btn-secondary" data-copy-url="{e(studio['url'] + canonical_path)}">
             <span>Share Game Link</span>
           </button>"""
-    elif game["status"] == "review":
+    else:
         cta_html = f"""
           <a class="btn btn-primary" href="/#live-games">
-            <span>Play Our Live Games Meanwhile</span>
+            <span>Play Our Live Games</span>
             {ARROW_RIGHT_SVG}
           </a>
           <a class="btn btn-secondary" href="{e(studio['socials']['instagram']['url'])}" target="_blank" rel="noopener">
             <span>Follow Launch Updates</span>
           </a>"""
-    else:
-        cta_html = f"""
-          <a class="btn btn-primary" href="/#live-games">
-            <span>Explore Games Out Now</span>
-            {ARROW_RIGHT_SVG}
-          </a>
-          <a class="btn btn-secondary" href="{e(studio['socials']['youtube']['url'])}" target="_blank" rel="noopener">
-            <span>Watch Previews on YouTube</span>
-          </a>"""
 
-    # Screenshots gallery
-    shots_html = []
+    # Media gallery: live gameplay video first (if available) + clickable screenshots
+    gallery_items = []
+    if game.get("video"):
+        gallery_items.append(f"""
+          <div class="gallery-item">
+            <div class="gallery-frame">
+              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="{e(game['screenshots'][0]['src'])}" aria-label="{e(game['title'])} gameplay preview">
+                <source src="{e(game['video'])}" type="video/mp4">
+              </video>
+              <span class="video-badge">Gameplay</span>
+            </div>
+            <span class="gallery-caption">Live gameplay preview</span>
+          </div>""")
+
     for idx, s in enumerate(game["screenshots"], start=1):
-        shots_html.append(f"""
+        gallery_items.append(f"""
           <button type="button" class="gallery-item" data-lightbox-src="{e(s['src'])}" data-lightbox-caption="{e(s['caption'])}" aria-label="Enlarge screenshot {idx}: {e(s['caption'])}">
             <div class="gallery-frame">
               <img src="{e(s['src'])}" alt="{e(game['title'])} — {e(s['caption'])}"{' fetchpriority="high"' if idx <= 2 else ' loading="lazy"'}>
@@ -660,24 +692,37 @@ def render_game_page(game: dict, studio: dict, all_games: list[dict]) -> str:
     highlights_html = "".join(f"<li>{e(h)}</li>" for h in game["highlights"])
     pills_html = "".join(f'<span class="pill">{e(p)}</span>' for p in game["pills"])
 
-    # Related games: prefer live games first, then same category, excluding self
-    related = [g for g in all_games if g["slug"] != game["slug"]]
-    related.sort(key=lambda x: (0 if x["status"] == "live" else 1 if x["status"] == "review" else 2, 0 if x["category"] == game["category"] else 1))
+    # Desktop QR Code box for live games
+    qr_box_html = ""
+    if game.get("qrCode") and store_link:
+        qr_box_html = f"""
+        <div class="qr-box">
+          <img src="{e(game['qrCode'])}" alt="Scan QR code to open {e(game['title'])} on the App Store" width="84" height="84">
+          <div class="qr-box-text">
+            <strong>Scan on your phone</strong>
+            <span>Point your camera to open {e(game['shortTitle'])} on the App Store. Android coming soon.</span>
+          </div>
+        </div>"""
+
+    # Related games: ONLY from public lineup (live + pipeline) so hidden games stay out of sight
+    public_pool = [g for g in all_games if g["status"] in ("live", "pipeline") and g["slug"] != game["slug"]]
+    game_cats = set(game.get("categories", []))
+    public_pool.sort(key=lambda x: (0 if x["status"] == "live" else 1, 0 if (set(x["categories"]) & game_cats) else 1))
     related_cards = []
-    for r in related[:3]:
+    for r in public_pool[:3]:
         related_cards.append(f"""
-          <a class="workshop-card" href="/{e(r['slug'])}/">
-            <div class="workshop-top">
-              <img class="app-icon app-icon-sm" src="{e(r['icon'])}" alt="{e(r['title'])} icon" width="48" height="48" loading="lazy">
+          <a class="compact-card" href="/{e(r['slug'])}/">
+            <div class="compact-top">
+              <img class="app-icon app-icon-sm" src="{e(r['icon'])}" alt="{e(r['title'])} icon" width="46" height="46" loading="lazy">
               <div>
                 {status_badge(r)}
-                <h3 style="margin-top:6px">{e(r['title'])}</h3>
+                <h3>{e(r['title'])}</h3>
               </div>
             </div>
-            <p class="workshop-copy">{e(r['tagline'])}</p>
-            <div class="workshop-foot">
+            <p class="compact-copy">{e(r['tagline'])}</p>
+            <div class="compact-foot">
               <span>{e(r['categoryLabel'])}</span>
-              <span class="review-more">Explore →</span>
+              <span class="link-more">Explore →</span>
             </div>
           </a>""")
 
@@ -717,17 +762,16 @@ def render_game_page(game: dict, studio: dict, all_games: list[dict]) -> str:
   <section class="game-hero">
     <div class="container">
       <a class="breadcrumb" href="/">← All TapTheory Games</a>
-      <div class="game-hero-layout">
-        <div class="game-hero-head">
-          <img class="app-icon app-icon-lg" src="{e(game['icon'])}" alt="{e(game['title'])} app icon" width="84" height="84">
-          <div>
-            {status_badge(game)}
-            <h1 class="game-hero-title">{e(game['title'])}</h1>
-            <p class="game-hero-lede">{e(game['tagline'])}</p>
-            <div class="hero-actions" style="margin-bottom:0">
-              {cta_html}
-            </div>
+      <div class="game-hero-head">
+        <img class="app-icon app-icon-lg" src="{e(game['icon'])}" alt="{e(game['title'])} app icon" width="84" height="84">
+        <div>
+          {status_badge(game)}
+          <h1 class="game-hero-title">{e(game['title'])}</h1>
+          <p class="game-hero-lede">{e(game['tagline'])}</p>
+          <div class="hero-actions" style="margin-bottom:8px">
+            {cta_html}
           </div>
+          <p class="android-note">{'Available on iOS · Android coming soon' if game['status'] == 'live' else 'Coming to mobile (iOS &amp; Android)'}</p>
         </div>
       </div>
 
@@ -738,7 +782,7 @@ def render_game_page(game: dict, studio: dict, all_games: list[dict]) -> str:
         </div>
         <div class="fact-item">
           <span>Platform</span>
-          <strong>iPhone (iOS)</strong>
+          <strong>iOS · Android coming soon</strong>
         </div>
         <div class="fact-item">
           <span>Age Rating</span>
@@ -749,18 +793,18 @@ def render_game_page(game: dict, studio: dict, all_games: list[dict]) -> str:
           <strong>{e(game['releaseDate'])}</strong>
         </div>
         <div class="fact-item">
-          <span>Model</span>
+          <span>Access</span>
           <strong>{e(game['priceSummary'])}</strong>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="gallery-section" aria-label="Game screenshots">
+  <section class="gallery-section" aria-label="Game media">
     <div class="container">
-      <p class="section-kicker">Screenshots · Tap any frame to enlarge</p>
+      <p class="section-kicker">Preview &amp; Screenshots · Tap any image to enlarge</p>
       <div class="gallery-rail">
-        {''.join(shots_html)}
+        {''.join(gallery_items)}
       </div>
     </div>
   </section>
@@ -776,11 +820,12 @@ def render_game_page(game: dict, studio: dict, all_games: list[dict]) -> str:
         </ul>
       </div>
 
-      <aside class="fair-deal-panel" aria-label="Fair deal and support links">
-        <h2>The Fair Deal</h2>
+      <aside class="fair-deal-panel" aria-label="Game details and support links">
+        <h2>Good to Know</h2>
         <div class="pill-row">{pills_html}</div>
         <p>{e(game['fairDealNote'])}</p>
         {f'<a class="btn btn-primary" href="{e(store_link)}" target="_blank" rel="noopener">{APPLE_SVG}<span>Get on App Store</span></a>' if store_link else ''}
+        {qr_box_html}
         <div class="panel-links">
           <a href="{e(game['supportPath'])}"><span>Game Support &amp; FAQ</span><span>→</span></a>
           <a href="{e(game['privacyPath'])}"><span>Privacy Policy</span><span>→</span></a>
@@ -795,12 +840,132 @@ def render_game_page(game: dict, studio: dict, all_games: list[dict]) -> str:
       <div class="section-header" style="margin-bottom:28px">
         <div>
           <p class="section-kicker">More from TapTheory</p>
-          <h2 class="section-title" style="font-size:clamp(24px,3vw,32px)">Keep exploring the studio</h2>
+          <h2 class="section-title" style="font-size:clamp(24px,3vw,32px)">Keep exploring</h2>
         </div>
-        <a class="btn btn-ghost" href="/">View all games →</a>
+        <a class="btn btn-ghost" href="/">Back to Home →</a>
       </div>
-      <div class="workshop-grid">
+      <div class="related-grid">
         {''.join(related_cards)}
+      </div>
+    </div>
+  </section>
+</main>
+
+{render_footer(studio)}
+</body>
+</html>
+"""
+
+
+def render_support_hub(studio: dict, games: list[dict]) -> str:
+    """Upgraded Studio Support Hub preserving every Lighthouse Keeper FAQ verbatim."""
+    public_games = [g for g in games if g["status"] in ("live", "pipeline")]
+    cards = []
+    for g in public_games:
+        href = "#lighthouse-faq" if g["slug"] == "lighthouse-keeper" else g["supportPath"]
+        cards.append(f"""
+        <a class="compact-card" href="{e(href)}">
+          <div class="compact-top">
+            <img class="app-icon app-icon-sm" src="{e(g['icon'])}" alt="{e(g['title'])} icon" width="46" height="46" loading="lazy">
+            <div>
+              {status_badge(g)}
+              <h3>{e(g['title'])}</h3>
+            </div>
+          </div>
+          <p class="compact-copy">{e(g['categoryLabel'])} · Support, restore purchases &amp; privacy</p>
+          <div class="compact-foot">
+            <span>{'Jump to FAQ below' if g['slug'] == 'lighthouse-keeper' else 'Open support page'}</span>
+            <span class="link-more">Help →</span>
+          </div>
+        </a>""")
+
+    head = render_head(
+        title="Support · TapTheory Games",
+        description="Player help, FAQs, purchase restoration, and contact support for Lighthouse Keeper: Mystery, Runefall, One Job: Strict Teacher, and other TapTheory Games titles.",
+        canonical_path="/support.html",
+        studio=studio,
+    )
+
+    return f"""{head}
+<body>
+{render_header(studio, active="support")}
+
+<main id="main-content">
+  <section class="game-hero">
+    <div class="container">
+      <a class="breadcrumb" href="/">← Back to TapTheory Games</a>
+      <p class="hero-eyebrow">Player Support Hub</p>
+      <h1 class="game-hero-title">How can we help?</h1>
+      <p class="game-hero-lede">Need help, stuck on a level, or spotted a bug? Email <a href="mailto:{e(studio['email'])}">{e(studio['email'])}</a> with your phone model and what happened, and we'll reply as soon as we can.</p>
+      <div class="hero-actions" style="margin-bottom:0">
+        <a class="btn btn-primary" href="mailto:{e(studio['email'])}?subject=TapTheory%20Games%20Support">
+          {MAIL_SVG}
+          <span>Email {e(studio['email'])}</span>
+        </a>
+        <a class="btn btn-secondary" href="/privacy.html">
+          <span>Studio Privacy Policy</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:28px">
+        <div>
+          <p class="section-kicker">Pick a Game</p>
+          <h2 class="section-title" style="font-size:clamp(24px,3.2vw,34px)">Game support &amp; guides</h2>
+        </div>
+      </div>
+      <div class="related-grid">
+        {''.join(cards)}
+      </div>
+    </div>
+  </section>
+
+  <section id="lighthouse-faq" class="section-tight section-band">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:28px">
+        <div>
+          <p class="section-kicker">Lighthouse Keeper: Mystery</p>
+          <h2 class="section-title" style="font-size:clamp(24px,3.2vw,34px)">Common questions</h2>
+        </div>
+        <a class="btn btn-ghost" href="/lighthouse-keeper/">View Game Page →</a>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>I'm stuck on a puzzle</h3>
+          <p>Tap <strong>Hint</strong> to see one piece to turn. Hints cost one lamp oil. You earn oil by finishing new puzzles, keeping the Night Watch, and from some achievements. You can also watch a short advert for +2 oil (with the full story, you get it without the advert, 3 times a day).</p>
+        </div>
+        <div class="faq-item">
+          <h3>A gate has shut and I can't finish</h3>
+          <p>In Chapter 5, lighting lamps in the wrong order can shut a gate for good. Tap <strong>Undo</strong> or <strong>Reset</strong> to try another order. Hints are free while you're shut out.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How does the tide work?</h3>
+          <p>In Chapter 4, every move moves the tide. Mirrors with wave marks go under water, and light passes straight over them. Tap <strong>Wait</strong> to let the tide move without turning anything.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Will I lose my progress?</h3>
+          <p>Progress is saved on your phone. It stays when you close the game, but it is deleted if you uninstall the app or use Settings → Reset all progress.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I unlock Chapters 4–10?</h3>
+          <p>Chapters 1–3 and the Night Watch are free. Finish Chapter 3, or tap a locked chapter on the map, to see the one-time purchase "The full story". It opens Chapters 4–10 and the Lantern Trials, and gives advert rewards without adverts. No subscription.</p>
+        </div>
+        <div class="faq-item">
+          <h3>I bought the full story but it's locked again</h3>
+          <p>On a new phone or after reinstalling, tap <strong>Restore purchase</strong> (in Settings, in the Keeper's Shop, or on the unlock card) while signed in with the same Apple Account. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I change my advert choices?</h3>
+          <p>Yes: Settings → Privacy &amp; adverts. See our <a href="/privacy.html">Privacy Policy</a> for details.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Daily reminders</h3>
+          <p>Turn them on or off in Settings → Daily reminder, or in your phone's notification settings.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -814,7 +979,7 @@ def render_game_page(game: dict, studio: dict, all_games: list[dict]) -> str:
 
 def render_press_page(studio: dict, games: list[dict]) -> str:
     live = [g for g in games if g["status"] == "live"]
-    review = [g for g in games if g["status"] == "review"]
+    pipeline = [g for g in games if g["status"] == "pipeline"]
 
     live_assets_html = []
     for g in live:
@@ -832,10 +997,10 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
           </div>
         </div>""")
 
-    review_list = ", ".join(g["title"] for g in review)
+    pipeline_list = ", ".join(g["title"] for g in pipeline)
     head = render_head(
         title="Press & Creator Kit · TapTheory Games",
-        description="Official studio fact sheet, bios, logos, and high-resolution game icons for journalists, reviewers, and content creators covering TapTheory Games.",
+        description="Official studio fact sheet, bios, shareable studio artwork, and high-resolution game icons for journalists, reviewers, and creators covering TapTheory Games.",
         canonical_path="/press/",
         studio=studio,
     )
@@ -850,14 +1015,14 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
       <a class="breadcrumb" href="/">← Back to TapTheory Games</a>
       <p class="hero-eyebrow">Press &amp; Creator Kit</p>
       <h1 class="game-hero-title">TapTheory Games Fact Sheet</h1>
-      <p class="game-hero-lede">Everything reviewers, journalists, and mobile game creators need to cover TapTheory Games. Feel free to use our icons, screenshots, and studio bio freely in articles, reviews, and videos.</p>
+      <p class="game-hero-lede">Everything reviewers, journalists, and mobile game creators need to cover TapTheory Games. Icons, screenshots, and our studio share image are free to use in articles, reviews, and videos.</p>
       <div class="hero-actions" style="margin-bottom:0">
-        <a class="btn btn-primary" href="mailto:{e(studio['email'])}?subject=Press%20Inquiry%20%E2%80%94%20TapTheory%20Games">
+        <a class="btn btn-primary" href="mailto:{e(studio['email'])}?subject=Press%20%26%20Creator%20Inquiry%20%E2%80%94%20TapTheory%20Games">
           {MAIL_SVG}
-          <span>Contact for Review Codes</span>
+          <span>Press &amp; Creator Inquiries</span>
         </a>
         <a class="btn btn-secondary" href="/assets/media/og-card.jpg" download>
-          <span>Download Studio Banner (1200×630)</span>
+          <span>Download Share Image (1200×630)</span>
         </a>
       </div>
     </div>
@@ -871,16 +1036,16 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
           <p><strong>Studio Name:</strong> {e(studio['name'])}</p>
           <p><strong>Founder:</strong> {e(studio['founder'])} ({e(studio['sellerName'])})</p>
           <p><strong>Based in:</strong> {e(studio['location'])}, UAE</p>
-          <p><strong>Platforms:</strong> iOS (iPhone)</p>
-          <p><strong>Business Model:</strong> Free to start, single one-time unlock, offline play, no subscriptions or dark patterns</p>
-          <p><strong>Press Contact:</strong> <a href="mailto:{e(studio['email'])}">{e(studio['email'])}</a></p>
+          <p><strong>Platforms:</strong> iOS (Android coming soon)</p>
+          <p><strong>Genres:</strong> Calm Puzzles, Rage &amp; Arcade, Story &amp; Mystery, Kids</p>
+          <p><strong>Contact:</strong> <a href="mailto:{e(studio['email'])}">{e(studio['email'])}</a></p>
         </div>
 
         <div class="press-card">
           <h2>Official Bio</h2>
-          <p><strong>One-liner:</strong> TapTheory Games is a solo independent mobile game studio crafting fair, offline puzzle, mystery, and arcade games for iPhone.</p>
-          <p><strong>Short bio:</strong> Founded by Alex in Abu Dhabi, TapTheory Games builds handcrafted iPhone games anchored in original mechanics you can learn in three seconds. Every title follows a simple fair-to-play promise: download free, play the opening chapters with zero timers or dark patterns, and unlock the full game once if you love it.</p>
-          <p><strong>Coming next (in Apple review):</strong> {e(review_list)}.</p>
+          <p><strong>One-liner:</strong> TapTheory Games is an independent mobile game studio crafting handcrafted puzzle, rage, mystery, and kids games.</p>
+          <p><strong>Short bio:</strong> Founded by Alex in Abu Dhabi, TapTheory Games builds compact, original mobile games anchored in crisp mechanics you can learn in three seconds. Every title is free to start, offline friendly, and designed to respect players' time.</p>
+          <p><strong>In the pipeline:</strong> {e(pipeline_list)}.</p>
         </div>
       </div>
     </div>
@@ -892,7 +1057,7 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
         <div>
           <p class="section-kicker">Live Releases</p>
           <h2 class="section-title">Released Game Assets</h2>
-          <p class="section-lead">Download crisp icons below, or open any game's dedicated page to browse and save full screenshots.</p>
+          <p class="section-lead">Download high-resolution icons below, or open any game's dedicated page to browse screenshots and gameplay previews.</p>
         </div>
       </div>
       <div class="press-asset-grid">
@@ -911,7 +1076,7 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
 def render_404(studio: dict) -> str:
     head = render_head(
         title="Page Not Found · TapTheory Games",
-        description="The page you're looking for couldn't be found. Browse all TapTheory Games for iPhone.",
+        description="The page you're looking for couldn't be found. Browse TapTheory Games for mobile.",
         canonical_path="/404.html",
         studio=studio,
     )
@@ -922,7 +1087,7 @@ def render_404(studio: dict) -> str:
   <div class="container" style="text-align:center;max-width:620px;padding:60px 24px">
     <p class="section-kicker">404 · Off the Map</p>
     <h1 class="section-title" style="margin-bottom:16px">The lantern doesn't reach here</h1>
-    <p class="section-lead" style="margin:0 auto 30px">We couldn't find that page, but all our live and upcoming iPhone games are right back at the harbour.</p>
+    <p class="section-lead" style="margin:0 auto 30px">We couldn't find that page, but all our live and upcoming mobile games are right back at the harbour.</p>
     <div class="hero-actions" style="justify-content:center">
       <a class="btn btn-primary" href="/">Return Home</a>
       <a class="btn btn-secondary" href="/#live-games">Explore Live Games</a>
@@ -945,7 +1110,8 @@ def render_sitemap(studio: dict, games: list[dict]) -> str:
         f"{base}/privacy.html",
     ]
     for g in games:
-        urls.append(f"{base}/{g['slug']}/")
+        if g["status"] in ("live", "pipeline"):
+            urls.append(f"{base}/{g['slug']}/")
     items = "\n".join(
         f"  <url><loc>{e(u)}</loc><lastmod>{today}</lastmod></url>" for u in urls
     )
@@ -959,26 +1125,31 @@ def render_sitemap(studio: dict, games: list[dict]) -> str:
 def main() -> None:
     payload = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     studio = payload["studio"]
+    categories = payload["categories"]
     games = payload["games"]
 
     # 1. Home page
-    (ROOT / "index.html").write_text(render_home(studio, games), encoding="utf-8")
+    (ROOT / "index.html").write_text(render_home(studio, categories, games), encoding="utf-8")
     print("Built index.html")
 
-    # 2. All 20 game landing pages (never touches privacy/ or support/ files)
+    # 2. All 20 game landing pages (direct URLs work cleanly; only live + pipeline are public on home/sitemap)
     for g in games:
         g_dir = ROOT / g["slug"]
         g_dir.mkdir(parents=True, exist_ok=True)
         (g_dir / "index.html").write_text(render_game_page(g, studio, games), encoding="utf-8")
     print(f"Built {len(games)} game pages")
 
-    # 3. Press Kit page
+    # 3. Upgraded Studio Support Hub (preserves Lighthouse Keeper FAQ verbatim)
+    (ROOT / "support.html").write_text(render_support_hub(studio, games), encoding="utf-8")
+    print("Built support.html")
+
+    # 4. Press Kit page
     press_dir = ROOT / "press"
     press_dir.mkdir(parents=True, exist_ok=True)
     (press_dir / "index.html").write_text(render_press_page(studio, games), encoding="utf-8")
     print("Built press/index.html")
 
-    # 4. 404, sitemap, robots
+    # 5. 404, sitemap, robots
     (ROOT / "404.html").write_text(render_404(studio), encoding="utf-8")
     (ROOT / "sitemap.xml").write_text(render_sitemap(studio, games), encoding="utf-8")
     (ROOT / "robots.txt").write_text(

@@ -335,12 +335,12 @@
       "title": "Escape the Manor",
       "shortTitle": "Escape the Manor",
       "tagline": "23 hand-painted rooms, hidden family letters, and quiet mysteries behind every lock.",
-      "status": "pipeline",
+      "status": "live",
       "categories": [
         "mystery"
       ],
       "categoryLabel": "Story & Mystery",
-      "releaseDate": "In the Pipeline",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "First 3 rooms free · Optional full-manor unlock",
       "craftStats": [
@@ -388,7 +388,9 @@
           "src": "/assets/media/escape-the-manor/shot-4.webp",
           "caption": "Unlock the Heart of the Manor"
         }
-      ]
+      ],
+      "appStoreId": "6835403810",
+      "pressIcon": "/assets/media/escape-the-manor/icon-512.png"
     },
     {
       "slug": "tapnetic",
@@ -455,12 +457,12 @@
       "title": "Fallwise",
       "shortTitle": "Fallwise",
       "tagline": "Everything falls. You decide which way.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "puzzles"
       ],
       "categoryLabel": "Physics Puzzle",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "Chapter 1, Daily Drop & Tinker Table free",
       "accent": "#e09c52",
@@ -503,19 +505,21 @@
           "src": "/assets/media/fallwise/shot-4.webp",
           "caption": "Clockwork chapters and intricate rooms"
         }
-      ]
+      ],
+      "appStoreId": "6838753073",
+      "pressIcon": "/assets/media/fallwise/icon-512.png"
     },
     {
       "slug": "foldwright",
       "title": "Foldwright: Jewel Garden",
       "shortTitle": "Foldwright",
       "tagline": "Turn the garden. Let the golden medallion fall home.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "puzzles"
       ],
       "categoryLabel": "Calm Puzzle",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "First 3 gardens & Daily Jewel free",
       "accent": "#4cc7a6",
@@ -558,19 +562,21 @@
           "src": "/assets/media/foldwright/shot-4.webp",
           "caption": "Ten handcrafted jewel gardens to master"
         }
-      ]
+      ],
+      "appStoreId": "6837651203",
+      "pressIcon": "/assets/media/foldwright/icon-512.png"
     },
     {
       "slug": "over-easy",
       "title": "Over Easy: 1,000m Egg Climb",
       "shortTitle": "Over Easy",
       "tagline": "One egg. One kitchen. 1,000 metres. Zero mercy.",
-      "status": "hidden",
+      "status": "pipeline",
       "categories": [
         "rage"
       ],
       "categoryLabel": "Rage & Arcade",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "In the Pipeline",
       "ageRating": "4+",
       "priceSummary": "First 25m free · Optional full unlock",
       "accent": "#f5b841",

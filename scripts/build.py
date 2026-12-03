@@ -101,7 +101,7 @@ def status_badge(game: dict) -> str:
     if st == "live":
         return '<span class="status-tag status-live">Out Now</span>'
     if st == "pipeline":
-        return '<span class="status-tag status-pipeline">In the Pipeline</span>'
+        return '<span class="status-tag status-pipeline">Coming Soon</span>'
     return '<span class="status-tag status-upcoming">Coming Soon</span>'
 
 
@@ -163,7 +163,7 @@ def render_header(studio: dict, active: str = "") -> str:
     </button>
     <nav id="nav-links" class="nav-links" aria-label="Primary">
       <a href="/#live-games"{' aria-current="page"' if active == 'games' else ''}>Out Now</a>
-      <a href="/#pipeline">In the Pipeline</a>
+      <a href="/#pipeline">Coming Soon</a>
       <a href="/#story">Our Story</a>
       <a href="/press/"{' aria-current="page"' if active == 'press' else ''}>Press Kit</a>
       <a href="/support.html"{' aria-current="page"' if active == 'support' else ''}>Support</a>
@@ -185,24 +185,25 @@ def render_footer(studio: dict) -> str:
         {EMBLEM_SVG}
         <span class="brand-wordmark">
           <span class="brand-title">TapTheory</span>
-          <span class="brand-sub">Small games. Big ideas.</span>
+          <span class="brand-sub">just 5 minutes</span>
         </span>
       </a>
       <div class="footer-links" aria-label="Footer navigation">
         <a href="/#live-games">Out Now</a>
-        <a href="/#pipeline">In the Pipeline</a>
+        <a href="/#pipeline">Coming Soon</a>
         <a href="/#story">Our Story</a>
         <a href="/press/">Press Kit</a>
         <a href="/support.html">Support</a>
         <a href="/privacy.html">Privacy Policy</a>
         <a href="{e(soc['instagram']['url'])}" target="_blank" rel="noopener">Instagram</a>
         <a href="{e(soc['youtube']['url'])}" target="_blank" rel="noopener">YouTube</a>
+        <!-- TikTok: currently @showmesomewhereclips — update to @taptheorygames after ~20 Dec 2026 rename -->
         <a href="{e(soc['tiktok']['url'])}" target="_blank" rel="noopener">TikTok</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 {e(studio['name'])} · Independent mobile game studio in {e(studio['location'])}.</span>
-      <span>Contact: <a href="mailto:{e(studio['email'])}">{e(studio['email'])}</a></span>
+      <span>{e(studio.get('footerSignoff', 'new games and videos every week. see you at 2am.'))}</span>
+      <span>© 2026 {e(studio['name'])} · <a href="mailto:{e(studio['email'])}">{e(studio['email'])}</a></span>
     </div>
   </div>
 </footer>
@@ -304,17 +305,27 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
     lead_qr = (
         f'<button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="{e(lead["qrCode"])}" data-qr-title="{e(lead["title"])}">'
         f'{QR_SVG}<span>Scan QR</span></button>'
+        if lead.get("qrCode")
+        else ""
     )
-    flagship_html = f"""
-      <article class="flagship-card reveal" data-categories="{e(lead_cats)}">
-        <div class="flagship-media">
-          <img class="flagship-media-bg" src="{e(lead['heroImage'])}" alt="Kestrel Rock painted lighthouse at night" loading="lazy">
-          <div class="flagship-media-fade"></div>
-          <div class="flagship-video-phone">
+    lead_bg = lead.get("heroImage") or lead["screenshots"][0]["src"]
+    if lead.get("video"):
+        lead_phone_media = f"""
             <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="{e(lead['screenshots'][1]['src'])}" aria-label="{e(lead['title'])} gameplay clip">
               <source src="{e(lead['video'])}" type="video/mp4">
             </video>
-            <span class="video-badge">Gameplay</span>
+            <span class="video-badge">Gameplay</span>"""
+    else:
+        lead_phone_media = f"""
+            <img src="{e(lead['screenshots'][1]['src'])}" alt="{e(lead['screenshots'][1]['caption'])}" loading="lazy" style="width:100%;height:100%;object-fit:cover">"""
+
+    flagship_html = f"""
+      <article class="flagship-card reveal" data-categories="{e(lead_cats)}">
+        <div class="flagship-media">
+          <img class="flagship-media-bg" src="{e(lead_bg)}" alt="{e(lead['title'])}" loading="lazy">
+          <div class="flagship-media-fade"></div>
+          <div class="flagship-video-phone">
+            {lead_phone_media}
           </div>
         </div>
         <div class="flagship-body">
@@ -423,7 +434,7 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
             {previews}
           </div>
           <div class="pipeline-body">
-            <span class="status-tag status-pipeline">In the Pipeline</span>
+            <span class="status-tag status-pipeline">Coming Soon</span>
             <div class="pipeline-head">
               <img class="app-icon app-icon-sm" src="{e(g['icon'])}" alt="{e(g['title'])} icon" width="46" height="46" loading="lazy">
               <div>
@@ -457,8 +468,8 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
     }
 
     head = render_head(
-        title="TapTheory Games — Small games. Big ideas.",
-        description="Independent mobile game studio crafting handcrafted puzzle, rage, mystery, and kids games. Play Lighthouse Keeper: Mystery, Runefall, and One Job: Strict Teacher — Android coming soon.",
+        title="TapTheory Games: iPhone games for when you said 'just 5 minutes'",
+        description='games for when you said "just 5 minutes" 🙃 it\'s been 40. small iPhone games that are very hard to put down.',
         canonical_path="/",
         studio=studio,
         json_ld=org_ld,
@@ -473,32 +484,32 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <p class="hero-eyebrow">Independent Mobile Game Studio</p>
-        <h1 class="hero-title">Small games.<br><em>Big ideas.</em></h1>
-        <p class="hero-copy">{e(studio['subhead'])}</p>
+        <p class="hero-eyebrow">TapTheory Games</p>
+        <h1 class="hero-title">games for when you said &ldquo;just 5 minutes&rdquo; 🙃<br><em>it&rsquo;s been 40.</em></h1>
+        <p class="hero-copy">small iPhone games that are very hard to put down. pick your trap 👇</p>
         <div class="hero-actions">
           <a id="cta-explore-live" class="btn btn-primary" href="#live-games">
-            <span>Explore Live Games</span>
+            <span>pick your trap</span>
             {ARROW_RIGHT_SVG}
           </a>
           <a id="cta-app-store-dev" class="btn btn-secondary" href="{e(studio['appStoreDeveloperUrl'])}" target="_blank" rel="noopener">
             {APPLE_SVG}
-            <span>All Games on App Store</span>
+            <span>all games on the App Store</span>
           </a>
         </div>
-        <p class="hero-platform-note"><strong>Available on iOS</strong> · Android coming soon</p>
+        <p class="hero-platform-note">on iPhone · Android coming soon</p>
         <div class="hero-facts" aria-label="Studio highlights">
           <div>
             <span class="hero-fact-num">{len(live)}</span>
-            <span class="hero-fact-label">Games out now</span>
+            <span class="hero-fact-label">live on the App Store</span>
           </div>
           <div>
-            <span class="hero-fact-num">{len(categories)}</span>
-            <span class="hero-fact-label">Distinct genres</span>
+            <span class="hero-fact-num">{len(pipeline)}</span>
+            <span class="hero-fact-label">coming soon</span>
           </div>
           <div>
-            <span class="hero-fact-num">Offline</span>
-            <span class="hero-fact-label">Built to play anywhere</span>
+            <span class="hero-fact-num">2am</span>
+            <span class="hero-fact-label">peak &ldquo;one more level&rdquo; hour</span>
           </div>
         </div>
       </div>
@@ -507,7 +518,7 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
         <div class="stage-frame">
           {''.join(stage_slides)}
         </div>
-        <p class="stage-trio-label">Playable Today — Tap to Preview</p>
+        <p class="stage-trio-label">tap a trap to preview</p>
         <div class="stage-switcher" role="tablist" aria-label="Choose featured live game">
           {''.join(stage_tabs)}
         </div>
@@ -519,8 +530,8 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
   <section id="categories" class="genre-strip-section" aria-label="Browse games by category">
     <div class="container">
       <div class="genre-strip-head">
-        <p class="section-kicker" style="margin:0">Browse by Mood &amp; Genre</p>
-        <span class="android-note">Filter live releases and pipeline previews</span>
+        <p class="section-kicker" style="margin:0">browse by mood</p>
+        <span class="android-note">pick a genre</span>
       </div>
       <div id="genre-grid" class="genre-grid" role="group" aria-label="Game categories">
         {''.join(genre_cards)}
@@ -533,12 +544,12 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
     <div class="container">
       <div class="section-header">
         <div>
-          <p class="section-kicker">01 · Play Today</p>
-          <h2 class="section-title">Out now</h2>
-          <p class="section-lead">Download free and jump straight in — crafted around crisp mechanics you grasp in seconds. Available on the App Store, with Android versions coming soon.</p>
+          <p class="section-kicker">01 · out now</p>
+          <h2 class="section-title">live on the App Store</h2>
+          <p class="section-lead">open one for five minutes. look up 40 minutes later. download on the App Store (Android coming soon).</p>
         </div>
         <a class="btn btn-ghost" href="{e(studio['appStoreDeveloperUrl'])}" target="_blank" rel="noopener">
-          <span>Developer Page on App Store</span>
+          <span>App Store developer page</span>
           {ARROW_RIGHT_SVG}
         </a>
       </div>
@@ -551,14 +562,14 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
     </div>
   </section>
 
-  <!-- Section 2: In the Pipeline (3 Curated Games) -->
+  <!-- Section 2: Coming Soon -->
   <section id="pipeline" class="section section-band">
     <div class="container">
       <div class="section-header">
         <div>
-          <p class="section-kicker">02 · Coming Next</p>
-          <h2 class="section-title">In the pipeline</h2>
-          <p class="section-lead">A look at the next three worlds taking shape at TapTheory — from a gentle bubble adventure for little hands to a 23-room mystery manor and magnetic chain reactions.</p>
+          <p class="section-kicker">02 · coming soon</p>
+          <h2 class="section-title">next up</h2>
+          <p class="section-lead">currently in the works — coming soon to iPhone.</p>
         </div>
       </div>
 
@@ -568,64 +579,64 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
     </div>
   </section>
 
-  <!-- Section 3: Studio Story & Flexible Craft Promise -->
+  <!-- Section 3: Studio Story -->
   <section id="story" class="section">
     <div class="container">
       <div class="section-header">
         <div>
-          <p class="section-kicker">03 · The Studio</p>
-          <h2 class="section-title">Built to respect your time</h2>
+          <p class="section-kicker">03 · the studio</p>
+          <h2 class="section-title">built for &ldquo;just one more&rdquo;</h2>
         </div>
       </div>
 
       <div class="story-grid">
         <div class="story-prose reveal">
-          <p><strong>TapTheory Games is an independent mobile studio run by one creator — Alex — out of Abu Dhabi.</strong> It started with a simple goal: make compact, memorable mobile games built around genuinely clever ideas instead of clutter and busywork.</p>
-          <p>Every game on this workbench begins with one tactile rule you can understand in three seconds without reading a manual. Turn a mirror. Topple a standing stone. Follow one strict instruction. Then we push that rule as far as it can go — testing puzzles thoroughly so every win feels fair and earned.</p>
-          <p>Whether you want ten quiet minutes on a flight, a cosy mystery before bed, or a chaotic arcade laugh with friends, our goal stays the same: small games with big ideas that earn their spot on your home screen.</p>
+          <p><strong>TapTheory Games is one developer — Alex — making small iPhone games in Abu Dhabi.</strong></p>
+          <p>every game starts with one rule you get in three seconds. turn a mirror. tip a standing stone. follow one strict instruction. then that single rule keeps escalating until you catch yourself saying &ldquo;okay, one last level, then bed.&rdquo;</p>
+          <p>no walls of text, no accounts to sign up for, and every game plays offline on flights, commutes, or at 2am.</p>
           <div class="story-signature">
             <div>
               <div class="sig-name">Alex · TapTheory Games</div>
-              <div class="sig-role">Independent mobile game developer · Abu Dhabi</div>
+              <div class="sig-role">Abu Dhabi</div>
             </div>
             <a class="btn btn-ghost" href="/press/">Press &amp; Fact Sheet →</a>
           </div>
         </div>
 
-        <div class="promise-ledger reveal" aria-label="How we make games">
+        <div class="promise-ledger reveal" aria-label="How the games work">
           <div class="promise-cell">
             <span class="promise-num">01</span>
-            <h3>Free to start</h3>
-            <p>Download and try our games right away with clear, honest options — no accounts or hoops to jump through.</p>
+            <h3>3-second rules</h3>
+            <p>no manuals. tap once, see how it works, and you&rsquo;re already playing.</p>
           </div>
           <div class="promise-cell">
             <span class="promise-num">02</span>
-            <h3>Understood in 3 seconds</h3>
-            <p>Every title teaches through play rather than text walls, so your very first tap feels immediately intuitive.</p>
+            <h3>the &ldquo;5 minute&rdquo; trap</h3>
+            <p>one more room. one more turn. one more clue, then bed. (sure.)</p>
           </div>
           <div class="promise-cell">
             <span class="promise-num">03</span>
-            <h3>Made to play anywhere</h3>
-            <p>Designed for flights, commutes, and quiet breaks — quick to resume, offline friendly, and no account hoops.</p>
+            <h3>works offline</h3>
+            <p>flights, trains, waiting rooms, 2am. no accounts needed.</p>
           </div>
           <div class="promise-cell">
             <span class="promise-num">04</span>
-            <h3>Original mechanics</h3>
-            <p>Every game starts from a fresh physical, logical, or comedic twist — never a reskinned copycat.</p>
+            <h3>never the same twice</h3>
+            <p>escape rooms, falling stones, strict teachers, light beams. every game is its own thing.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Section 4: Follow & Android Updates -->
+  <!-- Section 4: Social -->
   <section id="connect" class="section-tight">
     <div class="container">
       <div class="connect-band reveal">
         <div>
-          <p class="section-kicker">Follow the Journey</p>
-          <h2>New releases &amp; Android launch updates</h2>
-          <p>We post daily gameplay clips, puzzle challenges, and launch announcements on our studio channels — follow along to catch new releases and Android launch dates first.</p>
+          <p class="section-kicker">follow along</p>
+          <h2>new games and videos every week</h2>
+          <p>see the puzzles, the fails, and what&rsquo;s launching next — see you at 2am.</p>
         </div>
         <div class="social-links">
           <a class="social-pill" href="{e(soc['instagram']['url'])}" target="_blank" rel="noopener">
@@ -636,9 +647,10 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
             {YOUTUBE_SVG}
             <span>YouTube<small>{e(soc['youtube']['handle'])}</small></span>
           </a>
+          <!-- TikTok: currently @showmesomewhereclips — update to @taptheorygames after ~20 Dec 2026 rename -->
           <a class="social-pill" href="{e(soc['tiktok']['url'])}" target="_blank" rel="noopener">
             {TIKTOK_SVG}
-            <span>TikTok<small>Daily game clips</small></span>
+            <span>TikTok<small>daily game clips</small></span>
           </a>
           <a class="social-pill" href="mailto:{e(studio['email'])}">
             {MAIL_SVG}
@@ -1015,7 +1027,7 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
     pipeline_list = ", ".join(g["title"] for g in pipeline)
     head = render_head(
         title="Press & Creator Kit · TapTheory Games",
-        description="Official studio fact sheet, bios, shareable studio artwork, and high-resolution game icons for journalists, reviewers, and creators covering TapTheory Games.",
+        description='TapTheory Games fact sheet, logos, and icons for press and creators. games for when you said "just 5 minutes".',
         canonical_path="/press/",
         studio=studio,
     )
@@ -1030,7 +1042,7 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
       <a class="breadcrumb" href="/">← Back to TapTheory Games</a>
       <p class="hero-eyebrow">Press &amp; Creator Kit</p>
       <h1 class="game-hero-title">TapTheory Games Fact Sheet</h1>
-      <p class="game-hero-lede">Everything reviewers, journalists, and mobile game creators need to cover TapTheory Games. Icons, screenshots, and our studio share image are free to use in articles, reviews, and videos.</p>
+      <p class="game-hero-lede">Everything reviewers, journalists, and mobile game creators need to cover TapTheory Games. Use our icons, screenshots, and studio share image in articles, reviews, and videos.</p>
       <div class="hero-actions" style="margin-bottom:0">
         <a class="btn btn-primary" href="mailto:{e(studio['email'])}?subject=Press%20%26%20Creator%20Inquiry%20%E2%80%94%20TapTheory%20Games">
           {MAIL_SVG}
@@ -1052,15 +1064,15 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
           <p><strong>Founder:</strong> {e(studio['founder'])} ({e(studio['sellerName'])})</p>
           <p><strong>Based in:</strong> {e(studio['location'])}, UAE</p>
           <p><strong>Platforms:</strong> iOS (Android coming soon)</p>
-          <p><strong>Genres:</strong> Calm Puzzles, Rage &amp; Arcade, Story &amp; Mystery, Kids</p>
+          <p><strong>Genres:</strong> Calm Puzzles, Rage &amp; Arcade, Story &amp; Mystery</p>
           <p><strong>Contact:</strong> <a href="mailto:{e(studio['email'])}">{e(studio['email'])}</a></p>
         </div>
 
         <div class="press-card">
           <h2>Official Bio</h2>
-          <p><strong>One-liner:</strong> TapTheory Games is an independent mobile game studio crafting handcrafted puzzle, rage, mystery, and kids games.</p>
-          <p><strong>Short bio:</strong> Founded by Alex in Abu Dhabi, TapTheory Games builds compact, original mobile games anchored in crisp mechanics you can learn in three seconds. Every title is free to start, offline friendly, and designed to respect players' time.</p>
-          <p><strong>In the pipeline:</strong> {e(pipeline_list)}.</p>
+          <p><strong>One-liner:</strong> games for when you said &ldquo;just 5 minutes&rdquo; 🙃 it&rsquo;s been 40.</p>
+          <p><strong>Short bio:</strong> Founded by Alex in Abu Dhabi, TapTheory Games makes small iPhone games built around one rule you learn in three seconds — and then can&rsquo;t put down at 2am.</p>
+          <p><strong>Coming soon:</strong> {e(pipeline_list)}.</p>
         </div>
       </div>
     </div>
@@ -1091,7 +1103,7 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
 def render_404(studio: dict) -> str:
     head = render_head(
         title="Page Not Found · TapTheory Games",
-        description="The page you're looking for couldn't be found. Browse TapTheory Games for mobile.",
+        description="The page you're looking for couldn't be found. Browse TapTheory Games on iPhone.",
         canonical_path="/404.html",
         studio=studio,
     )
@@ -1101,11 +1113,11 @@ def render_404(studio: dict) -> str:
 <main id="main-content" class="section">
   <div class="container" style="text-align:center;max-width:620px;padding:60px 24px">
     <p class="section-kicker">404 · Off the Map</p>
-    <h1 class="section-title" style="margin-bottom:16px">The lantern doesn't reach here</h1>
-    <p class="section-lead" style="margin:0 auto 30px">We couldn't find that page, but all our live and upcoming mobile games are right back at the harbour.</p>
+    <h1 class="section-title" style="margin-bottom:16px">wrong turn</h1>
+    <p class="section-lead" style="margin:0 auto 30px">we couldn&rsquo;t find that page, but all our games on the App Store are right back home.</p>
     <div class="hero-actions" style="justify-content:center">
       <a class="btn btn-primary" href="/">Return Home</a>
-      <a class="btn btn-secondary" href="/#live-games">Explore Live Games</a>
+      <a class="btn btn-secondary" href="/#live-games">Pick Your Trap</a>
     </div>
   </div>
 </main>

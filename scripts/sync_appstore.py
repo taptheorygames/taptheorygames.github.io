@@ -158,7 +158,7 @@ def build_new_entry(slug: str, item: dict) -> dict:
     first_sentence = re.split(r"(?<=[.!?])\s+", first_para)[0].strip()
     cats, cat_label = infer_category(item)
     price = item.get("formattedPrice") or "Free"
-    price_summary = "Free to start" if price.lower() == "free" else f"{price} · Mobile"
+    price_summary = "On iPhone" if price.lower() == "free" else f"{price} · On iPhone"
 
     return {
         "slug": slug,
@@ -172,13 +172,13 @@ def build_new_entry(slug: str, item: dict) -> dict:
         "releaseDate": "Out Now",
         "ageRating": item.get("contentAdvisoryRating") or "4+",
         "priceSummary": price_summary,
-        "craftStats": ["Mobile", "Offline friendly"],
+        "craftStats": ["On iPhone", "Plays offline"],
         "accent": "#f0be5b",
         "summary": first_para[:260],
         "storyParagraphs": raw_paras[:3] if raw_paras else [desc[:400]],
-        "highlights": bullets[:4] if bullets else ["Handcrafted mobile game by TapTheory Games", "Built to play anywhere"],
-        "pills": ["Free to start" if price.lower() == "free" else price, "Plays offline"],
-        "fairDealNote": "Designed to respect your time with intuitive controls and offline-friendly play.",
+        "highlights": bullets[:4] if bullets else ["Small iPhone game by TapTheory Games", "Built to play anywhere"],
+        "pills": ["On iPhone" if price.lower() == "free" else price, "Plays offline"],
+        "fairDealNote": "Designed to be easy to pick up and hard to put down, with offline play.",
         "privacyPath": "/privacy.html",
         "supportPath": "/support.html",
         "icon": f"/assets/media/{slug}/icon.webp",

@@ -41,6 +41,11 @@
       "id": "mystery",
       "label": "Story & Mystery",
       "blurb": "locked rooms, old letters & late-night clues"
+    },
+    {
+      "id": "kids",
+      "label": "For Kids",
+      "blurb": "gentle worlds with zero fail states"
     }
   ],
   "games": [
@@ -524,12 +529,12 @@
       "title": "The Little Pink Dragon",
       "shortTitle": "Little Pink Dragon",
       "tagline": "A gentle, magical bubble adventure for little hands, made to be played together.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "kids"
       ],
       "categoryLabel": "For Kids 3+",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+ (Kids)",
       "priceSummary": "World 1 included · Parent-gated unlock · No ads",
       "craftStats": [
@@ -578,19 +583,22 @@
           "src": "/assets/media/little-pink-dragon/shot-4.webp",
           "caption": "Every scene ends in a celebration"
         }
-      ]
+      ],
+      "appStoreId": "6835402174",
+      "pressIcon": "/assets/media/little-pink-dragon/icon-512.png",
+      "qrCode": "/assets/media/little-pink-dragon/qr.svg"
     },
     {
       "slug": "over-easy",
       "title": "Over Easy: 1,000m Egg Climb",
       "shortTitle": "Over Easy",
       "tagline": "One egg. One kitchen. 1,000 metres. Zero mercy.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "rage"
       ],
       "categoryLabel": "Rage & Arcade",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "First 25m included · Optional full unlock",
       "accent": "#f5b841",
@@ -631,7 +639,10 @@
           "src": "/assets/media/over-easy/shot-4.webp",
           "caption": "One slip means a long way down"
         }
-      ]
+      ],
+      "appStoreId": "6840248107",
+      "pressIcon": "/assets/media/over-easy/icon-512.png",
+      "qrCode": "/assets/media/over-easy/qr.svg"
     },
     {
       "slug": "trust-issues",
@@ -744,12 +755,12 @@
       "title": "Stillwell: Water Puzzle",
       "shortTitle": "Stillwell",
       "tagline": "Shape the water. Guide the beads home.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "puzzles"
       ],
       "categoryLabel": "Physics Puzzle",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "First 10 levels included · 125 calm puzzles",
       "accent": "#5cb8e6",
@@ -790,19 +801,22 @@
           "src": "/assets/media/stillwell/shot-4.webp",
           "caption": "Opal prisms and luminous wells"
         }
-      ]
+      ],
+      "appStoreId": "6839619258",
+      "pressIcon": "/assets/media/stillwell/icon-512.png",
+      "qrCode": "/assets/media/stillwell/qr.svg"
     },
     {
       "slug": "moonlock",
       "title": "Moonlock: Tide Puzzle",
       "shortTitle": "Moonlock",
       "tagline": "Three vessels. One tide. Never the same direction.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "puzzles"
       ],
       "categoryLabel": "Calm Puzzle",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "Chapter 1 included · 50 puzzles & Daily Tide",
       "accent": "#7aa8e8",
@@ -843,7 +857,10 @@
           "src": "/assets/media/moonlock/shot-4.webp",
           "caption": "Five hand-painted tidal chapters"
         }
-      ]
+      ],
+      "appStoreId": "6838298827",
+      "pressIcon": "/assets/media/moonlock/icon-512.png",
+      "qrCode": "/assets/media/moonlock/qr.svg"
     },
     {
       "slug": "glowtide",
@@ -956,12 +973,12 @@
       "title": "Solstice: Shadow Puzzle",
       "shortTitle": "Solstice",
       "tagline": "Umbra can only stand in shade. Turn the sun and lead the shadow home.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "puzzles"
       ],
       "categoryLabel": "Calm Puzzle",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "First 15 courtyards included · 60 isometric puzzles",
       "accent": "#e8a849",
@@ -1002,19 +1019,22 @@
           "src": "/assets/media/solstice/shot-4.webp",
           "caption": "Reach the Moon Gate at Solstice"
         }
-      ]
+      ],
+      "appStoreId": "6838477633",
+      "pressIcon": "/assets/media/solstice/icon-512.png",
+      "qrCode": "/assets/media/solstice/qr.svg"
     },
     {
       "slug": "astrolabe",
       "title": "Astrolabe: Clockwork Puzzle",
       "shortTitle": "Astrolabe",
       "tagline": "Swing and swap your brass astrolabe to ignite every star.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "puzzles"
       ],
       "categoryLabel": "Calm Puzzle",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "50 levels & Daily Puzzle · On iPhone",
       "accent": "#e6c36e",
@@ -1055,19 +1075,22 @@
           "src": "/assets/media/astrolabe/shot-4.webp",
           "caption": "Balance sun and moon constellations"
         }
-      ]
+      ],
+      "appStoreId": "6838563257",
+      "pressIcon": "/assets/media/astrolabe/icon-512.png",
+      "qrCode": "/assets/media/astrolabe/qr.svg"
     },
     {
       "slug": "afterwing",
       "title": "Afterwing: The Waking Tree",
       "shortTitle": "Afterwing",
       "tagline": "Two moths share one wind: Gold flies now, Blue follows one turn later.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "puzzles"
       ],
       "categoryLabel": "Calm Puzzle",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "Glasshouse chapter included · 104 puzzles",
       "accent": "#8ec5a8",
@@ -1100,7 +1123,10 @@
           "src": "/assets/media/afterwing/shot-2.webp",
           "caption": "Plan one turn ahead on every gust of wind"
         }
-      ]
+      ],
+      "appStoreId": "6838393010",
+      "pressIcon": "/assets/media/afterwing/icon-512.png",
+      "qrCode": "/assets/media/afterwing/qr.svg"
     },
     {
       "slug": "the-last-message",
@@ -1205,6 +1231,207 @@
         {
           "src": "/assets/media/case-of-the-day/shot-4.webp",
           "caption": "Catch the lie and make your accusation"
+        }
+      ]
+    },
+    {
+      "slug": "brimful",
+      "title": "Brimful: One More Coin",
+      "shortTitle": "Brimful",
+      "tagline": "the glass is already full. drop one more coin anyway.",
+      "status": "live",
+      "categories": [
+        "rage",
+        "puzzles"
+      ],
+      "categoryLabel": "Arcade · Physics",
+      "appStoreId": "6840082664",
+      "releaseDate": "Out Now",
+      "ageRating": "4+",
+      "priceSummary": "On iPhone",
+      "craftStats": [
+        "On iPhone",
+        "Plays offline"
+      ],
+      "accent": "#f0be5b",
+      "summary": "the glass is already full. tap to drop one more coin, serve, or risk the spill.",
+      "storyParagraphs": [
+        "The glass is already full. Tap to drop one more coin.",
+        "The water domes above the rim. Every coin sends out ripples, and one ripple too many spills the lot. Ring the bell to serve the glass and bank your score, or risk one more for a bigger multiplier.",
+        "On iPhone with occasional non-personalised adverts between trays (never during a glass). A one-time Remove Ads purchase turns interstitial adverts off for good. No account, no tracking."
+      ],
+      "highlights": [
+        "100 hand-tuned glasses across 20 trays",
+        "An endless Marathon and a new Daily Glass every day",
+        "Seven vessels, from tumblers to teacups and stem glasses",
+        "Six liquids that behave differently: fizz, honey, oil, slush, tea and water"
+      ],
+      "pills": [
+        "On iPhone",
+        "Plays offline"
+      ],
+      "fairDealNote": "Designed to be easy to pick up and hard to put down, with offline play.",
+      "privacyPath": "/brimful/privacy/",
+      "supportPath": "/brimful/support/",
+      "icon": "/assets/media/brimful/icon.webp",
+      "pressIcon": "/assets/media/brimful/icon-512.png",
+      "qrCode": "/assets/media/brimful/qr.svg",
+      "screenshots": [
+        {
+          "src": "/assets/media/brimful/shot-1.webp",
+          "caption": "Gameplay 1"
+        },
+        {
+          "src": "/assets/media/brimful/shot-2.webp",
+          "caption": "Gameplay 2"
+        },
+        {
+          "src": "/assets/media/brimful/shot-3.webp",
+          "caption": "Gameplay 3"
+        },
+        {
+          "src": "/assets/media/brimful/shot-4.webp",
+          "caption": "Gameplay 4"
+        },
+        {
+          "src": "/assets/media/brimful/shot-5.webp",
+          "caption": "Gameplay 5"
+        }
+      ]
+    },
+    {
+      "slug": "last-bag-out",
+      "title": "Last Bag Out: World Tour",
+      "shortTitle": "Last Bag Out",
+      "tagline": "one lost suitcase. 12 airports. don't miss the belt.",
+      "status": "live",
+      "categories": [
+        "rage"
+      ],
+      "categoryLabel": "Arcade · Platformer",
+      "appStoreId": "6840267546",
+      "releaseDate": "Out Now",
+      "ageRating": "9+",
+      "priceSummary": "On iPhone",
+      "craftStats": [
+        "On iPhone",
+        "Plays offline"
+      ],
+      "accent": "#f0be5b",
+      "summary": "race a lost suitcase around 12 chaotic airports before your flight leaves without you.",
+      "storyParagraphs": [
+        "You are a suitcase. 60 belts, 12 airports, one person waiting at Arrivals, and every floor, door and exit is out to get you.",
+        "Floors drop. Spikes pop up. Exits run away. Gravity flips. Die, learn, try again, while a very sarcastic PA announcer keeps count.",
+        "London and the daily belt are included. One purchase unlocks the whole world tour. No ads, no subscriptions."
+      ],
+      "highlights": [
+        "60 hand-made belts across 12 airports, from London to Sydney and home",
+        "Every airport adds one new trick, always shown harmlessly first",
+        "Finale belts with a surprise set-piece: floods, power cuts, gales and fake wins",
+        "Medals for par time and par deaths, plus suitcase skins to earn"
+      ],
+      "pills": [
+        "On iPhone",
+        "Plays offline"
+      ],
+      "fairDealNote": "Designed to be easy to pick up and hard to put down, with offline play.",
+      "privacyPath": "/last-bag-out/privacy/",
+      "supportPath": "/last-bag-out/support/",
+      "icon": "/assets/media/last-bag-out/icon.webp",
+      "pressIcon": "/assets/media/last-bag-out/icon-512.png",
+      "qrCode": "/assets/media/last-bag-out/qr.svg",
+      "screenshots": [
+        {
+          "src": "/assets/media/last-bag-out/shot-1.webp",
+          "caption": "Gameplay 1"
+        },
+        {
+          "src": "/assets/media/last-bag-out/shot-2.webp",
+          "caption": "Gameplay 2"
+        },
+        {
+          "src": "/assets/media/last-bag-out/shot-3.webp",
+          "caption": "Gameplay 3"
+        },
+        {
+          "src": "/assets/media/last-bag-out/shot-4.webp",
+          "caption": "Gameplay 4"
+        },
+        {
+          "src": "/assets/media/last-bag-out/shot-5.webp",
+          "caption": "Gameplay 5"
+        },
+        {
+          "src": "/assets/media/last-bag-out/shot-6.webp",
+          "caption": "Gameplay 6"
+        }
+      ]
+    },
+    {
+      "slug": "bellwether",
+      "title": "Bellwether: Wind & Bells",
+      "shortTitle": "Bellwether",
+      "tagline": "you are the wind. wake the bells with timing alone.",
+      "status": "live",
+      "categories": [
+        "puzzles"
+      ],
+      "categoryLabel": "Wind & Timing Puzzle",
+      "appStoreId": "6840246663",
+      "releaseDate": "Out Now",
+      "ageRating": "4+",
+      "priceSummary": "On iPhone",
+      "craftStats": [
+        "On iPhone",
+        "Plays offline"
+      ],
+      "accent": "#f0be5b",
+      "summary": "48 quiet scenes of wind and chimes. wait for the exact moment, then let go.",
+      "storyParagraphs": [
+        "You can't touch the bells. You are the wind, and all you choose is when.",
+        "Each bell swings to its own tempo. Blow in time with one and it wakes; the others barely stir. Blow against a swing and you still it. One thumb, no aiming, nothing to drag: only rhythm.",
+        "The first chapter is included. One purchase opens everything. No adverts, ever."
+      ],
+      "highlights": [
+        "48 hand-made scenes across eight chapters",
+        "Sleeping sparrows, glass chimes that shatter, kittens to rock gently, lanterns to keep lit",
+        "Screens, cords, hoists, sails and weather that bend the one rule",
+        "A new scene every day, and a carillon to play freely"
+      ],
+      "pills": [
+        "On iPhone",
+        "Plays offline"
+      ],
+      "fairDealNote": "Designed to be easy to pick up and hard to put down, with offline play.",
+      "privacyPath": "/bellwether/privacy/",
+      "supportPath": "/bellwether/support/",
+      "icon": "/assets/media/bellwether/icon.webp",
+      "pressIcon": "/assets/media/bellwether/icon-512.png",
+      "qrCode": "/assets/media/bellwether/qr.svg",
+      "screenshots": [
+        {
+          "src": "/assets/media/bellwether/shot-1.webp",
+          "caption": "Gameplay 1"
+        },
+        {
+          "src": "/assets/media/bellwether/shot-2.webp",
+          "caption": "Gameplay 2"
+        },
+        {
+          "src": "/assets/media/bellwether/shot-3.webp",
+          "caption": "Gameplay 3"
+        },
+        {
+          "src": "/assets/media/bellwether/shot-4.webp",
+          "caption": "Gameplay 4"
+        },
+        {
+          "src": "/assets/media/bellwether/shot-5.webp",
+          "caption": "Gameplay 5"
+        },
+        {
+          "src": "/assets/media/bellwether/shot-6.webp",
+          "caption": "Gameplay 6"
         }
       ]
     }

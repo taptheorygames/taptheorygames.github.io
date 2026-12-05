@@ -2,35 +2,293 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>UNBOLT: Nuts &amp; Bolts · TapTheory Games</title>
-<meta name="description" content="Unscrew the bolts, fill the colour trays, strip the machine. A tactile screw-sorting puzzle with a shelf of vintage machines to restore.">
-<link rel="stylesheet" href="../assets/game.css">
-<style>:root{--top:#3a434e}</style>
+<meta name="description" content="tap a bolt. drop a plate. one tray left and you&#x27;re hooked. On iPhone.">
+<link rel="canonical" href="https://taptheorygames.github.io/unbolt/">
+<meta name="theme-color" content="#060b16">
+<meta property="og:site_name" content="TapTheory Games">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UNBOLT: Nuts &amp; Bolts · TapTheory Games">
+<meta property="og:description" content="tap a bolt. drop a plate. one tray left and you&#x27;re hooked. On iPhone.">
+<meta property="og:url" content="https://taptheorygames.github.io/unbolt/">
+<meta property="og:image" content="https://taptheorygames.github.io/assets/media/unbolt/shot-1.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UNBOLT: Nuts &amp; Bolts · TapTheory Games">
+<meta name="twitter:description" content="tap a bolt. drop a plate. one tray left and you&#x27;re hooked. On iPhone.">
+<meta name="twitter:image" content="https://taptheorygames.github.io/assets/media/unbolt/shot-1.webp">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/studio.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "UNBOLT: Nuts & Bolts",
+  "description": "tap bolts out of stacked plates and drop them into matching trays \u2014 without overflowing the dish below.",
+  "genre": "Calm Puzzle",
+  "operatingSystem": "iOS",
+  "applicationCategory": "Game",
+  "publisher": {
+    "@type": "Organization",
+    "name": "TapTheory Games",
+    "url": "https://taptheorygames.github.io"
+  },
+  "image": "https://taptheorygames.github.io/assets/media/unbolt/icon.webp",
+  "url": "https://taptheorygames.github.io/unbolt/",
+  "downloadUrl": "https://apps.apple.com/app/apple-store/id6841930279?pt=129796386&ct=website&mt=8"
+}
+</script>
 </head>
 <body>
-<header><a class="brand" href="../">TapTheory Games</a></header>
-<main>
-<h1>UNBOLT: Nuts &amp; Bolts</h1>
-<p class="lede">Unscrew it. Sort it. Strip the machine.</p>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand-mark" href="/" aria-label="TapTheory Games home">
+      <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
+      <span class="brand-wordmark">
+        <span class="brand-title">TapTheory</span>
+        <span class="brand-sub">Games</span>
+      </span>
+    </a>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="nav-links" class="nav-links" aria-label="Primary">
+      <a href="/#live-games">Out Now</a>
+      <a href="/#pipeline">Coming Soon</a>
+      <a href="/#story">Our Story</a>
+      <a href="/press/">Press Kit</a>
+      <a href="/support.html">Support</a>
+      <a class="nav-cta" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+        <span>App Store</span>
+      </a>
+    </nav>
+  </div>
+</header>
 
-<div class="card">
-<p>Tap bolts out of stacked plates and drop them into matching colour trays. Plates swing and fall as you release them; the dish below catches what doesn't fit, so plan ahead.</p>
-<p>Endless stages, a Daily board, twelve vintage machines to restore for your shelf and sixty components to collect along the way.</p>
-</div>
+<main id="main-content">
+  <section class="game-hero">
+    <div class="container">
+      <a class="breadcrumb" href="/">← All TapTheory Games</a>
+      <div class="game-hero-head">
+        <img class="app-icon app-icon-lg" src="/assets/media/unbolt/icon.webp" alt="UNBOLT: Nuts &amp; Bolts app icon" width="84" height="84">
+        <div>
+          <span class="status-tag status-live">Out Now</span>
+          <h1 class="game-hero-title">UNBOLT: Nuts &amp; Bolts</h1>
+          <p class="game-hero-lede">tap a bolt. drop a plate. one tray left and you&#x27;re hooked.</p>
+          <div class="hero-actions" style="margin-bottom:8px">
+            
+          <a id="game-download-btn" class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6841930279?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+            <span>Download on the App Store</span>
+          </a>
+          <button type="button" class="btn btn-secondary" data-copy-url="https://taptheorygames.github.io/unbolt/">
+            <span>Share Game Link</span>
+          </button>
+          </div>
+          <p class="android-note">Available on iOS · Android coming soon</p>
+        </div>
+      </div>
 
-<h2>The deal</h2>
-<p>
-<span class="pill">On iPhone</span>
-<span class="pill">Optional purchases</span>
-<span class="pill">No accounts</span>
-<span class="pill">Works offline</span>
-</p>
-<p>Your progress stays on your iPhone. Optional rewarded adverts are non-personalised, and anonymous gameplay statistics help us improve the game. See our <a href="privacy/">Privacy Policy</a>.</p>
+      <div class="game-facts-strip">
+        <div class="fact-item">
+          <span>Genre</span>
+          <strong>Calm Puzzle</strong>
+        </div>
+        <div class="fact-item">
+          <span>Platform</span>
+          <strong>iOS · Android coming soon</strong>
+        </div>
+        <div class="fact-item">
+          <span>Age Rating</span>
+          <strong>4+</strong>
+        </div>
+        <div class="fact-item">
+          <span>Status</span>
+          <strong>Out Now</strong>
+        </div>
+        <div class="fact-item">
+          <span>Access</span>
+          <strong>On iPhone</strong>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<h2>Help</h2>
-<p>Questions or problems? Visit <a href="support/">Support</a> or email <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a>.</p>
+  <section class="gallery-section" aria-label="Game media">
+    <div class="container">
+      <p class="section-kicker">Preview &amp; Screenshots · Tap any image to enlarge</p>
+      <div class="gallery-rail">
+        
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/unbolt/shot-1.webp" data-lightbox-caption="Gameplay 1" aria-label="Enlarge screenshot 1: Gameplay 1">
+            <div class="gallery-frame">
+              <img src="/assets/media/unbolt/shot-1.webp" alt="UNBOLT: Nuts &amp; Bolts — Gameplay 1" fetchpriority="high">
+            </div>
+            <span class="gallery-caption">Gameplay 1</span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/unbolt/shot-2.webp" data-lightbox-caption="Gameplay 2" aria-label="Enlarge screenshot 2: Gameplay 2">
+            <div class="gallery-frame">
+              <img src="/assets/media/unbolt/shot-2.webp" alt="UNBOLT: Nuts &amp; Bolts — Gameplay 2" fetchpriority="high">
+            </div>
+            <span class="gallery-caption">Gameplay 2</span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/unbolt/shot-3.webp" data-lightbox-caption="Gameplay 3" aria-label="Enlarge screenshot 3: Gameplay 3">
+            <div class="gallery-frame">
+              <img src="/assets/media/unbolt/shot-3.webp" alt="UNBOLT: Nuts &amp; Bolts — Gameplay 3" loading="lazy">
+            </div>
+            <span class="gallery-caption">Gameplay 3</span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/unbolt/shot-4.webp" data-lightbox-caption="Gameplay 4" aria-label="Enlarge screenshot 4: Gameplay 4">
+            <div class="gallery-frame">
+              <img src="/assets/media/unbolt/shot-4.webp" alt="UNBOLT: Nuts &amp; Bolts — Gameplay 4" loading="lazy">
+            </div>
+            <span class="gallery-caption">Gameplay 4</span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/unbolt/shot-5.webp" data-lightbox-caption="Gameplay 5" aria-label="Enlarge screenshot 5: Gameplay 5">
+            <div class="gallery-frame">
+              <img src="/assets/media/unbolt/shot-5.webp" alt="UNBOLT: Nuts &amp; Bolts — Gameplay 5" loading="lazy">
+            </div>
+            <span class="gallery-caption">Gameplay 5</span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/unbolt/shot-6.webp" data-lightbox-caption="Gameplay 6" aria-label="Enlarge screenshot 6: Gameplay 6">
+            <div class="gallery-frame">
+              <img src="/assets/media/unbolt/shot-6.webp" alt="UNBOLT: Nuts &amp; Bolts — Gameplay 6" loading="lazy">
+            </div>
+            <span class="gallery-caption">Gameplay 6</span>
+          </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container detail-grid">
+      <div class="detail-prose">
+        <h2>About UNBOLT</h2>
+        <p>UNBOLT is a calm, tactile screw puzzle. Unscrew coloured bolts into matching trays, drop the plates, and strip each machine down to its bare chassis. One thumb, no timers, no rush.</p><p>HOW IT PLAYS
+• Tap a bolt to unscrew it. It flies to the tray of its colour.
+• Three bolts fill a tray. Fill trays to clear the board.
+• No matching tray? The bolt waits in the overflow dish. Don&#x27;t let it fill up.
+• Plates drop when their last bolt comes out, uncovering what&#x27;s underneath.</p><p>AN ENDLESS WORKBENCH
+Stages grow from gentle to tricky, adding sliding shutters, stacked bolts, brass bridges and tension seals as you go. Every board is checked to be solvable before you play it.</p>
+        <h2 style="margin-top:34px">Highlights</h2>
+        <ul class="highlight-list">
+          <li>Tap a bolt to unscrew it. It flies to the tray of its colour.</li><li>Three bolts fill a tray. Fill trays to clear the board.</li><li>No matching tray? The bolt waits in the overflow dish. Don&#x27;t let it fill up.</li><li>Plates drop when their last bolt comes out, uncovering what&#x27;s underneath.</li>
+        </ul>
+      </div>
+
+      <aside class="fair-deal-panel" aria-label="Game details and support links">
+        <h2>Good to Know</h2>
+        <div class="pill-row"><span class="pill">On iPhone</span><span class="pill">Plays offline</span></div>
+        <p>Designed to be easy to pick up and hard to put down, with offline play.</p>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6841930279?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>Get on App Store</span></a>
+        
+        <div class="qr-box">
+          <img src="/assets/media/unbolt/qr.svg" alt="Scan QR code to open UNBOLT: Nuts &amp; Bolts on the App Store" width="84" height="84">
+          <div class="qr-box-text">
+            <strong>Scan on your phone</strong>
+            <span>Point your camera to open UNBOLT on the App Store. Android coming soon.</span>
+          </div>
+        </div>
+        <div class="panel-links">
+          <a href="/unbolt/support/"><span>Game Support &amp; FAQ</span><span>→</span></a>
+          <a href="/unbolt/privacy/"><span>Privacy Policy</span><span>→</span></a>
+          <a href="mailto:taptheorygames@gmail.com?subject=UNBOLT: Nuts &amp; Bolts Support"><span>Email taptheorygames@gmail.com</span><span>→</span></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section-tight section-band">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:28px">
+        <div>
+          <p class="section-kicker">More from TapTheory</p>
+          <h2 class="section-title" style="font-size:clamp(24px,3vw,32px)">Keep exploring</h2>
+        </div>
+        <a class="btn btn-ghost" href="/">Back to Home →</a>
+      </div>
+      <div class="related-grid">
+        
+          <a class="compact-card" href="/escape-the-manor/">
+            <div class="compact-top">
+              <img class="app-icon app-icon-sm" src="/assets/media/escape-the-manor/icon.webp" alt="Escape the Manor icon" width="46" height="46" loading="lazy">
+              <div>
+                <span class="status-tag status-live">Out Now</span>
+                <h3>Escape the Manor</h3>
+              </div>
+            </div>
+            <p class="compact-copy">23 hand-painted escape rooms. &quot;one more room&quot; is a lie.</p>
+            <div class="compact-foot">
+              <span>Story &amp; Mystery</span>
+              <span class="link-more">Explore →</span>
+            </div>
+          </a>
+          <a class="compact-card" href="/foldwright/">
+            <div class="compact-top">
+              <img class="app-icon app-icon-sm" src="/assets/media/foldwright/icon.webp" alt="Foldwright: Jewel Garden icon" width="46" height="46" loading="lazy">
+              <div>
+                <span class="status-tag status-live">Out Now</span>
+                <h3>Foldwright: Jewel Garden</h3>
+              </div>
+            </div>
+            <p class="compact-copy">turn the garden, guide the jewel, turn it once more.</p>
+            <div class="compact-foot">
+              <span>Calm Puzzle</span>
+              <span class="link-more">Explore →</span>
+            </div>
+          </a>
+          <a class="compact-card" href="/fallwise/">
+            <div class="compact-top">
+              <img class="app-icon app-icon-sm" src="/assets/media/fallwise/icon.webp" alt="Fallwise icon" width="46" height="46" loading="lazy">
+              <div>
+                <span class="status-tag status-live">Out Now</span>
+                <h3>Fallwise</h3>
+              </div>
+            </div>
+            <p class="compact-copy">everything falls. you pick which way. again. and again.</p>
+            <div class="compact-foot">
+              <span>Physics Puzzle</span>
+              <span class="link-more">Explore →</span>
+            </div>
+          </a>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>© 2026 TapTheory Games</footer>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <a class="brand-mark" href="/" aria-label="TapTheory Games home">
+        <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
+        <span class="brand-wordmark">
+          <span class="brand-title">TapTheory</span>
+          <span class="brand-sub">just 5 minutes</span>
+        </span>
+      </a>
+      <div class="footer-links" aria-label="Footer navigation">
+        <a href="/#live-games">Out Now</a>
+        <a href="/#pipeline">Coming Soon</a>
+        <a href="/#story">Our Story</a>
+        <a href="/press/">Press Kit</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener">YouTube</a>
+        <!-- TikTok: currently @showmesomewhereclips — update to @taptheorygames after ~20 Dec 2026 rename -->
+        <a href="https://www.tiktok.com/@showmesomewhereclips" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>new games and videos every week. see you at 2am.</span>
+      <span>© 2026 TapTheory Games · <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/studio.js" defer></script>
 </body>
 </html>

@@ -867,12 +867,12 @@
       "title": "Glowtide",
       "shortTitle": "Glowtide",
       "tagline": "Place the parts. Press GO. Guide the pearl home.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "puzzles"
       ],
       "categoryLabel": "Deep-Sea Physics Puzzle",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "First 10 levels included · 100 puzzles",
       "accent": "#5ff2ff",
@@ -913,7 +913,10 @@
           "src": "/assets/media/glowtide/shot-4.webp",
           "caption": "Ten deep-sea zones"
         }
-      ]
+      ],
+      "appStoreId": "6839603149",
+      "pressIcon": "/assets/media/glowtide/icon-512.png",
+      "qrCode": "/assets/media/glowtide/qr.svg"
     },
     {
       "slug": "cradle-and-cog",
@@ -1186,12 +1189,12 @@
       "title": "Case of the Day",
       "shortTitle": "Case of the Day",
       "tagline": "One mystery every day. Catch the lie before midnight.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "mystery"
       ],
       "categoryLabel": "Daily Detective",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "4+",
       "priceSummary": "Cosy daily mysteries · Plays offline",
       "accent": "#d9a452",
@@ -1232,7 +1235,10 @@
           "src": "/assets/media/case-of-the-day/shot-4.webp",
           "caption": "Catch the lie and make your accusation"
         }
-      ]
+      ],
+      "appStoreId": "6837189429",
+      "pressIcon": "/assets/media/case-of-the-day/icon-512.png",
+      "qrCode": "/assets/media/case-of-the-day/qr.svg"
     },
     {
       "slug": "brimful",
@@ -1431,6 +1437,74 @@
         },
         {
           "src": "/assets/media/bellwether/shot-6.webp",
+          "caption": "Gameplay 6"
+        }
+      ]
+    },
+    {
+      "slug": "unbolt",
+      "title": "UNBOLT: Nuts & Bolts",
+      "shortTitle": "UNBOLT",
+      "tagline": "tap a bolt. drop a plate. one tray left and you're hooked.",
+      "status": "live",
+      "categories": [
+        "puzzles"
+      ],
+      "categoryLabel": "Calm Puzzle",
+      "appStoreId": "6841930279",
+      "releaseDate": "Out Now",
+      "ageRating": "4+",
+      "priceSummary": "On iPhone",
+      "craftStats": [
+        "On iPhone",
+        "Plays offline"
+      ],
+      "accent": "#f0be5b",
+      "summary": "tap bolts out of stacked plates and drop them into matching trays — without overflowing the dish below.",
+      "storyParagraphs": [
+        "UNBOLT is a calm, tactile screw puzzle. Unscrew coloured bolts into matching trays, drop the plates, and strip each machine down to its bare chassis. One thumb, no timers, no rush.",
+        "HOW IT PLAYS\n• Tap a bolt to unscrew it. It flies to the tray of its colour.\n• Three bolts fill a tray. Fill trays to clear the board.\n• No matching tray? The bolt waits in the overflow dish. Don't let it fill up.\n• Plates drop when their last bolt comes out, uncovering what's underneath.",
+        "AN ENDLESS WORKBENCH\nStages grow from gentle to tricky, adding sliding shutters, stacked bolts, brass bridges and tension seals as you go. Every board is checked to be solvable before you play it."
+      ],
+      "highlights": [
+        "Tap a bolt to unscrew it. It flies to the tray of its colour.",
+        "Three bolts fill a tray. Fill trays to clear the board.",
+        "No matching tray? The bolt waits in the overflow dish. Don't let it fill up.",
+        "Plates drop when their last bolt comes out, uncovering what's underneath."
+      ],
+      "pills": [
+        "On iPhone",
+        "Plays offline"
+      ],
+      "fairDealNote": "Designed to be easy to pick up and hard to put down, with offline play.",
+      "privacyPath": "/unbolt/privacy/",
+      "supportPath": "/unbolt/support/",
+      "icon": "/assets/media/unbolt/icon.webp",
+      "pressIcon": "/assets/media/unbolt/icon-512.png",
+      "qrCode": "/assets/media/unbolt/qr.svg",
+      "screenshots": [
+        {
+          "src": "/assets/media/unbolt/shot-1.webp",
+          "caption": "Gameplay 1"
+        },
+        {
+          "src": "/assets/media/unbolt/shot-2.webp",
+          "caption": "Gameplay 2"
+        },
+        {
+          "src": "/assets/media/unbolt/shot-3.webp",
+          "caption": "Gameplay 3"
+        },
+        {
+          "src": "/assets/media/unbolt/shot-4.webp",
+          "caption": "Gameplay 4"
+        },
+        {
+          "src": "/assets/media/unbolt/shot-5.webp",
+          "caption": "Gameplay 5"
+        },
+        {
+          "src": "/assets/media/unbolt/shot-6.webp",
           "caption": "Gameplay 6"
         }
       ]

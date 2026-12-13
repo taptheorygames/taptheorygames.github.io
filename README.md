@@ -11,6 +11,16 @@ Running the zero-dependency Python builder regenerates the home page, all 20 gam
 python3 scripts/build.py
 ```
 
+## Social campaign attribution (`?src=`)
+
+Profile links on Instagram, TikTok and YouTube point at the hub with a source tag:
+
+- `https://taptheorygames.github.io/?src=instagram` → every App Store link uses `ct=instagram-web`
+- `?src=tiktok` → `ct=tiktok-web`, `?src=youtube` → `ct=youtube-web`
+- No tag, or an unknown one → `ct=website` (unchanged)
+
+`assets/studio.js` (section 9) does this at page load, keeps the source in `sessionStorage` so game pages opened from the hub keep the same token, and adds `pt`/`ct` to the developer-page links. When a source tag is present the hub also shows a "start with these" strip above the hero (One Job, Fallwise, Over Easy, Lighthouse Keeper). To change those four games, edit the `picks` list in that section. Nothing here needs `scripts/build.py`.
+
 ## Game statuses in `data/games.json`
 
 - `"live"` — Featured at the top of the home page with App Store link, looping gameplay preview, and desktop QR code.

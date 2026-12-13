@@ -268,4 +268,99 @@
       reveals.forEach(function (el) { io.observe(el); });
     }
   }
+
+  // 9. Campaign attribution for social visitors.
+  //    /?src=instagram|tiktok|youtube rewrites the App Store campaign token on every
+  //    store link (ct=instagram-web / tiktok-web / youtube-web). Plain visits keep ct=website.
+  //    The source is kept in sessionStorage so game pages opened from the hub keep it.
+  (function () {
+    var CT_BY_SRC = { instagram: "instagram-web", tiktok: "tiktok-web", youtube: "youtube-web" };
+    var PROVIDER = "129796386";
+    var KEY = "tt_src";
+    var src = null;
+    try {
+      var q = new URLSearchParams(window.location.search).get("src");
+      q = q ? String(q).toLowerCase() : "";
+      if (CT_BY_SRC.hasOwnProperty(q)) {
+        src = q;
+        try { window.sessionStorage.setItem(KEY, q); } catch (e) {}
+      } else {
+        try {
+          var saved = window.sessionStorage.getItem(KEY);
+          if (saved && CT_BY_SRC.hasOwnProperty(saved)) src = saved;
+        } catch (e) {}
+      }
+    } catch (e) {}
+    var ct = src ? CT_BY_SRC[src] : "website";
+
+    function storeUrl(href) {
+      try {
+        var u = new URL(href, window.location.href);
+        if (u.hostname !== "apps.apple.com") return href;
+        u.searchParams.set("pt", PROVIDER);
+        u.searchParams.set("ct", ct);
+        if (!u.searchParams.has("mt")) u.searchParams.set("mt", "8");
+        return u.toString();
+      } catch (e) { return href; }
+    }
+    document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) {
+      a.setAttribute("href", storeUrl(a.getAttribute("href")));
+    });
+
+    // Social visitors arrive for the games in the videos, so the hub shows those four first.
+    var main = document.getElementById("main-content");
+    if (src && main && document.getElementById("live-games") && !document.getElementById("start-here")) {
+      var picks = [
+        { slug: "one-job", name: "One Job: Strict Teacher", id: "6840025324" },
+        { slug: "fallwise", name: "Fallwise", id: "6838753073" },
+        { slug: "over-easy", name: "Over Easy", id: "6840248107" },
+        { slug: "lighthouse-keeper", name: "Lighthouse Keeper: Mystery", id: "6834683093" }
+      ];
+      var css = document.createElement("style");
+      css.textContent =
+        "#start-here{padding:22px 0 0}" +
+        "#start-here .sh-label{font:600 12px/1 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin:0 0 12px}" +
+        "#start-here .sh-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}" +
+        "#start-here .sh-card{display:flex;align-items:center;gap:10px;min-height:64px;padding:10px 12px;border-radius:var(--radius-md);background:var(--surface);border:1px solid var(--line-strong);color:var(--ink);text-decoration:none;font:600 14px/1.25 var(--font-sans)}" +
+        "#start-here .sh-card:hover,#start-here .sh-card:focus-visible{border-color:var(--brass);background:var(--surface-elevated)}" +
+        "#start-here .sh-card img{width:44px;height:44px;border-radius:10px;flex:none}" +
+        "#start-here .sh-card span{flex:1;min-width:0}" +
+        "#start-here .sh-card svg{width:16px;height:16px;flex:none;color:var(--brass)}" +
+        "#start-here + .hero{padding-top:28px}" +
+        "@media (max-width:860px){#start-here .sh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}";
+      document.head.appendChild(css);
+      var sec = document.createElement("section");
+      sec.id = "start-here";
+      sec.setAttribute("aria-label", "Start with these games");
+      var wrap = document.createElement("div");
+      wrap.className = "container";
+      var label = document.createElement("p");
+      label.className = "sh-label";
+      label.textContent = "start with these";
+      var grid = document.createElement("div");
+      grid.className = "sh-grid";
+      picks.forEach(function (g) {
+        var a = document.createElement("a");
+        a.className = "sh-card";
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.href = storeUrl("https://apps.apple.com/app/apple-store/id" + g.id + "?pt=" + PROVIDER + "&ct=website&mt=8");
+        a.setAttribute("aria-label", g.name + " on the App Store");
+        var img = document.createElement("img");
+        img.src = "/assets/media/" + g.slug + "/icon.webp";
+        img.alt = "";
+        img.width = 44; img.height = 44;
+        var name = document.createElement("span");
+        name.textContent = g.name;
+        a.appendChild(img);
+        a.appendChild(name);
+        a.insertAdjacentHTML("beforeend", '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>');
+        grid.appendChild(a);
+      });
+      wrap.appendChild(label);
+      wrap.appendChild(grid);
+      sec.appendChild(wrap);
+      main.insertBefore(sec, main.firstChild);
+    }
+  })();
 })();

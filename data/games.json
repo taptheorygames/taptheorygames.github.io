@@ -50,6 +50,69 @@
   ],
   "games": [
     {
+      "slug": "tapnetic",
+      "title": "Tapnetic: Magnet Puzzle",
+      "shortTitle": "Tapnetic",
+      "tagline": "tap a magnet. everything in line moves.",
+      "status": "live",
+      "categories": [
+        "puzzles"
+      ],
+      "categoryLabel": "Calm Puzzle",
+      "releaseDate": "Out Now",
+      "ageRating": "4+",
+      "priceSummary": "on iPhone · World 1 & Daily Puzzle included",
+      "craftStats": [
+        "100 levels",
+        "10 worlds",
+        "Daily Puzzle"
+      ],
+      "accent": "#5ca7f2",
+      "summary": "red magnets pull, blue magnets shove, and live magnets set off chain reactions. out now on iPhone.",
+      "storyParagraphs": [
+        "Red magnets pull every loose piece in their row and column. Blue magnets shove them straight away until something stops them. Orbs roll right over sockets unless you plan where they come to rest, making every tap equal parts physics and foresight.",
+        "Then the magnets start moving each other: live magnets fire automatically when shifted, turning a single tap into a rippling chain reaction across the board.",
+        "100 hand-built levels across 10 worlds, a new Daily Puzzle every day, and endless Free play."
+      ],
+      "highlights": [
+        "Instant-to-grasp pull and push polarity with deep chain-reaction logic",
+        "Live magnets that fire when moved, creating multi-step domino solutions",
+        "100 levels across 10 worlds, plus a new Daily Puzzle every day",
+        "Clean haptic feedback and completely playable offline"
+      ],
+      "pills": [
+        "on iPhone",
+        "100 levels",
+        "daily puzzle",
+        "plays offline"
+      ],
+      "fairDealNote": "World 1 and the Daily Puzzle are included on iPhone. one optional in-app purchase opens Worlds 2–10 and endless Free play.",
+      "privacyPath": "/tapnetic/privacy/",
+      "supportPath": "/tapnetic/support/",
+      "icon": "/assets/media/tapnetic/icon.webp",
+      "screenshots": [
+        {
+          "src": "/assets/media/tapnetic/shot-1.webp",
+          "caption": "Clean magnetic boards with tactile feedback"
+        },
+        {
+          "src": "/assets/media/tapnetic/shot-2.webp",
+          "caption": "Trigger live-magnet chain reactions"
+        },
+        {
+          "src": "/assets/media/tapnetic/shot-3.webp",
+          "caption": "Portals and layered polarity challenges"
+        },
+        {
+          "src": "/assets/media/tapnetic/shot-4.webp",
+          "caption": "A fresh Daily Puzzle every day"
+        }
+      ],
+      "appStoreId": "6838557509",
+      "pressIcon": "/assets/media/tapnetic/icon-512.png",
+      "featured": true
+    },
+    {
       "slug": "escape-the-manor",
       "title": "Escape the Manor",
       "shortTitle": "Escape the Manor",
@@ -462,67 +525,6 @@
           "caption": "Watch the painted island come back to life"
         }
       ]
-    },
-    {
-      "slug": "tapnetic",
-      "title": "Tapnetic: Magnet Puzzle",
-      "shortTitle": "Tapnetic",
-      "tagline": "tap a magnet. everything in line moves. coming soon.",
-      "status": "pipeline",
-      "categories": [
-        "puzzles"
-      ],
-      "categoryLabel": "Calm Puzzle",
-      "releaseDate": "Coming Soon",
-      "ageRating": "4+",
-      "priceSummary": "Coming soon on iPhone",
-      "craftStats": [
-        "Chain-reaction logic",
-        "Daily Puzzle",
-        "Open Play"
-      ],
-      "accent": "#5ca7f2",
-      "summary": "red magnets pull, blue magnets shove, and live magnets set off chain reactions. coming soon on iPhone.",
-      "storyParagraphs": [
-        "Red magnets pull every loose piece in their row and column. Blue magnets shove them straight away until something stops them. Orbs roll right over sockets unless you plan where they come to rest, making every tap equal parts physics and foresight.",
-        "Then the magnets start moving each other: live magnets fire automatically when shifted, turning a single tap into a rippling chain reaction across the board.",
-        "Includes hand-built chapters, a shared Daily Puzzle every day, and endless Open Play."
-      ],
-      "highlights": [
-        "Instant-to-grasp pull and push polarity with deep chain-reaction logic",
-        "Live magnets that fire when moved, creating multi-step domino solutions",
-        "Daily Puzzle shared worldwide plus endless Open Play mode",
-        "Clean haptic feedback and completely playable offline"
-      ],
-      "pills": [
-        "coming soon",
-        "chain reactions",
-        "daily puzzle",
-        "plays offline"
-      ],
-      "fairDealNote": "Tapnetic is coming soon on iPhone. follow @taptheorygames for the launch date.",
-      "privacyPath": "/tapnetic/privacy/",
-      "supportPath": "/tapnetic/support/",
-      "icon": "/assets/media/tapnetic/icon.webp",
-      "screenshots": [
-        {
-          "src": "/assets/media/tapnetic/shot-1.webp",
-          "caption": "Clean magnetic boards with tactile feedback"
-        },
-        {
-          "src": "/assets/media/tapnetic/shot-2.webp",
-          "caption": "Trigger live-magnet chain reactions"
-        },
-        {
-          "src": "/assets/media/tapnetic/shot-3.webp",
-          "caption": "Portals and layered polarity challenges"
-        },
-        {
-          "src": "/assets/media/tapnetic/shot-4.webp",
-          "caption": "A fresh Daily Puzzle every day"
-        }
-      ],
-      "appStoreId": ""
     },
     {
       "slug": "little-pink-dragon",

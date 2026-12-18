@@ -82,6 +82,10 @@ EMBLEM_SVG = (
 )
 
 
+# Set in main(): when no game is "pipeline", the Coming Soon section and its links are left out.
+HAS_PIPELINE = True
+
+
 def e(val: str) -> str:
     return html.escape(str(val), quote=True)
 
@@ -148,6 +152,7 @@ def render_head(
 
 
 def render_header(studio: dict, active: str = "") -> str:
+    coming_soon_nav = '      <a href="/#pipeline">Coming Soon</a>\n' if HAS_PIPELINE else ""
     return f"""<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
   <div class="container nav-inner">
@@ -163,8 +168,7 @@ def render_header(studio: dict, active: str = "") -> str:
     </button>
     <nav id="nav-links" class="nav-links" aria-label="Primary">
       <a href="/#live-games"{' aria-current="page"' if active == 'games' else ''}>Out Now</a>
-      <a href="/#pipeline">Coming Soon</a>
-      <a href="/#story">Our Story</a>
+{coming_soon_nav}      <a href="/#story">Our Story</a>
       <a href="/press/"{' aria-current="page"' if active == 'press' else ''}>Press Kit</a>
       <a href="/support.html"{' aria-current="page"' if active == 'support' else ''}>Support</a>
       <a class="nav-cta" href="{e(studio['appStoreDeveloperUrl'])}" target="_blank" rel="noopener">
@@ -177,6 +181,7 @@ def render_header(studio: dict, active: str = "") -> str:
 
 
 def render_footer(studio: dict) -> str:
+    coming_soon_foot = '        <a href="/#pipeline">Coming Soon</a>\n' if HAS_PIPELINE else ""
     soc = studio["socials"]
     return f"""<footer class="site-footer">
   <div class="container">
@@ -190,8 +195,7 @@ def render_footer(studio: dict) -> str:
       </a>
       <div class="footer-links" aria-label="Footer navigation">
         <a href="/#live-games">Out Now</a>
-        <a href="/#pipeline">Coming Soon</a>
-        <a href="/#story">Our Story</a>
+{coming_soon_foot}        <a href="/#story">Our Story</a>
         <a href="/press/">Press Kit</a>
         <a href="/support.html">Support</a>
         <a href="/privacy.html">Privacy Policy</a>
@@ -475,6 +479,29 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
         json_ld=org_ld,
     )
 
+    pipeline_fact = (
+        f'          <div>\n            <span class="hero-fact-num">{len(pipeline)}</span>\n            <span class="hero-fact-label">coming soon</span>\n          </div>\n'
+        if pipeline else ""
+    )
+    pipeline_section = f"""  <!-- Section 2: Coming Soon -->
+  <section id="pipeline" class="section section-band">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">02 · coming soon</p>
+          <h2 class="section-title">next up</h2>
+          <p class="section-lead">currently in the works — coming soon to iPhone.</p>
+        </div>
+      </div>
+
+      <div class="pipeline-grid">
+        {''.join(pipeline_cards)}
+      </div>
+    </div>
+  </section>
+
+""" if pipeline else ""
+
     return f"""{head}
 <body>
 {render_header(studio, active="games")}
@@ -503,11 +530,7 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
             <span class="hero-fact-num">{len(live)}</span>
             <span class="hero-fact-label">live on the App Store</span>
           </div>
-          <div>
-            <span class="hero-fact-num">{len(pipeline)}</span>
-            <span class="hero-fact-label">coming soon</span>
-          </div>
-          <div>
+{pipeline_fact}          <div>
             <span class="hero-fact-num">2am</span>
             <span class="hero-fact-label">peak &ldquo;one more level&rdquo; hour</span>
           </div>
@@ -562,29 +585,12 @@ def render_home(studio: dict, categories: list[dict], games: list[dict]) -> str:
     </div>
   </section>
 
-  <!-- Section 2: Coming Soon -->
-  <section id="pipeline" class="section section-band">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <p class="section-kicker">02 · coming soon</p>
-          <h2 class="section-title">next up</h2>
-          <p class="section-lead">currently in the works — coming soon to iPhone.</p>
-        </div>
-      </div>
-
-      <div class="pipeline-grid">
-        {''.join(pipeline_cards)}
-      </div>
-    </div>
-  </section>
-
-  <!-- Section 3: Studio Story -->
+{pipeline_section}  <!-- Section 3: Studio Story -->
   <section id="story" class="section">
     <div class="container">
       <div class="section-header">
         <div>
-          <p class="section-kicker">03 · the studio</p>
+          <p class="section-kicker">{"03" if pipeline else "02"} · the studio</p>
           <h2 class="section-title">built for &ldquo;just one more&rdquo;</h2>
         </div>
       </div>
@@ -1025,6 +1031,7 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
         </div>""")
 
     pipeline_list = ", ".join(g["title"] for g in pipeline)
+    coming_soon_line = f"<p><strong>Coming soon:</strong> {e(pipeline_list)}.</p>" if pipeline else ""
     head = render_head(
         title="Press & Creator Kit · TapTheory Games",
         description='TapTheory Games fact sheet, logos, and icons for press and creators. games for when you said "just 5 minutes".',
@@ -1072,7 +1079,7 @@ def render_press_page(studio: dict, games: list[dict]) -> str:
           <h2>Official Bio</h2>
           <p><strong>One-liner:</strong> games for when you said &ldquo;just 5 minutes&rdquo; 🙃 it&rsquo;s been 40.</p>
           <p><strong>Short bio:</strong> Founded by Alex in Abu Dhabi, TapTheory Games makes small iPhone games built around one rule you learn in three seconds — and then can&rsquo;t put down at 2am.</p>
-          <p><strong>Coming soon:</strong> {e(pipeline_list)}.</p>
+          {coming_soon_line}
         </div>
       </div>
     </div>
@@ -1154,6 +1161,8 @@ def main() -> None:
     studio = payload["studio"]
     categories = payload["categories"]
     games = payload["games"]
+    global HAS_PIPELINE
+    HAS_PIPELINE = any(g["status"] == "pipeline" for g in games)
 
     # 1. Home page
     (ROOT / "index.html").write_text(render_home(studio, categories, games), encoding="utf-8")

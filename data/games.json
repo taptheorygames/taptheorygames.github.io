@@ -110,7 +110,8 @@
       ],
       "appStoreId": "6838557509",
       "pressIcon": "/assets/media/tapnetic/icon-512.png",
-      "featured": true
+      "featured": true,
+      "qrCode": "/assets/media/tapnetic/qr.svg"
     },
     {
       "slug": "escape-the-manor",

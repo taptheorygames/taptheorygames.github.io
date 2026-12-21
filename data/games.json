@@ -1139,12 +1139,12 @@
       "title": "The Last Message: Case Files",
       "shortTitle": "The Last Message",
       "tagline": "At 2:17 AM, a message arrives from a wife declared dead three years ago.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "mystery"
       ],
       "categoryLabel": "Evidence Thriller",
-      "releaseDate": "Coming Soon",
+      "releaseDate": "Out Now",
       "ageRating": "13+",
       "priceSummary": "Case 001 included · Plays offline",
       "accent": "#d46a6a",
@@ -1185,7 +1185,10 @@
           "src": "/assets/media/the-last-message/shot-4.webp",
           "caption": "Confront the truth when every piece aligns"
         }
-      ]
+      ],
+      "appStoreId": "6837194496",
+      "pressIcon": "/assets/media/the-last-message/icon-512.png",
+      "qrCode": "/assets/media/the-last-message/qr.svg"
     },
     {
       "slug": "case-of-the-day",

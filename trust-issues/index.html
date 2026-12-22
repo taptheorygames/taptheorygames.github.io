@@ -4,23 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Trust Issues: Troll Swipe Maze · TapTheory Games</title>
-<meta name="description" content="1,000 rooms that lie to you. Rooms 1–200 included · Optional full unlock.">
+<meta name="description" content="1,000 rooms that lie to you. Swipe to dash until you hit a wall — except some walls are fake, some exits have spikes, the tutorial arrows are outdated, and the victory screen has teeth.">
 <link rel="canonical" href="https://taptheorygames.github.io/trust-issues/">
-<meta name="theme-color" content="#060b16">
+<meta name="theme-color" content="#121214">
 <meta property="og:site_name" content="TapTheory Games">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Trust Issues: Troll Swipe Maze · TapTheory Games">
-<meta property="og:description" content="1,000 rooms that lie to you. Rooms 1–200 included · Optional full unlock.">
+<meta property="og:description" content="1,000 rooms that lie to you. Swipe to dash until you hit a wall — except some walls are fake, some exits have spikes, the tutorial arrows are outdated, and the victory screen has teeth.">
 <meta property="og:url" content="https://taptheorygames.github.io/trust-issues/">
 <meta property="og:image" content="https://taptheorygames.github.io/assets/media/trust-issues/shot-1.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Trust Issues: Troll Swipe Maze · TapTheory Games">
-<meta name="twitter:description" content="1,000 rooms that lie to you. Rooms 1–200 included · Optional full unlock.">
-<meta name="twitter:image" content="https://taptheorygames.github.io/assets/media/trust-issues/shot-1.webp">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bagel-fat-one.woff2" crossorigin>
+<link rel="preload" as="image" href="/assets/media/trust-issues/shot-1.webp">
 <link rel="stylesheet" href="/assets/studio.css">
 <script type="application/ld+json">
 {
@@ -40,226 +36,106 @@
   "url": "https://taptheorygames.github.io/trust-issues/"
 }
 </script>
+<script>document.documentElement.className="js"</script>
 </head>
-<body>
-<a class="skip-link" href="#main-content">Skip to content</a>
-<header class="site-header">
-  <div class="container nav-inner">
-    <a class="brand-mark" href="/" aria-label="TapTheory Games home">
-      <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
-      <span class="brand-wordmark">
-        <span class="brand-title">TapTheory</span>
-        <span class="brand-sub">Games</span>
-      </span>
-    </a>
-    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav id="nav-links" class="nav-links" aria-label="Primary">
-      <a href="/#live-games">Out Now</a>
-      <a href="/#story">Our Story</a>
-      <a href="/press/">Press Kit</a>
-      <a href="/support.html">Support</a>
-      <a class="nav-cta" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-        <span>App Store</span>
-      </a>
-    </nav>
-  </div>
+<body class="game">
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/"><svg class="star" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M32 4L38.4 25.6L60 32L38.4 38.4L32 60L25.6 38.4L4 32L25.6 25.6ZM32 26.5A5.5 5.5 0 1 0 32 37.5A5.5 5.5 0 1 0 32 26.5Z"/></svg><span>TapTheory Games</span></a>
+  <nav aria-label="Main">
+    <a href="/#live-games">Games</a>
+    <a href="/support.html">Help</a>
+  </nav>
 </header>
 
 <main id="main-content">
-  <section class="game-hero">
-    <div class="container">
-      <a class="breadcrumb" href="/">← All TapTheory Games</a>
-      <div class="game-hero-head">
-        <img class="app-icon app-icon-lg" src="/assets/media/trust-issues/icon.webp" alt="Trust Issues: Troll Swipe Maze app icon" width="84" height="84">
-        <div>
-          <span class="status-tag status-upcoming">Coming Soon</span>
-          <h1 class="game-hero-title">Trust Issues: Troll Swipe Maze</h1>
-          <p class="game-hero-lede">1,000 rooms that lie to you.</p>
-          <div class="hero-actions" style="margin-bottom:8px">
-            
-          <a class="btn btn-primary" href="/#live-games">
-            <span>Play Our Live Games</span>
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-          </a>
-          <a class="btn btn-secondary" href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener">
-            <span>Follow Launch Updates</span>
-          </a>
-          </div>
-          <p class="android-note">Coming to mobile (iOS &amp; Android)</p>
-        </div>
-      </div>
-
-      <div class="game-facts-strip">
-        <div class="fact-item">
-          <span>Genre</span>
-          <strong>Rage &amp; Arcade</strong>
-        </div>
-        <div class="fact-item">
-          <span>Platform</span>
-          <strong>iOS · Android coming soon</strong>
-        </div>
-        <div class="fact-item">
-          <span>Age Rating</span>
-          <strong>4+</strong>
-        </div>
-        <div class="fact-item">
-          <span>Status</span>
-          <strong>Coming Soon</strong>
-        </div>
-        <div class="fact-item">
-          <span>Access</span>
-          <strong>Rooms 1–200 included · Optional full unlock</strong>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="gallery-section" aria-label="Game media">
-    <div class="container">
-      <p class="section-kicker">Preview &amp; Screenshots · Tap any image to enlarge</p>
-      <div class="gallery-rail">
+  <section class="hero solo">
+    <div class="wrap">
+      <div class="win pic"><img src="/assets/media/trust-issues/shot-1.webp" alt="Trust Issues: Troll Swipe Maze screenshot" fetchpriority="high"></div>
+      <div class="pitch">
+        <img class="icon" src="/assets/media/trust-issues/icon.webp" alt="" width="76" height="76">
+        <h1>Trust Issues: Troll Swipe Maze</h1>
+        <p class="feel">1,000 rooms that lie to you.</p>
+        <p>Swipe to dash until you hit a wall — except some walls are fake, some exits have spikes, the tutorial arrows are outdated, and the victory screen has teeth.</p>
+        <div class="act"><a class="btn" href="/#live-games"><span>See the games you can play now</span></a></div>
+        <p class="start">Still being made.</p>
         
-          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/trust-issues/shot-1.webp" data-lightbox-caption="Nothing in this maze plays fair" aria-label="Enlarge screenshot 1: Nothing in this maze plays fair">
-            <div class="gallery-frame">
-              <img src="/assets/media/trust-issues/shot-1.webp" alt="Trust Issues: Troll Swipe Maze — Nothing in this maze plays fair" fetchpriority="high">
-            </div>
-            <span class="gallery-caption">Nothing in this maze plays fair</span>
-          </button>
-          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/trust-issues/shot-2.webp" data-lightbox-caption="PATCH is here to &#x27;help&#x27;" aria-label="Enlarge screenshot 2: PATCH is here to &#x27;help&#x27;">
-            <div class="gallery-frame">
-              <img src="/assets/media/trust-issues/shot-2.webp" alt="Trust Issues: Troll Swipe Maze — PATCH is here to &#x27;help&#x27;" fetchpriority="high">
-            </div>
-            <span class="gallery-caption">PATCH is here to &#x27;help&#x27;</span>
-          </button>
-          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/trust-issues/shot-3.webp" data-lightbox-caption="Question every wall and arrow" aria-label="Enlarge screenshot 3: Question every wall and arrow">
-            <div class="gallery-frame">
-              <img src="/assets/media/trust-issues/shot-3.webp" alt="Trust Issues: Troll Swipe Maze — Question every wall and arrow" loading="lazy">
-            </div>
-            <span class="gallery-caption">Question every wall and arrow</span>
-          </button>
-          <button type="button" class="gallery-item" data-lightbox-src="/assets/media/trust-issues/shot-4.webp" data-lightbox-caption="1,000 hand-built troll rooms" aria-label="Enlarge screenshot 4: 1,000 hand-built troll rooms">
-            <div class="gallery-frame">
-              <img src="/assets/media/trust-issues/shot-4.webp" alt="Trust Issues: Troll Swipe Maze — 1,000 hand-built troll rooms" loading="lazy">
-            </div>
-            <span class="gallery-caption">1,000 hand-built troll rooms</span>
-          </button>
       </div>
     </div>
   </section>
+  <aside class="droid" hidden>
+    <div class="wrap"><p><strong>You're on Android, and this game is only on iPhone.</strong> You can share it with someone who has one.</p></div>
+  </aside>
 
-  <section class="section-tight">
-    <div class="container detail-grid">
-      <div class="detail-prose">
-        <h2>About Trust Issues</h2>
+  <section class="shots" aria-label="Pictures from Trust Issues: Troll Swipe Maze">
+    <ul tabindex="0" aria-label="Pictures, scroll sideways for more"><li><button type="button" data-shot="/assets/media/trust-issues/shot-1.webp"><img src="/assets/media/trust-issues/shot-1.webp" alt="Nothing in this maze plays fair" width="589" height="1280" loading="lazy"></button><p>Nothing in this maze plays fair</p></li><li><button type="button" data-shot="/assets/media/trust-issues/shot-2.webp"><img src="/assets/media/trust-issues/shot-2.webp" alt="PATCH is here to &#x27;help&#x27;" width="589" height="1280" loading="lazy"></button><p>PATCH is here to &#x27;help&#x27;</p></li><li><button type="button" data-shot="/assets/media/trust-issues/shot-3.webp"><img src="/assets/media/trust-issues/shot-3.webp" alt="Question every wall and arrow" width="589" height="1280" loading="lazy"></button><p>Question every wall and arrow</p></li><li><button type="button" data-shot="/assets/media/trust-issues/shot-4.webp"><img src="/assets/media/trust-issues/shot-4.webp" alt="1,000 hand-built troll rooms" width="589" height="1280" loading="lazy"></button><p>1,000 hand-built troll rooms</p></li></ul>
+  </section>
+
+  <section class="about">
+    <div class="wrap">
+      <div>
+        <h2>What it's about</h2>
         <p>Swipe to dash until you hit a wall. Simple enough — except some walls are fake, some exits are spiked, the tutorial arrows are left over from an older build, and even the victory screen has teeth.</p><p>PATCH, your relentlessly cheerful UX support assistant, is always here to help. Probably.</p>
-        <h2 style="margin-top:34px">Highlights</h2>
-        <ul class="highlight-list">
-          <li>1,000 devious swipe-maze rooms packed with unexpected twists</li><li>Fake walls, spiked exits, unreliable UI, and treacherous win screens</li><li>Commentary from PATCH, your suspiciously cheerful UX assistant</li><li>200 rooms on iPhone and completely offline</li>
-        </ul>
+        <ul><li>1,000 devious swipe-maze rooms packed with unexpected twists</li><li>Fake walls, spiked exits, unreliable UI, and treacherous win screens</li><li>Commentary from PATCH, your suspiciously cheerful UX assistant</li><li>200 rooms on iPhone and completely offline</li></ul>
       </div>
-
-      <aside class="fair-deal-panel" aria-label="Game details and support links">
-        <h2>Good to Know</h2>
-        <div class="pill-row"><span class="pill">Rooms 1–200 included</span><span class="pill">1,000 rooms</span><span class="pill">Offline play</span></div>
+      <div class="know">
+        <h2>Good to know</h2>
         <p>Rooms 1–200 are included. One optional purchase unlocks all 1,000 rooms permanently.</p>
-        
-        
-        <div class="panel-links">
-          <a href="/trust-issues/support/"><span>Game Support &amp; FAQ</span><span>→</span></a>
-          <a href="/trust-issues/privacy/"><span>Privacy Policy</span><span>→</span></a>
-          <a href="mailto:taptheorygames@gmail.com?subject=Trust Issues: Troll Swipe Maze Support"><span>Email taptheorygames@gmail.com</span><span>→</span></a>
-        </div>
-      </aside>
+        <dl><div><dt>Good for</dt><dd>Test my patience</dd></div><div><dt>Kind of game</dt><dd>Rage &amp; Arcade</dd></div><div><dt>Plays on</dt><dd>Coming to iPhone</dd></div><div><dt>Age rating</dt><dd>4+</dd></div></dl>
+        <p class="links"><a href="/trust-issues/support/">Help with this game</a><a href="/trust-issues/privacy/">Privacy</a><a href="mailto:taptheorygames@gmail.com?subject=Trust Issues: Troll Swipe Maze help">Email us</a></p>
+      </div>
     </div>
   </section>
 
-  <section class="section-tight section-band">
-    <div class="container">
-      <div class="section-header" style="margin-bottom:28px">
-        <div>
-          <p class="section-kicker">More from TapTheory</p>
-          <h2 class="section-title" style="font-size:clamp(24px,3vw,32px)">Keep exploring</h2>
-        </div>
-        <a class="btn btn-ghost" href="/">Back to Home →</a>
-      </div>
-      <div class="related-grid">
-        
-          <a class="compact-card" href="/one-job/">
-            <div class="compact-top">
-              <img class="app-icon app-icon-sm" src="/assets/media/one-job/icon.webp" alt="One Job: Strict Teacher icon" width="46" height="46" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>One Job: Strict Teacher</h3>
-              </div>
-            </div>
-            <p class="compact-copy">one instruction. you&#x27;ll still get it wrong.</p>
-            <div class="compact-foot">
-              <span>Rage &amp; Arcade</span>
-              <span class="link-more">Explore →</span>
-            </div>
-          </a>
-          <a class="compact-card" href="/over-easy/">
-            <div class="compact-top">
-              <img class="app-icon app-icon-sm" src="/assets/media/over-easy/icon.webp" alt="Over Easy: 1,000m Egg Climb icon" width="46" height="46" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Over Easy: 1,000m Egg Climb</h3>
-              </div>
-            </div>
-            <p class="compact-copy">One egg. One kitchen. 1,000 metres. Zero mercy.</p>
-            <div class="compact-foot">
-              <span>Rage &amp; Arcade</span>
-              <span class="link-more">Explore →</span>
-            </div>
-          </a>
-          <a class="compact-card" href="/brimful/">
-            <div class="compact-top">
-              <img class="app-icon app-icon-sm" src="/assets/media/brimful/icon.webp" alt="Brimful: One More Coin icon" width="46" height="46" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Brimful: One More Coin</h3>
-              </div>
-            </div>
-            <p class="compact-copy">the glass is already full. drop one more coin anyway.</p>
-            <div class="compact-foot">
-              <span>Arcade · Physics</span>
-              <span class="link-more">Explore →</span>
-            </div>
-          </a>
-      </div>
-    </div>
+  <section class="all" aria-label="More games">
+    <div class="wrap allhead"><h2>If this isn't the one</h2></div>
+    <div class="wall four">
+    <article class="tile" data-moods="rage">
+      <a class="look" href="/one-job/"><div class="win"><video data-src="/assets/media/one-job/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/one-job/play.webp" alt="One Job: Strict Teacher being played" loading="lazy"></div><h3>One Job</h3></a>
+      <p>One instruction. You&#x27;ll still get it wrong.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6840025324?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: One Job: Strict Teacher"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="rage hands">
+      <a class="look" href="/brimful/"><div class="win"><video data-src="/assets/media/brimful/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/brimful/play.webp" alt="Brimful: One More Coin being played" loading="lazy"></div><h3>Brimful</h3></a>
+      <p>The glass is already full. Drop one more coin anyway.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6840082664?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Brimful: One More Coin"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="rage">
+      <a class="look" href="/over-easy/"><div class="win"><video data-src="/assets/media/over-easy/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/over-easy/play.webp" alt="Over Easy: 1,000m Egg Climb being played" loading="lazy"></div><h3>Over Easy</h3></a>
+      <p>You are an egg. It is a very long way up.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6840248107?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Over Easy: 1,000m Egg Climb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="rage">
+      <a class="look" href="/last-bag-out/"><div class="win"><video data-src="/assets/media/last-bag-out/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/last-bag-out/play.webp" alt="Last Bag Out: World Tour being played" loading="lazy"></div><h3>Last Bag Out</h3></a>
+      <p>You are a suitcase, and the airport hates you.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6840267546?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Last Bag Out: World Tour"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article></div>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <a class="brand-mark" href="/" aria-label="TapTheory Games home">
-        <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
-        <span class="brand-wordmark">
-          <span class="brand-title">TapTheory</span>
-          <span class="brand-sub">just 5 minutes</span>
-        </span>
-      </a>
-      <div class="footer-links" aria-label="Footer navigation">
-        <a href="/#live-games">Out Now</a>
-        <a href="/#story">Our Story</a>
-        <a href="/press/">Press Kit</a>
-        <a href="/support.html">Support</a>
-        <a href="/privacy.html">Privacy Policy</a>
-        <a href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener">YouTube</a>
-        <!-- TikTok: currently @showmesomewhereclips — update to @taptheorygames after ~20 Dec 2026 rename -->
-        <a href="https://www.tiktok.com/@showmesomewhereclips" target="_blank" rel="noopener">TikTok</a>
-      </div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="follow">
+      <h2>See the next one first</h2>
+      <p>New games and new clips every week.</p>
+      <p class="social">
+        <a href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+        <a href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg><span>YouTube</span></a>
+        <!-- The TikTok account is being renamed. When it is, update studio.socials.tiktok in data/games.json and rebuild. -->
+        <a href="https://www.tiktok.com/@showmesomewhereclips" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg><span>TikTok</span></a>
+        <a href="mailto:taptheorygames@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg><span>Email</span></a>
+      </p>
     </div>
-    <div class="footer-bottom">
-      <span>new games and videos every week. see you at 2am.</span>
-      <span>© 2026 TapTheory Games · <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a></span>
-    </div>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/#live-games">All games</a>
+      <a href="/#story">About the studio</a>
+      <a href="/support.html">Help</a>
+      <a href="/press/">Press kit</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">App Store page</a>
+    </nav>
+    <p class="fine">© 2026 TapTheory Games. <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a></p>
   </div>
 </footer>
 <script src="/assets/studio.js" defer></script>

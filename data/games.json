@@ -1,8 +1,8 @@
 {
   "studio": {
     "name": "TapTheory Games",
-    "tagline": "games for when you said \"just 5 minutes\" 🙃\nit's been 40.",
-    "subhead": "small iPhone games that are very hard to put down. pick your trap 👇",
+    "tagline": "What do you feel like playing?",
+    "subhead": "Small iPhone games by one developer. Pick a mood and start playing.",
     "founder": "Alex",
     "sellerName": "Alexander Jacobs",
     "location": "Abu Dhabi",
@@ -24,7 +24,63 @@
         "url": "https://www.tiktok.com/@showmesomewhereclips"
       }
     },
-    "footerSignoff": "new games and videos every week. see you at 2am."
+    "footerSignoff": "New games and videos every week.",
+    "bands": [
+      "fallwise",
+      "lighthouse-keeper",
+      "one-job",
+      "escape-the-manor",
+      "tapnetic"
+    ],
+    "homeOrder": [
+      "one-job",
+      "escape-the-manor",
+      "fallwise",
+      "lighthouse-keeper",
+      "tapnetic",
+      "brimful",
+      "bellwether",
+      "runefall",
+      "over-easy",
+      "stillwell",
+      "case-of-the-day",
+      "last-bag-out",
+      "glowtide",
+      "solstice",
+      "the-last-message",
+      "little-pink-dragon",
+      "foldwright",
+      "unbolt",
+      "moonlock",
+      "afterwing",
+      "astrolabe"
+    ],
+    "moods": [
+      {
+        "id": "calm",
+        "label": "Calm me down"
+      },
+      {
+        "id": "think",
+        "label": "Make me think"
+      },
+      {
+        "id": "rage",
+        "label": "Test my patience"
+      },
+      {
+        "id": "mystery",
+        "label": "Tell me a mystery"
+      },
+      {
+        "id": "hands",
+        "label": "Keep my hands busy"
+      },
+      {
+        "id": "kid",
+        "label": "Play with my kid"
+      }
+    ]
   },
   "categories": [
     {
@@ -53,7 +109,7 @@
       "slug": "tapnetic",
       "title": "Tapnetic: Magnet Puzzle",
       "shortTitle": "Tapnetic",
-      "tagline": "tap a magnet. everything in line moves.",
+      "tagline": "Tap a magnet. Everything in line moves.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -61,32 +117,31 @@
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "on iPhone · World 1 & Daily Puzzle included",
+      "priceSummary": "World 1 and the Daily Puzzle included",
       "craftStats": [
         "100 levels",
         "10 worlds",
         "Daily Puzzle"
       ],
       "accent": "#5ca7f2",
-      "summary": "red magnets pull, blue magnets shove, and live magnets set off chain reactions. out now on iPhone.",
+      "summary": "Red magnets pull, blue magnets push, and live magnets set each other off. One tap can move the whole board.",
       "storyParagraphs": [
-        "Red magnets pull every loose piece in their row and column. Blue magnets shove them straight away until something stops them. Orbs roll right over sockets unless you plan where they come to rest, making every tap equal parts physics and foresight.",
-        "Then the magnets start moving each other: live magnets fire automatically when shifted, turning a single tap into a rippling chain reaction across the board.",
-        "100 hand-built levels across 10 worlds, a new Daily Puzzle every day, and endless Free play."
+        "Red magnets pull every loose piece in their row and column. Blue magnets push them away until something gets in the way. Orbs roll right over the sockets unless you plan where they stop.",
+        "Then the magnets start moving each other. A live magnet goes off by itself when it's shifted, so one tap can ripple across the whole board."
       ],
       "highlights": [
-        "Instant-to-grasp pull and push polarity with deep chain-reaction logic",
-        "Live magnets that fire when moved, creating multi-step domino solutions",
-        "100 levels across 10 worlds, plus a new Daily Puzzle every day",
-        "Clean haptic feedback and completely playable offline"
+        "Pull and push, learned in one tap",
+        "Live magnets that set off chain reactions",
+        "100 levels across 10 worlds",
+        "A new Daily Puzzle every day"
       ],
       "pills": [
-        "on iPhone",
         "100 levels",
-        "daily puzzle",
-        "plays offline"
+        "Daily Puzzle",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "World 1 and the Daily Puzzle are included on iPhone. one optional in-app purchase opens Worlds 2–10 and endless Free play.",
+      "fairDealNote": "World 1 and the Daily Puzzle are included. One optional purchase opens Worlds 2 to 10 and endless Free Play. No ads.",
       "privacyPath": "/tapnetic/privacy/",
       "supportPath": "/tapnetic/support/",
       "icon": "/assets/media/tapnetic/icon.webp",
@@ -111,13 +166,24 @@
       "appStoreId": "6838557509",
       "pressIcon": "/assets/media/tapnetic/icon-512.png",
       "featured": true,
-      "qrCode": "/assets/media/tapnetic/qr.svg"
+      "qrCode": "/assets/media/tapnetic/qr.svg",
+      "rule": "Red pulls, blue pushes, and every orb has to stop in a socket.",
+      "moods": [
+        "think",
+        "hands"
+      ],
+      "firstMinute": [
+        "Tap the red magnet. The orb slides straight to it.",
+        "Blue shoves instead, so now you need a wall.",
+        "A magnet moves another magnet. That one goes off by itself."
+      ],
+      "start": "World 1 and the Daily Puzzle are included. One purchase opens Worlds 2 to 10 and endless Free Play."
     },
     {
       "slug": "escape-the-manor",
       "title": "Escape the Manor",
       "shortTitle": "Escape the Manor",
-      "tagline": "23 hand-painted escape rooms. \"one more room\" is a lie.",
+      "tagline": "Hand-painted rooms, and every one is hiding something.",
       "status": "live",
       "categories": [
         "mystery",
@@ -125,33 +191,32 @@
       ],
       "categoryLabel": "Story & Mystery",
       "releaseDate": "Out Now",
-      "ageRating": "4+",
-      "priceSummary": "on iPhone · opening chapters included",
+      "ageRating": "12+",
+      "priceSummary": "First three rooms included",
       "craftStats": [
         "23 painted rooms",
         "hidden brass coins",
         "no timers"
       ],
       "accent": "#d9ad5e",
-      "summary": "23 hand-painted escape rooms. \"one more room\" is a lie.",
+      "summary": "An old family manor, painted by hand. Search it slowly, open its locks and find out why it was shut.",
       "storyParagraphs": [
-        "23 hand-painted escape rooms. \"one more room\" is a lie.",
-        "you walk into an old family manor to look around for five minutes. then you find a locked drawer in the study, a hidden brass coin behind a frame, and a map room that doesn't quite add up.",
-        "take your time with every lock — there are no countdown timers. collect all the hidden coins across the 23 chapters to open Eleanor's Letter Room."
+        "You walk into an old family manor for a look around. Then you find a locked drawer in the study, a brass coin behind a frame and a map room that doesn't quite add up.",
+        "Take your time with every lock, because nothing is counting down. Collect the hidden coins across all 23 rooms to open Eleanor's Letter Room."
       ],
       "highlights": [
-        "23 hand-painted rooms full of brass locks, secret drawers, and clues",
-        "a quiet family mystery that leads to Eleanor's Letter Room",
-        "three hidden coins tucked inside every chapter",
-        "no countdown timers, built-in hints, and works offline"
+        "23 hand-painted rooms full of brass locks, secret drawers and clues",
+        "A quiet family mystery that leads to Eleanor's Letter Room",
+        "Three hidden coins in every room",
+        "No countdowns, and hints when you want them"
       ],
       "pills": [
-        "on iPhone",
         "23 painted rooms",
-        "no timers",
-        "plays offline"
+        "No timers",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "the opening chapters are included on iPhone. one optional in-app purchase opens the rest of the manor. no account needed, and it works offline.",
+      "fairDealNote": "The first three rooms are included. One optional purchase opens the rest of the manor. No ads and no account.",
       "privacyPath": "/escape-the-manor/privacy.html",
       "supportPath": "/escape-the-manor/support.html",
       "icon": "/assets/media/escape-the-manor/icon.webp",
@@ -176,13 +241,23 @@
       "appStoreId": "6835403810",
       "pressIcon": "/assets/media/escape-the-manor/icon-512.png",
       "featured": true,
-      "qrCode": "/assets/media/escape-the-manor/qr.svg"
+      "qrCode": "/assets/media/escape-the-manor/qr.svg",
+      "rule": "Look closely, open what opens, and work out the way through each door.",
+      "moods": [
+        "mystery"
+      ],
+      "firstMinute": [
+        "A hallway. A coat on a hook. Try the pocket.",
+        "A drawer that won't open, and a clue you walked past.",
+        "A brass coin you nearly missed. There are three in every room."
+      ],
+      "start": "The first three rooms are included. One purchase opens the rest of the manor."
     },
     {
       "slug": "foldwright",
       "title": "Foldwright: Jewel Garden",
       "shortTitle": "Foldwright",
-      "tagline": "turn the garden, guide the jewel, turn it once more.",
+      "tagline": "Turn the whole board and let gravity do the rest.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -190,13 +265,12 @@
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "on iPhone · opening gardens included",
+      "priceSummary": "First three gardens and the Daily Jewel included",
       "accent": "#4cc7a6",
-      "summary": "turn the garden, guide the jewel, turn it once more.",
+      "summary": "A jewel box you can turn in your hands. Rotate the garden, and everything loose falls into a new place.",
       "storyParagraphs": [
-        "turn the garden, guide the jewel, turn it once more.",
-        "the rule takes two seconds to learn: rotate the whole board a quarter turn, and gravity drops the golden medallion toward its turquoise seal. then folding bridges, mirror portals, shutters, and twin medallions show up.",
-        "you tell yourself you'll stop after one garden. ten gardens and a Daily Jewel later, it's midnight."
+        "Turn the whole board a quarter turn and gravity drops the golden jewel towards its turquoise seal.",
+        "Then folding bridges, mirror portals, shutters and twin jewels turn up. There are 100 puzzles in ten gardens, and a Daily Jewel every day."
       ],
       "highlights": [
         "100 solver-checked puzzles across ten paper-and-jade gardens",
@@ -205,12 +279,12 @@
         "a new Daily Jewel every day, with zero timers"
       ],
       "pills": [
-        "on iPhone",
         "100 puzzles",
         "Daily Jewel",
-        "plays offline"
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "the first three gardens and Daily Jewel are included on iPhone. one optional in-app purchase opens all ten gardens. works offline with no account.",
+      "fairDealNote": "The first three gardens and the Daily Jewel are included. One optional purchase opens all ten gardens. No ads and no account.",
       "privacyPath": "/foldwright/privacy/",
       "supportPath": "/foldwright/support/",
       "icon": "/assets/media/foldwright/icon.webp",
@@ -240,13 +314,23 @@
         "10 jewel gardens",
         "Daily Jewel"
       ],
-      "qrCode": "/assets/media/foldwright/qr.svg"
+      "qrCode": "/assets/media/foldwright/qr.svg",
+      "rule": "Every turn drops the gold jewel somewhere new. Get it to its seal.",
+      "moods": [
+        "think"
+      ],
+      "firstMinute": [
+        "Turn the garden. The jewel drops.",
+        "Turn again. It misses by one square.",
+        "Turn it back the other way. There it is."
+      ],
+      "start": "The first three gardens and the Daily Jewel are included. One purchase opens all ten."
     },
     {
       "slug": "fallwise",
       "title": "Fallwise",
       "shortTitle": "Fallwise",
-      "tagline": "everything falls. you pick which way. again. and again.",
+      "tagline": "Everything falls. You choose which way.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -254,27 +338,27 @@
       "categoryLabel": "Physics Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "on iPhone · Chapter 1 & Daily Drop included",
+      "priceSummary": "Chapter 1 and the Daily Drop included",
       "accent": "#e09c52",
-      "summary": "everything falls. you pick which way. again. and again.",
+      "summary": "Give every object its own gravity. Swipe a crate and it falls sideways, up, or straight into the thing you wanted broken.",
       "storyParagraphs": [
-        "everything falls. you pick which way. again. and again.",
-        "press any object with an arrow badge and swipe in one of eight directions. the moment you let go, that direction becomes its own personal down.",
-        "topple idols, guide orbs home, and smash marked glass without breaking a single vase. 200 rooms across 20 chapters, plus a Daily Drop and Tinker Table."
+        "Press any object with an arrow badge and swipe in one of eight directions. The moment you let go, that direction becomes its own personal down.",
+        "Topple idols, guide orbs home and smash the marked glass without breaking a single vase.",
+        "There are 200 rooms across 20 chapters, plus a Daily Drop and a Tinker Table to mess about on."
       ],
       "highlights": [
-        "give every object its own direction of gravity in 8 directions",
-        "200 physics rooms across 20 chapters",
-        "Daily Drop puzzle and Tinker Table sandbox included",
-        "instant undo, solution replay hints, and works offline"
+        "Eight directions of gravity, one for every object",
+        "200 rooms across 20 chapters",
+        "A Daily Drop puzzle and the Tinker Table sandbox",
+        "Instant undo when it all goes wrong"
       ],
       "pills": [
-        "on iPhone",
-        "200 puzzles",
+        "200 rooms",
         "Daily Drop",
-        "plays offline"
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "Chapter 1, the Daily Drop, and the Tinker Table are included on iPhone. one optional in-app purchase opens Chapters 2–20.",
+      "fairDealNote": "Chapter 1, the Daily Drop and the Tinker Table are included. One optional purchase opens Chapters 2 to 20. No ads and no account.",
       "privacyPath": "/fallwise/privacy/",
       "supportPath": "/fallwise/support/",
       "icon": "/assets/media/fallwise/icon.webp",
@@ -304,13 +388,24 @@
         "20 chapters",
         "Daily Drop"
       ],
-      "qrCode": "/assets/media/fallwise/qr.svg"
+      "qrCode": "/assets/media/fallwise/qr.svg",
+      "rule": "Press an object and swipe. From then on, that direction is its own personal down.",
+      "moods": [
+        "think",
+        "hands"
+      ],
+      "firstMinute": [
+        "Swipe a crate sideways and watch it fall across the room.",
+        "Break the marked glass. Leave the vase alone.",
+        "Two objects, two different downs, one tidy smash."
+      ],
+      "start": "Chapter 1, the Daily Drop and the Tinker Table are included. One purchase opens the other 190 rooms."
     },
     {
       "slug": "one-job",
       "title": "One Job: Strict Teacher",
       "shortTitle": "One Job",
-      "tagline": "one instruction. you'll still get it wrong.",
+      "tagline": "One instruction. You'll still get it wrong.",
       "status": "live",
       "categories": [
         "rage"
@@ -319,7 +414,7 @@
       "appStoreId": "6840025324",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "on iPhone · 110 levels",
+      "priceSummary": "Levels 1 to 15 included",
       "craftStats": [
         "110 classroom levels",
         "instant retries",
@@ -327,30 +422,29 @@
       ],
       "accent": "#e06452",
       "featured": false,
-      "summary": "one instruction. you'll still get it wrong.",
+      "summary": "Teacher gives you one tiny instruction at a time. It sounds easy until the button is lying, the substitute is lying and Dylan is shouting from the back row.",
       "storyParagraphs": [
-        "one instruction. you'll still get it wrong.",
-        "\"tap the green button.\" easy. \"now do nothing.\" somehow harder than it sounds. then the lying Substitute walks in, the Principal hijacks the intercom, and Dylan heckles from the back row.",
-        "one slip sends you straight back to the start — and if you fail badly enough, Teacher writes a note home you can share."
+        "\"Tap the green button.\" Easy. \"Now do nothing.\" Somehow much harder than it sounds.",
+        "Then the lying Substitute walks in, the Principal takes over the intercom, and Dylan gives terrible advice from the back row.",
+        "One slip sends you straight back to the start. Slip badly enough and Teacher writes a note home that you can share."
       ],
       "highlights": [
-        "110 classroom levels built to trick your thumb",
-        "a lying Substitute, an overruling Principal, and Dylan's bad advice",
-        "instant restarts — fail fast, laugh, try again",
-        "custom shareable \"Note Home\" slips when you mess up"
+        "110 levels across ten grades, with 48 kinds of instruction",
+        "A lying Substitute, an overruling Principal and Dylan's bad advice",
+        "Instant restarts, so you fail, laugh and go again",
+        "Notes home you can share when it all goes wrong"
       ],
       "pills": [
-        "on iPhone",
         "110 levels",
-        "shareable notes",
-        "plays offline"
+        "Notes you can share",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "levels 1–15 are included on iPhone. one optional in-app purchase unlocks all 110 levels. works offline with no account.",
+      "fairDealNote": "Levels 1 to 15, Pop Quiz and the Daily Detention are included. One optional purchase opens all 110 levels. No ads and no account.",
       "privacyPath": "/one-job/privacy/",
       "supportPath": "/one-job/support/",
       "icon": "/assets/media/one-job/icon.webp",
       "pressIcon": "/assets/media/one-job/icon-512.png",
-      "video": "/assets/media/one-job/preview.mp4",
       "qrCode": "/assets/media/one-job/qr.svg",
       "screenshots": [
         {
@@ -377,13 +471,23 @@
           "src": "/assets/media/one-job/shot-6.webp",
           "caption": "Earn top marks across 110 levels"
         }
-      ]
+      ],
+      "rule": "Teacher tells you to do one tiny thing. Do exactly that thing. Nothing else.",
+      "moods": [
+        "rage"
+      ],
+      "firstMinute": [
+        "Tap the green button. Fine.",
+        "Now do nothing. Your thumb disagrees.",
+        "A substitute walks in and starts lying to you."
+      ],
+      "start": "Levels 1 to 15 are included. One purchase opens all 110."
     },
     {
       "slug": "runefall",
       "title": "Runefall",
       "shortTitle": "Runefall",
-      "tagline": "one push wakes every rune. 200 islands of \"just one more\".",
+      "tagline": "One push, and the whole island goes off.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -392,7 +496,7 @@
       "appStoreId": "6838557057",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "on iPhone · 200 islands",
+      "priceSummary": "First chapter and the Daily Stone included",
       "craftStats": [
         "200 floating islands",
         "20 chapters",
@@ -400,11 +504,10 @@
       ],
       "accent": "#d9a554",
       "featured": false,
-      "summary": "one push wakes every rune. 200 islands of \"just one more\".",
+      "summary": "Giant dominoes on floating islands. Find the one push that knocks over everything and lights every rune.",
       "storyParagraphs": [
-        "one push wakes every rune. 200 islands of \"just one more\".",
-        "a stone falls exactly as far as it is tall, knocking over everything it lands on. line up one clean push so the chain ripples across the whole island.",
-        "200 islands across 20 chapters add turnstones, basalt, rollstones, leaping skystones, and deep runes — plus a fresh Daily Stone every day."
+        "A stone falls exactly as far as it is tall and knocks over whatever it lands on. Line up one clean push and the chain ripples across the whole island.",
+        "There are 200 islands across 20 chapters, with stones that turn, roll and leap, and a new Daily Stone every day."
       ],
       "highlights": [
         "200 isometric islands across 20 chapters",
@@ -413,17 +516,16 @@
         "a new Daily Stone every day and a logbook of your best chains"
       ],
       "pills": [
-        "on iPhone",
         "200 islands",
         "Daily Stone",
-        "plays offline"
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "Chapter I and the Daily Stone are included on iPhone. one optional in-app purchase unlocks all 200 islands. works offline.",
+      "fairDealNote": "The first chapter and the Daily Stone are included. One optional purchase opens all 200 islands. No ads.",
       "privacyPath": "/runefall/privacy/",
       "supportPath": "/runefall/support/",
       "icon": "/assets/media/runefall/icon.webp",
       "pressIcon": "/assets/media/runefall/icon-512.png",
-      "video": "/assets/media/runefall/preview.mp4",
       "qrCode": "/assets/media/runefall/qr.svg",
       "screenshots": [
         {
@@ -450,13 +552,23 @@
           "src": "/assets/media/runefall/shot-6.webp",
           "caption": "20 chapters of floating islands"
         }
-      ]
+      ],
+      "rule": "A stone falls exactly as far as it is tall. Line up one push so it wakes every rune.",
+      "moods": [
+        "think"
+      ],
+      "firstMinute": [
+        "Push one stone. It lands on the next one.",
+        "The next one lands on three more.",
+        "Chain of fourteen. You planned that. Mostly."
+      ],
+      "start": "The first chapter and the Daily Stone are included. One purchase opens all 200 islands."
     },
     {
       "slug": "lighthouse-keeper",
       "title": "Lighthouse Keeper: Mystery",
       "shortTitle": "Lighthouse Keeper",
-      "tagline": "find the missing keeper. one more clue, then bed. sure.",
+      "tagline": "Quiet puzzles, and a keeper who never came home.",
       "status": "live",
       "categories": [
         "puzzles",
@@ -466,7 +578,7 @@
       "appStoreId": "6834683093",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "on iPhone · 98 puzzles & Night Watch",
+      "priceSummary": "Chapters 1 to 3 and the Night Watch included",
       "craftStats": [
         "98 puzzles",
         "10 chapters",
@@ -474,11 +586,10 @@
       ],
       "accent": "#f0be5b",
       "featured": false,
-      "summary": "find the missing keeper. one more clue, then bed. sure.",
+      "summary": "The great lamp on Kestrel Rock has been dark for eleven winters. Bend beams of light, bring the island back and find out what happened to the keeper.",
       "storyParagraphs": [
-        "find the missing keeper. one more clue, then bed. sure.",
-        "the great lamp on Kestrel Rock has been dark for eleven winters. turn the mirrors, split beams through prism glass, and light every lamp across 98 puzzles.",
-        "every puzzle you solve mends something on the painted island — while hidden letters in the tower reveal what happened to the old keeper."
+        "The great lamp on Kestrel Rock has been dark for eleven winters. Turn the mirrors, split beams through prism glass and light every lamp across 98 puzzles.",
+        "Every puzzle you solve mends something on the painted island, and the letters hidden in the tower slowly tell you what happened to the old keeper."
       ],
       "highlights": [
         "98 solver-checked light-beam puzzles across 10 chapters",
@@ -487,18 +598,17 @@
         "The Night Watch: one nightly puzzle for everyone, plus Lantern Trials"
       ],
       "pills": [
-        "on iPhone",
         "98 puzzles",
         "Night Watch",
-        "plays offline"
+        "A mystery to solve",
+        "Plays offline"
       ],
-      "fairDealNote": "Chapters 1–3 and The Night Watch are included on iPhone. one optional in-app purchase unlocks Chapters 4–10 and the Lantern Trials. works offline.",
+      "fairDealNote": "Chapters 1 to 3 and the Night Watch are included. One optional purchase opens Chapters 4 to 10 and the Lantern Trials. There are no pop-up adverts. You can choose to watch one for extra hints.",
       "privacyPath": "/privacy.html",
       "supportPath": "/support.html",
       "heroImage": "/assets/media/lighthouse-keeper/hero.webp",
       "icon": "/assets/media/lighthouse-keeper/icon.webp",
       "pressIcon": "/assets/media/lighthouse-keeper/icon-512.png",
-      "video": "/assets/media/lighthouse-keeper/preview.mp4",
       "qrCode": "/assets/media/lighthouse-keeper/qr.svg",
       "screenshots": [
         {
@@ -520,37 +630,45 @@
         {
           "src": "/assets/media/lighthouse-keeper/shot-5.webp",
           "caption": "Navigate fog, tides, and lock gates"
-        },
-        {
-          "src": "/assets/media/lighthouse-keeper/shot-6.webp",
-          "caption": "Watch the painted island come back to life"
         }
-      ]
+      ],
+      "rule": "Turn the mirrors until the light reaches every lamp.",
+      "moods": [
+        "calm",
+        "mystery",
+        "think"
+      ],
+      "firstMinute": [
+        "Turn one mirror. The beam bends and a lamp wakes up.",
+        "Each puzzle mends something on the dark island.",
+        "A letter turns up in the tower. Now you have questions."
+      ],
+      "start": "Chapters 1 to 3 and the Night Watch are included. One purchase opens the rest of the story."
     },
     {
       "slug": "little-pink-dragon",
       "title": "The Little Pink Dragon",
       "shortTitle": "Little Pink Dragon",
-      "tagline": "A gentle, magical bubble adventure for little hands, made to be played together.",
+      "tagline": "Tap, and something lovely happens.",
       "status": "live",
       "categories": [
         "kids"
       ],
       "categoryLabel": "For Kids 3+",
       "releaseDate": "Out Now",
-      "ageRating": "4+ (Kids)",
-      "priceSummary": "World 1 included · Parent-gated unlock · No ads",
+      "ageRating": "4+",
+      "priceSummary": "World 1 included",
       "craftStats": [
         "20 enchanted worlds",
         "140 gentle scenes",
         "Zero losing"
       ],
       "accent": "#f08db4",
-      "summary": "Join the Little Pink Dragon through 20 enchanted worlds and 140 warm scenes where every tap sparkles and there is never a way to lose.",
+      "summary": "A soft, slow adventure for little hands. There are no ads, no timers and no way to lose.",
       "storyParagraphs": [
-        "Join the Little Pink Dragon on a cosy journey through 20 enchanted worlds — flower gardens, candy-cloud islands, sparkling forests, moonlit ponds, snowy peaks, and a grand festival finale.",
-        "Every world holds seven short scenes where a tap, swipe, or gentle hold makes something magical happen. Designed specifically for children around three and up to enjoy alongside a grown-up.",
-        "There are no timers, no fail states, and no loud pop-ups. Every bubble pops with a sparkle and every scene finishes in a celebration."
+        "Join the Little Pink Dragon through 20 enchanted worlds, from flower gardens and candy clouds to moonlit ponds and a grand festival.",
+        "Every world has seven short scenes where a tap, a swipe or a gentle hold makes something magical happen. It's made for children of about three and up to enjoy with a grown-up.",
+        "There are no timers and no way to fail. Every bubble pops with a sparkle and every scene ends in a celebration."
       ],
       "highlights": [
         "20 hand-built worlds and 140 gentle interactive scenes",
@@ -559,13 +677,12 @@
         "Zero ads, zero tracking, zero external links for kids, fully offline"
       ],
       "pills": [
-        "World 1 included",
-        "Parent-gated unlock",
-        "No losing",
+        "20 worlds",
+        "No way to lose",
         "No ads",
         "Plays offline"
       ],
-      "fairDealNote": "World 1 is included. One parent-gated purchase unlocks all 20 worlds with no ads, no accounts, and zero personal data collected.",
+      "fairDealNote": "World 1 is included. One purchase behind a grown-up check opens all 20 worlds. No ads and no account.",
       "privacyPath": "/little-pink-dragon/privacy/",
       "supportPath": "/little-pink-dragon/support/",
       "icon": "/assets/media/little-pink-dragon/icon.webp",
@@ -589,26 +706,36 @@
       ],
       "appStoreId": "6835402174",
       "pressIcon": "/assets/media/little-pink-dragon/icon-512.png",
-      "qrCode": "/assets/media/little-pink-dragon/qr.svg"
+      "qrCode": "/assets/media/little-pink-dragon/qr.svg",
+      "rule": "A gentle bubble adventure for ages three and up, best played together.",
+      "moods": [
+        "kid"
+      ],
+      "firstMinute": [
+        "Pop a bubble. It sparkles.",
+        "The garden wakes up a little.",
+        "The dragon does a happy dance. So does your child."
+      ],
+      "start": "World 1 is included. One purchase, behind a grown-up check, opens all 20 worlds."
     },
     {
       "slug": "over-easy",
       "title": "Over Easy: 1,000m Egg Climb",
       "shortTitle": "Over Easy",
-      "tagline": "One egg. One kitchen. 1,000 metres. Zero mercy.",
+      "tagline": "You are an egg. It is a very long way up.",
       "status": "live",
       "categories": [
         "rage"
       ],
       "categoryLabel": "Rage & Arcade",
       "releaseDate": "Out Now",
-      "ageRating": "4+",
-      "priceSummary": "First 25m included · Optional full unlock",
+      "ageRating": "9+",
+      "priceSummary": "First 25 metres included",
       "accent": "#f5b841",
-      "summary": "Drag to aim, release to fling, and tap mid-air to tuck. Climb 1,000 vertical metres from the dish sink to the Golden Cloud Nest while Sir Alistair Crumb narrates every splat.",
+      "summary": "Fling one egg up a 1,000 metre kitchen. Sponges bounce, butter slides, and Sir Alistair Crumb has something to say about every fall.",
       "storyParagraphs": [
-        "Drag anywhere to aim, release to fling, and tap mid-air to tuck. Climb from the dish sink all the way to the Golden Cloud Nest, 1,000 vertical metres up through ten treacherous kitchen zones.",
-        "Sponges bounce, butter slides, honey sticks, and glass shelves lie about being solid floors. Fall too far and your egg goes splat — while Sir Alistair Crumb delivers dry commentary from the sidelines."
+        "Drag anywhere to aim, let go to fling and tap in mid-air to tuck. Climb from the dish sink to the Golden Cloud Nest, 1,000 metres up through ten kitchen zones.",
+        "Sponges bounce, butter slides, honey sticks and some glass shelves only look solid. Fall too far and your egg goes splat, while Sir Alistair Crumb offers his thoughts."
       ],
       "highlights": [
         "Precision slingshot climbing across ten vertical kitchen zones",
@@ -617,11 +744,12 @@
         "Instant restarts, fair physics, and offline play"
       ],
       "pills": [
-        "First 25m included",
-        "1,000m tower",
-        "Offline play"
+        "1,000 metres",
+        "Ten kitchen zones",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "The first 25 metres are included. One optional purchase unlocks the entire 1,000m tower forever.",
+      "fairDealNote": "The first 25 metres are included. One optional purchase opens the whole 1,000 metre climb. No ads.",
       "privacyPath": "/over-easy/privacy/",
       "supportPath": "/over-easy/support/",
       "icon": "/assets/media/over-easy/icon.webp",
@@ -645,7 +773,22 @@
       ],
       "appStoreId": "6840248107",
       "pressIcon": "/assets/media/over-easy/icon-512.png",
-      "qrCode": "/assets/media/over-easy/qr.svg"
+      "qrCode": "/assets/media/over-easy/qr.svg",
+      "rule": "Drag to aim, let go to fling, and try not to come back down.",
+      "moods": [
+        "rage"
+      ],
+      "firstMinute": [
+        "Aim. Fling. Land on a shelf. You're a natural.",
+        "The next shelf is butter.",
+        "You can see the sink again. Hello, sink."
+      ],
+      "start": "The first 25 metres are included. One purchase opens the whole 1,000.",
+      "craftStats": [
+        "1,000 metres",
+        "Ten zones",
+        "One egg"
+      ]
     },
     {
       "slug": "trust-issues",
@@ -757,7 +900,7 @@
       "slug": "stillwell",
       "title": "Stillwell: Water Puzzle",
       "shortTitle": "Stillwell",
-      "tagline": "Shape the water. Guide the beads home.",
+      "tagline": "Like stirring a pond with one finger.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -765,12 +908,12 @@
       "categoryLabel": "Physics Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "First 10 levels included · 125 calm puzzles",
+      "priceSummary": "First 10 levels included",
       "accent": "#5cb8e6",
-      "summary": "Press and drag inside a glass dish to raise a Dome or pull a Dip, steering blue and amber beads gently into their matching wells across 125 fluid puzzles.",
+      "summary": "A glass dish, some water and a few beads. Shape the surface with a fingertip and let them drift home.",
       "storyParagraphs": [
-        "Press and drag inside a glass petri dish to raise the water into a Dome or pull it down into a Dip. A Dome draws blue beads towards your finger while pushing amber beads away; a Dip does the exact opposite.",
-        "Flip fluidly between them to herd every bead into its matching well across 125 tranquil levels — adding glass walls, wax rims, oil slicks, thermal currents, opal prism gates, and bonded pairs."
+        "Press and drag inside a glass dish to raise the water into a dome or pull it down into a dip. A dome draws blue beads towards your finger and pushes amber beads away. A dip does the opposite.",
+        "Switch between the two to guide every bead into its own well. Later levels add glass walls, wax rims, oil slicks, warm currents and opal prisms."
       ],
       "highlights": [
         "Tactile surface-tension physics controlled with one fingertip",
@@ -779,11 +922,12 @@
         "Serene offline play with zero timers"
       ],
       "pills": [
-        "First 10 levels included",
-        "125 puzzles",
-        "Offline play"
+        "125 levels",
+        "No timers",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "The first 10 levels are included. One optional purchase unlocks all 125 puzzles permanently.",
+      "fairDealNote": "The first 10 levels are included. One optional purchase opens all 125. No ads and no account.",
       "privacyPath": "/stillwell/privacy/",
       "supportPath": "/stillwell/support/",
       "icon": "/assets/media/stillwell/icon.webp",
@@ -807,13 +951,29 @@
       ],
       "appStoreId": "6839619258",
       "pressIcon": "/assets/media/stillwell/icon-512.png",
-      "qrCode": "/assets/media/stillwell/qr.svg"
+      "qrCode": "/assets/media/stillwell/qr.svg",
+      "rule": "Raise the water or pull it down, and the beads drift where you want them.",
+      "moods": [
+        "calm",
+        "hands"
+      ],
+      "firstMinute": [
+        "Press the water. A blue bead drifts towards you.",
+        "Pull a dip instead, and the amber one follows.",
+        "Two beads, two wells, no hurry."
+      ],
+      "start": "The first 10 levels are included. One purchase opens all 125.",
+      "craftStats": [
+        "125 levels",
+        "Five chapters",
+        "No timers"
+      ]
     },
     {
       "slug": "moonlock",
       "title": "Moonlock: Tide Puzzle",
       "shortTitle": "Moonlock",
-      "tagline": "Three vessels. One tide. Never the same direction.",
+      "tagline": "One swipe, three boats, three different ideas.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -821,12 +981,12 @@
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "Chapter 1 included · 50 puzzles & Daily Tide",
+      "priceSummary": "Chapter 1 included",
       "accent": "#7aa8e8",
-      "summary": "Every swipe shifts the tide across a flooded observatory: Sun sails with the tide, Moon sails against it, and Star turns a quarter clockwise.",
+      "summary": "Every swipe moves the whole tide, and every vessel reads it differently. Bring them all home at once.",
       "storyParagraphs": [
-        "Every tide moves all of your vessels at once. Sun sails with the tide, Moon sails directly against it, and Star turns a quarter clockwise. Swipe a direction, watch them glide until stone, shore, or another vessel stops them, and guide each vessel home to its dock.",
-        "50 hand-built puzzles across five chapters of a flooded observatory introduce sluice gates, anchor beds, paired tunnels, and pressure-plate doors, plus 8 expert Tide Trials and a Daily Tide."
+        "Every tide moves all of your vessels at once. The sun sails with it, the moon sails against it and the star turns a quarter clockwise. They glide until stone, shore or each other stops them.",
+        "There are 50 puzzles across five chapters of a flooded observatory, plus eight Tide Trials and a Daily Tide."
       ],
       "highlights": [
         "Three celestial vessels obeying three opposite rules on every swipe",
@@ -835,41 +995,57 @@
         "8 expert Tide Trials and a fresh Daily Tide every day"
       ],
       "pills": [
-        "Chapter 1 included",
+        "50 puzzles",
         "Daily Tide",
-        "Offline play"
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "Chapter 1 is included. One optional purchase unlocks the full observatory and Tide Trials forever.",
+      "fairDealNote": "Chapter 1 is included. One optional purchase opens the full observatory and the Tide Trials. No ads.",
       "privacyPath": "/moonlock/privacy/",
       "supportPath": "/moonlock/support/",
       "icon": "/assets/media/moonlock/icon.webp",
       "screenshots": [
         {
           "src": "/assets/media/moonlock/shot-1.webp",
-          "caption": "The flooded observatory"
+          "caption": "Painted art: the flooded observatory"
         },
         {
           "src": "/assets/media/moonlock/shot-2.webp",
-          "caption": "Sun, Moon, and Star shift together"
+          "caption": "Painted art: the sluice hall"
         },
         {
           "src": "/assets/media/moonlock/shot-3.webp",
-          "caption": "Unlock sluices and stone channels"
+          "caption": "Painted art: the tidal ruins"
         },
         {
           "src": "/assets/media/moonlock/shot-4.webp",
-          "caption": "Five hand-painted tidal chapters"
+          "caption": "Painted art: the crystal cavern"
         }
       ],
       "appStoreId": "6838298827",
       "pressIcon": "/assets/media/moonlock/icon-512.png",
-      "qrCode": "/assets/media/moonlock/qr.svg"
+      "qrCode": "/assets/media/moonlock/qr.svg",
+      "rule": "The sun sails with the tide, the moon against it, and the star turns sideways.",
+      "moods": [
+        "think"
+      ],
+      "firstMinute": [
+        "Swipe right. The sun goes right.",
+        "The moon goes left. Of course it does.",
+        "Get them all home on the same tide."
+      ],
+      "start": "Chapter 1 is included. One purchase opens all 50 puzzles and the Tide Trials.",
+      "craftStats": [
+        "50 puzzles",
+        "Eight Tide Trials",
+        "Daily Tide"
+      ]
     },
     {
       "slug": "glowtide",
-      "title": "Glowtide",
+      "title": "Glowtide: Pearl Puzzle",
       "shortTitle": "Glowtide",
-      "tagline": "Place the parts. Press GO. Guide the pearl home.",
+      "tagline": "Set it up, press go, and watch a pearl drift home.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -877,12 +1053,12 @@
       "categoryLabel": "Deep-Sea Physics Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "First 10 levels included · 100 puzzles",
+      "priceSummary": "First 10 puzzles included",
       "accent": "#5ff2ff",
-      "summary": "Drag coral ramps, current jets, bubble lifts and pufferfish onto glowing rings, press GO and guide a glowing pearl into its clam across 100 deep-sea puzzles.",
+      "summary": "Arrange coral, currents and bubbles, press go and watch a glowing pearl find its way into the clam.",
       "storyParagraphs": [
-        "A glowing pearl sinks through the water. Drag coral ramps, ledges, current jets, bubble lifts and pufferfish onto glowing rings, turn them, then press GO and watch the pearl roll, bounce and drift into its clam.",
-        "100 puzzles across ten deep-sea zones bring something new every few levels: kelp, crab-button gates, whirlpools, jellyfish, volcanic vents, urchins, twin pearls and the deep drift of the Abyss."
+        "A glowing pearl sinks through the water. Place coral ramps, current jets, bubble lifts and pufferfish on the glowing rings, turn them, then press go and watch it roll, bounce and drift into its clam.",
+        "There are 100 puzzles across ten deep-sea zones, and each zone brings something new, from kelp and whirlpools to jellyfish and volcanic vents."
       ],
       "highlights": [
         "Calm, glowing deep-sea physics with a press-GO payoff",
@@ -891,11 +1067,12 @@
         "Zero timers and completely offline"
       ],
       "pills": [
-        "First 10 levels included",
         "100 puzzles",
-        "Offline play"
+        "Ten zones",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "The first 10 levels are included. One optional purchase unlocks all 100 puzzles permanently.",
+      "fairDealNote": "The first 10 puzzles are included. One optional purchase opens all 100. No ads.",
       "privacyPath": "/glowtide/privacy/",
       "supportPath": "/glowtide/support/",
       "icon": "/assets/media/glowtide/icon.webp",
@@ -919,7 +1096,23 @@
       ],
       "appStoreId": "6839603149",
       "pressIcon": "/assets/media/glowtide/icon-512.png",
-      "qrCode": "/assets/media/glowtide/qr.svg"
+      "qrCode": "/assets/media/glowtide/qr.svg",
+      "rule": "Place the ramps and currents first. Then let the sea do the work.",
+      "moods": [
+        "calm",
+        "think"
+      ],
+      "firstMinute": [
+        "Drop a coral ramp on a glowing ring.",
+        "Press go. The pearl sinks, rolls and glows.",
+        "So close. Move the ramp one notch."
+      ],
+      "start": "The first 10 puzzles are included. One purchase opens all 100.",
+      "craftStats": [
+        "100 puzzles",
+        "Ten zones",
+        "No ads"
+      ]
     },
     {
       "slug": "cradle-and-cog",
@@ -978,7 +1171,7 @@
       "slug": "solstice",
       "title": "Solstice: Shadow Puzzle",
       "shortTitle": "Solstice",
-      "tagline": "Umbra can only stand in shade. Turn the sun and lead the shadow home.",
+      "tagline": "Move the sun, and the shadows become your path.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -986,55 +1179,71 @@
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "First 15 courtyards included · 60 isometric puzzles",
+      "priceSummary": "First 10 courtyards included",
       "accent": "#e8a849",
-      "summary": "Rotate the sun around 60 sunlit isometric courtyards to cast safe paths of shade for Umbra on its journey to the Moon Gate.",
+      "summary": "A small shadow in a very sunny place. Swing the sun around each courtyard and build a path out of shade.",
       "storyParagraphs": [
-        "Umbra is a shadow spirit who can only step where shade falls. Swipe around the courtyard to turn the sun across the sky, bending pillars and walls into shifting bridges of shadow.",
-        "Journey through 60 isometric courtyards in six chapters filled with pushable obelisks, water basins, bronze plates, braziers, crumbling tiles, and star shards."
+        "Umbra is a shadow spirit who can only step where shade falls. Swipe around the courtyard to move the sun, and pillars and walls throw new bridges of shadow.",
+        "There are 60 courtyards in six chapters, with obelisks to push, water basins, bronze plates, braziers and tiles that crumble behind you."
       ],
       "highlights": [
-        "Turn the sun itself to sculpt real-time paths of shadow",
-        "60 sunlit isometric courtyards across six painterly chapters",
-        "Pushable obelisks, bronze seals, ember braziers, and crumbling floors",
-        "First 15 courtyards included and offline play"
+        "Move the sun itself to draw paths of shadow",
+        "60 courtyards across six painted chapters",
+        "Obelisks to push, bronze seals, braziers and crumbling floors",
+        "The first 10 courtyards are included"
       ],
       "pills": [
-        "First 15 included",
         "60 courtyards",
-        "Offline play"
+        "Six chapters",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "The first 15 courtyards are included. One optional purchase unlocks all 60 courtyards and unlimited hints forever.",
+      "fairDealNote": "The first 10 courtyards are included. One optional purchase opens all 60. No ads.",
       "privacyPath": "/solstice/privacy/",
       "supportPath": "/solstice/support/",
       "icon": "/assets/media/solstice/icon.webp",
       "screenshots": [
         {
           "src": "/assets/media/solstice/shot-1.webp",
-          "caption": "The Outer Courtyard"
+          "caption": "Painted art: the Outer Courtyard"
         },
         {
           "src": "/assets/media/solstice/shot-2.webp",
-          "caption": "Sculpt shadow paths in the Stone Garden"
+          "caption": "Painted art: the Stone Garden"
         },
         {
           "src": "/assets/media/solstice/shot-3.webp",
-          "caption": "Braziers and light in the Ember Halls"
+          "caption": "Painted art: the Ember Halls"
         },
         {
           "src": "/assets/media/solstice/shot-4.webp",
-          "caption": "Reach the Moon Gate at Solstice"
+          "caption": "Painted art: the Moon Gate"
         }
       ],
       "appStoreId": "6838477633",
       "pressIcon": "/assets/media/solstice/icon-512.png",
-      "qrCode": "/assets/media/solstice/qr.svg"
+      "qrCode": "/assets/media/solstice/qr.svg",
+      "rule": "Umbra can only walk in shade, so turn the sun until there's a way across.",
+      "moods": [
+        "think"
+      ],
+      "firstMinute": [
+        "Swipe. The sun slides round the sky.",
+        "A shadow stretches over the gap. Walk on it.",
+        "Now something is in the light that shouldn't be."
+      ],
+      "start": "The first chapter, 10 courtyards, is included. One purchase opens all 60.",
+      "craftStats": [
+        "60 courtyards",
+        "Six chapters",
+        "No ads"
+      ]
     },
     {
       "slug": "astrolabe",
       "title": "Astrolabe: Clockwork Puzzle",
       "shortTitle": "Astrolabe",
-      "tagline": "Swing and swap your brass astrolabe to ignite every star.",
+      "tagline": "A brass puzzle that swings, clicks and lights up.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -1042,12 +1251,12 @@
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "50 levels & Daily Puzzle · On iPhone",
+      "priceSummary": "With adverts, or one purchase removes them",
       "accent": "#e6c36e",
-      "summary": "Swing the arm of a two-ended brass astrolabe around its anchor, swap the pivot, and light every star across five painted night skies.",
+      "summary": "Swing a two-ended brass arm across the night sky and light every star before you reach the crown.",
       "storyParagraphs": [
-        "Swing the arm of your brass astrolabe around its anchor star, swap which end holds the pivot, and ignite every star on the chart before reaching the crown.",
-        "Features 50 hand-built levels across five painted night-sky chapters, warp lenses, sun-and-moon rules, a Daily Puzzle, and gentle hints whenever you want them."
+        "Swing the arm of your brass astrolabe around its anchor, swap which end is holding on and light every star on the chart before you reach the crown.",
+        "There are 50 levels across five painted night skies, with warp lenses, sun and moon rules and a Daily Puzzle."
       ],
       "highlights": [
         "Satisfying pivot-and-swing geometry across celestial charts",
@@ -1057,10 +1266,11 @@
       ],
       "pills": [
         "50 levels",
-        "Daily puzzle",
-        "Optional remove-ads unlock"
+        "Daily Puzzle",
+        "No account",
+        "Night skies"
       ],
-      "fairDealNote": "On iPhone with adverts; one optional purchase removes them forever. No account required.",
+      "fairDealNote": "There are adverts between levels. One optional purchase removes them for good. No account.",
       "privacyPath": "/astrolabe/privacy/",
       "supportPath": "/astrolabe/support/",
       "icon": "/assets/media/astrolabe/icon.webp",
@@ -1084,13 +1294,29 @@
       ],
       "appStoreId": "6838563257",
       "pressIcon": "/assets/media/astrolabe/icon-512.png",
-      "qrCode": "/assets/media/astrolabe/qr.svg"
+      "qrCode": "/assets/media/astrolabe/qr.svg",
+      "rule": "Swing the arm, swap the end that's holding on, and light every star.",
+      "moods": [
+        "think",
+        "calm"
+      ],
+      "firstMinute": [
+        "Swing the arm. A star catches.",
+        "Swap ends, and now the other side swings.",
+        "The last star lights and the chart glows."
+      ],
+      "start": "All 50 levels are open, with adverts between them. One purchase removes them.",
+      "craftStats": [
+        "50 levels",
+        "Five night skies",
+        "Daily Puzzle"
+      ]
     },
     {
       "slug": "afterwing",
       "title": "Afterwing: The Waking Tree",
       "shortTitle": "Afterwing",
-      "tagline": "Two moths share one wind: Gold flies now, Blue follows one turn later.",
+      "tagline": "Two moths, one breeze, one turn apart.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -1098,12 +1324,12 @@
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "Glasshouse chapter included · 104 puzzles",
+      "priceSummary": "Glasshouse chapter included",
       "accent": "#8ec5a8",
-      "summary": "Gold flies with the wind you choose right now; Blue remembers it and glides the same way one turn later. Land both on their seals together to wake the night garden.",
+      "summary": "Gold follows the wind you choose. Blue remembers it and follows one turn later. Land them both and the night garden blooms.",
       "storyParagraphs": [
-        "Two moths share a single wind. Gold flies immediately in the direction you swipe; Blue holds that gust in memory and glides the exact same way one turn later. Land both moths on their seals after the same wind, and the garden blooms awake.",
-        "Explore 50 hand-painted gardens across five chapters — each with a second Moonflight route for 104 puzzles in total — introducing silk strands, chiming bells, and starlit gates."
+        "Two moths share a single wind. Gold flies the way you swipe. Blue holds on to that gust and glides the same way one turn later. Land both on their seals together and the garden wakes.",
+        "There are 50 hand-painted gardens across five chapters, each with a second Moonflight route."
       ],
       "highlights": [
         "One-turn delayed-echo movement between Gold and Blue moths",
@@ -1112,11 +1338,12 @@
         "Glasshouse chapter included and offline play"
       ],
       "pills": [
-        "First chapter included",
+        "50 gardens",
         "104 puzzles",
-        "Offline play"
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "The Glasshouse chapter is included. One optional purchase unlocks all five chapters and Moonflight routes forever.",
+      "fairDealNote": "The Glasshouse chapter is included. One optional purchase opens all five chapters and the Moonflight routes. No ads.",
       "privacyPath": "/afterwing/privacy/",
       "supportPath": "/afterwing/support/",
       "icon": "/assets/media/afterwing/icon.webp",
@@ -1132,39 +1359,56 @@
       ],
       "appStoreId": "6838393010",
       "pressIcon": "/assets/media/afterwing/icon-512.png",
-      "qrCode": "/assets/media/afterwing/qr.svg"
+      "qrCode": "/assets/media/afterwing/qr.svg",
+      "rule": "Gold flies now. Blue makes the same move one turn later. Land them together.",
+      "moods": [
+        "calm",
+        "think"
+      ],
+      "firstMinute": [
+        "Swipe. Gold flies. Blue just listens.",
+        "Swipe again. Blue does what you did last time.",
+        "Both land at once and the garden wakes up."
+      ],
+      "start": "The Glasshouse chapter is included. One purchase opens all five.",
+      "craftStats": [
+        "50 gardens",
+        "104 puzzles",
+        "No ads"
+      ]
     },
     {
       "slug": "the-last-message",
       "title": "The Last Message: Case Files",
       "shortTitle": "The Last Message",
-      "tagline": "At 2:17 AM, a message arrives from a wife declared dead three years ago.",
+      "tagline": "Her message arrived three years after the funeral.",
       "status": "live",
       "categories": [
         "mystery"
       ],
       "categoryLabel": "Evidence Thriller",
       "releaseDate": "Out Now",
-      "ageRating": "13+",
-      "priceSummary": "Case 001 included · Plays offline",
+      "ageRating": "12+",
+      "priceSummary": "Case 001 included",
       "accent": "#d46a6a",
-      "summary": "An offline interactive evidence thriller. Examine records, pin contradictions on the case board, challenge witnesses, and build a theory that survives the night.",
+      "summary": "A message from someone declared dead three years ago. Go through the records, find the contradictions and build a case that holds.",
       "storyParagraphs": [
-        "At 2:17 AM, Alex Carter receives a message from his wife Emily — three years after her funeral. What follows is a tense, grounded evidence thriller where every deduction must be earned.",
-        "Inspect timestamps, cross-check statements, seal connections on your evidence board, file warrants, and press suspects when their alibis fracture. Case 001 is included and plays completely offline in about 20 minutes."
+        "At 2:17 AM, Alex Carter receives a message from his wife Emily, three years after her funeral.",
+        "Check timestamps, compare statements, connect evidence on your board, file warrants and press the people whose stories don't hold. Case 001 is included and takes about 20 minutes."
       ],
       "highlights": [
-        "Grounded interactive evidence board — prove every claim with facts",
-        "Challenge contradictions in witness testimonies and official records",
-        "Tightly paced 20-minute opening case, included",
-        "Age rating 13+ (mystery themes, no graphic violence), offline"
+        "An evidence board where every claim needs proof",
+        "Witnesses and records that contradict each other",
+        "A complete first case of about 20 minutes, with four endings",
+        "No adverts and no account"
       ],
       "pills": [
         "Case 001 included",
-        "Age 13+",
-        "Offline play"
+        "Four endings",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "Case 001 is included. No accounts required, and your investigation stays privately on your device.",
+      "fairDealNote": "Case 001 is included in full. No adverts and no account.",
       "privacyPath": "/the-last-message/privacy/",
       "supportPath": "/the-last-message/support/",
       "icon": "/assets/media/the-last-message/icon.webp",
@@ -1188,26 +1432,41 @@
       ],
       "appStoreId": "6837194496",
       "pressIcon": "/assets/media/the-last-message/icon-512.png",
-      "qrCode": "/assets/media/the-last-message/qr.svg"
+      "qrCode": "/assets/media/the-last-message/qr.svg",
+      "rule": "Read the evidence, find what doesn't fit, and press whoever said it.",
+      "moods": [
+        "mystery"
+      ],
+      "firstMinute": [
+        "2:17 AM. The phone lights up.",
+        "The timestamps don't agree with the witness.",
+        "Pin the two together and ask again."
+      ],
+      "start": "Case 001 is included in full. It takes about 20 minutes and has four endings.",
+      "craftStats": [
+        "About 20 minutes a case",
+        "Four endings",
+        "No ads"
+      ]
     },
     {
       "slug": "case-of-the-day",
       "title": "Case of the Day",
       "shortTitle": "Case of the Day",
-      "tagline": "One mystery every day. Catch the lie before midnight.",
+      "tagline": "A small rainy mystery, about ten minutes long.",
       "status": "live",
       "categories": [
         "mystery"
       ],
       "categoryLabel": "Daily Detective",
       "releaseDate": "Out Now",
-      "ageRating": "4+",
-      "priceSummary": "Cosy daily mysteries · Plays offline",
+      "ageRating": "12+",
+      "priceSummary": "Training case and first three cases included",
       "accent": "#d9a452",
-      "summary": "A short, cosy noir detective game set in rainy harbour towns. Search the painted scene, question suspects, spot the single lie, and make your one accusation.",
+      "summary": "Cosy detective cases in rainy harbour towns. Search the painted scene, question the suspects and make one accusation.",
       "storyParagraphs": [
-        "A fresh detective mystery every single day, set along the rainy cobbles of Port Vesper and Lantern Quay. Each case takes around ten minutes and features its own hand-painted crime scene and cast of suspects.",
-        "Search the room for clues, compare every alibi word for word, ask Sgt. Moss for a nudge if needed, and commit to your single accusation before the case closes at midnight."
+        "Each case takes about ten minutes and has its own hand-painted scene and cast of suspects, along the rainy cobbles of Port Vesper and Lantern Quay.",
+        "Search the room, compare every alibi, ask Sgt. Moss for a nudge if you need one, then make your single accusation."
       ],
       "highlights": [
         "Bite-sized 10-minute detective mysteries with hand-painted scenes",
@@ -1216,11 +1475,12 @@
         "Gentle hints from Sgt. Moss and offline ready"
       ],
       "pills": [
-        "10-minute cases",
+        "About 10 minutes a case",
         "Painted scenes",
-        "Offline play"
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "No accounts required, and completely playable offline — progress stays privately on your device.",
+      "fairDealNote": "The training case and the first three cases are included. One optional purchase opens every case. No ads and no account.",
       "privacyPath": "/case-of-the-day/privacy/",
       "supportPath": "/case-of-the-day/support/",
       "icon": "/assets/media/case-of-the-day/icon.webp",
@@ -1244,13 +1504,28 @@
       ],
       "appStoreId": "6837189429",
       "pressIcon": "/assets/media/case-of-the-day/icon-512.png",
-      "qrCode": "/assets/media/case-of-the-day/qr.svg"
+      "qrCode": "/assets/media/case-of-the-day/qr.svg",
+      "rule": "Search the scene, talk to everyone, and catch the one lie.",
+      "moods": [
+        "mystery"
+      ],
+      "firstMinute": [
+        "Someone ate the Sergeant's sandwich.",
+        "Four people were in the station. One is lying.",
+        "You get one accusation. Make it count."
+      ],
+      "start": "The training case and the first three cases are included. One purchase opens them all.",
+      "craftStats": [
+        "26 cases",
+        "About 10 minutes each",
+        "No ads"
+      ]
     },
     {
       "slug": "brimful",
       "title": "Brimful: One More Coin",
       "shortTitle": "Brimful",
-      "tagline": "the glass is already full. drop one more coin anyway.",
+      "tagline": "The glass is already full. Drop one more coin anyway.",
       "status": "live",
       "categories": [
         "rage",
@@ -1260,17 +1535,17 @@
       "appStoreId": "6840082664",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "On iPhone",
+      "priceSummary": "With adverts, or one purchase removes them",
       "craftStats": [
-        "On iPhone",
-        "Plays offline"
+        "100 glasses",
+        "20 trays",
+        "Daily Glass"
       ],
       "accent": "#f0be5b",
-      "summary": "the glass is already full. tap to drop one more coin, serve, or risk the spill.",
+      "summary": "The water is above the rim and holding. Every coin is worth more than the last, right up to the one that spills it all.",
       "storyParagraphs": [
-        "The glass is already full. Tap to drop one more coin.",
-        "The water domes above the rim. Every coin sends out ripples, and one ripple too many spills the lot. Ring the bell to serve the glass and bank your score, or risk one more for a bigger multiplier.",
-        "On iPhone with occasional non-personalised adverts between trays (never during a glass). A one-time Remove Ads purchase turns interstitial adverts off for good. No account, no tracking."
+        "The water domes above the rim. Every coin sends out ripples, and one ripple too many spills the lot.",
+        "Ring the bell to serve the glass and bank your score, or risk one more for a bigger multiplier. Fizz, honey, oil, slush and tea all behave in their own way."
       ],
       "highlights": [
         "100 hand-tuned glasses across 20 trays",
@@ -1279,10 +1554,12 @@
         "Six liquids that behave differently: fizz, honey, oil, slush, tea and water"
       ],
       "pills": [
-        "On iPhone",
+        "100 glasses",
+        "Daily Glass",
+        "Marathon mode",
         "Plays offline"
       ],
-      "fairDealNote": "Designed to be easy to pick up and hard to put down, with offline play.",
+      "fairDealNote": "There are adverts between trays, never during a glass. One optional purchase removes them for good. No account.",
       "privacyPath": "/brimful/privacy/",
       "supportPath": "/brimful/support/",
       "icon": "/assets/media/brimful/icon.webp",
@@ -1291,31 +1568,42 @@
       "screenshots": [
         {
           "src": "/assets/media/brimful/shot-1.webp",
-          "caption": "Gameplay 1"
+          "caption": "The glass is already full"
         },
         {
           "src": "/assets/media/brimful/shot-2.webp",
-          "caption": "Gameplay 2"
+          "caption": "Got greedy"
         },
         {
           "src": "/assets/media/brimful/shot-3.webp",
-          "caption": "Gameplay 3"
+          "caption": "Honey behaves differently"
         },
         {
           "src": "/assets/media/brimful/shot-4.webp",
-          "caption": "Gameplay 4"
+          "caption": "Sugar melts and makes room"
         },
         {
           "src": "/assets/media/brimful/shot-5.webp",
-          "caption": "Gameplay 5"
+          "caption": "100 glasses to serve"
         }
-      ]
+      ],
+      "rule": "Tap to drop a coin. Ring the bell before it spills, or push your luck.",
+      "moods": [
+        "rage",
+        "hands"
+      ],
+      "firstMinute": [
+        "The water sits above the rim and somehow holds.",
+        "One more coin. It wobbles. It holds.",
+        "One more. Oh no."
+      ],
+      "start": "On iPhone with adverts between trays. One purchase removes them."
     },
     {
       "slug": "last-bag-out",
       "title": "Last Bag Out: World Tour",
       "shortTitle": "Last Bag Out",
-      "tagline": "one lost suitcase. 12 airports. don't miss the belt.",
+      "tagline": "You are a suitcase, and the airport hates you.",
       "status": "live",
       "categories": [
         "rage"
@@ -1324,17 +1612,17 @@
       "appStoreId": "6840267546",
       "releaseDate": "Out Now",
       "ageRating": "9+",
-      "priceSummary": "On iPhone",
+      "priceSummary": "London and the daily belt included",
       "craftStats": [
-        "On iPhone",
-        "Plays offline"
+        "60 belts",
+        "12 airports",
+        "Daily belt"
       ],
       "accent": "#f0be5b",
-      "summary": "race a lost suitcase around 12 chaotic airports before your flight leaves without you.",
+      "summary": "One lost suitcase, 12 airports and one person waiting at Arrivals. Every floor, door and exit has other plans.",
       "storyParagraphs": [
-        "You are a suitcase. 60 belts, 12 airports, one person waiting at Arrivals, and every floor, door and exit is out to get you.",
-        "Floors drop. Spikes pop up. Exits run away. Gravity flips. Die, learn, try again, while a very sarcastic PA announcer keeps count.",
-        "London and the daily belt are included. One purchase unlocks the whole world tour. No ads, no subscriptions."
+        "You are a suitcase. There are 60 belts, 12 airports and one person waiting at Arrivals, and every floor, door and exit is out to get you.",
+        "Floors drop. Spikes pop up. Exits run away. Gravity flips. You learn, you try again, and a very sarcastic announcer keeps count."
       ],
       "highlights": [
         "60 hand-made belts across 12 airports, from London to Sydney and home",
@@ -1343,10 +1631,12 @@
         "Medals for par time and par deaths, plus suitcase skins to earn"
       ],
       "pills": [
-        "On iPhone",
+        "60 belts",
+        "12 airports",
+        "No ads",
         "Plays offline"
       ],
-      "fairDealNote": "Designed to be easy to pick up and hard to put down, with offline play.",
+      "fairDealNote": "London and the daily belt are included. One optional purchase opens the whole world tour. No ads.",
       "privacyPath": "/last-bag-out/privacy/",
       "supportPath": "/last-bag-out/support/",
       "icon": "/assets/media/last-bag-out/icon.webp",
@@ -1355,35 +1645,45 @@
       "screenshots": [
         {
           "src": "/assets/media/last-bag-out/shot-1.webp",
-          "caption": "Gameplay 1"
+          "caption": "You are a suitcase"
         },
         {
           "src": "/assets/media/last-bag-out/shot-2.webp",
-          "caption": "Gameplay 2"
+          "caption": "The floor is lying to you"
         },
         {
           "src": "/assets/media/last-bag-out/shot-3.webp",
-          "caption": "Gameplay 3"
+          "caption": "Every airport has a new trick"
         },
         {
           "src": "/assets/media/last-bag-out/shot-4.webp",
-          "caption": "Gameplay 4"
+          "caption": "Learn it, then try again"
         },
         {
           "src": "/assets/media/last-bag-out/shot-5.webp",
-          "caption": "Gameplay 5"
+          "caption": "From London to Sydney"
         },
         {
           "src": "/assets/media/last-bag-out/shot-6.webp",
-          "caption": "Gameplay 6"
+          "caption": "Medals and daily belts"
         }
-      ]
+      ],
+      "rule": "Run, jump and reach the exit before the floor changes its mind.",
+      "moods": [
+        "rage"
+      ],
+      "firstMinute": [
+        "Run right. The floor is fine.",
+        "The floor was lying.",
+        "Dead again. The announcer is keeping count."
+      ],
+      "start": "London and the daily belt are included. One purchase opens all 12 airports."
     },
     {
       "slug": "bellwether",
       "title": "Bellwether: Wind & Bells",
       "shortTitle": "Bellwether",
-      "tagline": "you are the wind. wake the bells with timing alone.",
+      "tagline": "You are the wind. All you choose is when.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -1392,17 +1692,17 @@
       "appStoreId": "6840246663",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "On iPhone",
+      "priceSummary": "First chapter included",
       "craftStats": [
-        "On iPhone",
-        "Plays offline"
+        "48 scenes",
+        "Eight chapters",
+        "No ads"
       ],
       "accent": "#f0be5b",
-      "summary": "48 quiet scenes of wind and chimes. wait for the exact moment, then let go.",
+      "summary": "48 quiet scenes of wind and bells. No aiming and nothing to drag. You wait for the right moment, then let go.",
       "storyParagraphs": [
         "You can't touch the bells. You are the wind, and all you choose is when.",
-        "Each bell swings to its own tempo. Blow in time with one and it wakes; the others barely stir. Blow against a swing and you still it. One thumb, no aiming, nothing to drag: only rhythm.",
-        "The first chapter is included. One purchase opens everything. No adverts, ever."
+        "Each bell swings to its own beat. Blow in time with one and it wakes while the others barely stir. Blow against a swing and you still it. It takes one thumb and a bit of rhythm."
       ],
       "highlights": [
         "48 hand-made scenes across eight chapters",
@@ -1411,10 +1711,12 @@
         "A new scene every day, and a carillon to play freely"
       ],
       "pills": [
-        "On iPhone",
+        "48 scenes",
+        "Eight chapters",
+        "No ads",
         "Plays offline"
       ],
-      "fairDealNote": "Designed to be easy to pick up and hard to put down, with offline play.",
+      "fairDealNote": "The first chapter is included. One optional purchase opens everything else. No adverts.",
       "privacyPath": "/bellwether/privacy/",
       "supportPath": "/bellwether/support/",
       "icon": "/assets/media/bellwether/icon.webp",
@@ -1423,35 +1725,41 @@
       "screenshots": [
         {
           "src": "/assets/media/bellwether/shot-1.webp",
-          "caption": "Gameplay 1"
+          "caption": "You are the wind"
         },
         {
           "src": "/assets/media/bellwether/shot-2.webp",
-          "caption": "Gameplay 2"
+          "caption": "Every gust reaches every bell"
         },
         {
           "src": "/assets/media/bellwether/shot-3.webp",
-          "caption": "Gameplay 3"
+          "caption": "Keep the lanterns lit"
         },
         {
           "src": "/assets/media/bellwether/shot-4.webp",
-          "caption": "Gameplay 4"
+          "caption": "Glass, cords and hoists"
         },
         {
           "src": "/assets/media/bellwether/shot-5.webp",
-          "caption": "Gameplay 5"
-        },
-        {
-          "src": "/assets/media/bellwether/shot-6.webp",
-          "caption": "Gameplay 6"
+          "caption": "48 hand-made scenes"
         }
-      ]
+      ],
+      "rule": "Blow in time with a bell and it wakes. Blow against it and it goes quiet.",
+      "moods": [
+        "calm"
+      ],
+      "firstMinute": [
+        "Watch the bell swing. Wait for it.",
+        "Let go. It rings.",
+        "Now there are three bells and one breath."
+      ],
+      "start": "The first chapter is included. One purchase opens all eight."
     },
     {
       "slug": "unbolt",
       "title": "UNBOLT: Nuts & Bolts",
       "shortTitle": "UNBOLT",
-      "tagline": "tap a bolt. drop a plate. one tray left and you're hooked.",
+      "tagline": "Like taking things apart, without the lecture.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -1460,17 +1768,17 @@
       "appStoreId": "6841930279",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "On iPhone",
+      "priceSummary": "No forced adverts",
       "craftStats": [
-        "On iPhone",
-        "Plays offline"
+        "No timers",
+        "60 parts to collect",
+        "One thumb"
       ],
       "accent": "#f0be5b",
-      "summary": "tap bolts out of stacked plates and drop them into matching trays — without overflowing the dish below.",
+      "summary": "A quiet workbench full of plates and coloured bolts. Take the machine apart one bolt at a time.",
       "storyParagraphs": [
-        "UNBOLT is a calm, tactile screw puzzle. Unscrew coloured bolts into matching trays, drop the plates, and strip each machine down to its bare chassis. One thumb, no timers, no rush.",
-        "HOW IT PLAYS\n• Tap a bolt to unscrew it. It flies to the tray of its colour.\n• Three bolts fill a tray. Fill trays to clear the board.\n• No matching tray? The bolt waits in the overflow dish. Don't let it fill up.\n• Plates drop when their last bolt comes out, uncovering what's underneath.",
-        "AN ENDLESS WORKBENCH\nStages grow from gentle to tricky, adding sliding shutters, stacked bolts, brass bridges and tension seals as you go. Every board is checked to be solvable before you play it."
+        "Unscrew coloured bolts into matching trays, drop the plates and strip each machine down to its bare frame. It takes one thumb, and nothing is timed.",
+        "If there's no matching tray, the bolt waits in the overflow dish. Don't let it fill up. Later boards add sliding shutters, stacked bolts and brass bridges."
       ],
       "highlights": [
         "Tap a bolt to unscrew it. It flies to the tray of its colour.",
@@ -1479,10 +1787,12 @@
         "Plates drop when their last bolt comes out, uncovering what's underneath."
       ],
       "pills": [
-        "On iPhone",
+        "No timers",
+        "No forced adverts",
+        "60 parts to collect",
         "Plays offline"
       ],
-      "fairDealNote": "Designed to be easy to pick up and hard to put down, with offline play.",
+      "fairDealNote": "There are no forced adverts. You can choose to watch one for a bonus. The Master Workbench purchase removes ads and adds a sixth slot, and there are other optional purchases in the app.",
       "privacyPath": "/unbolt/privacy/",
       "supportPath": "/unbolt/support/",
       "icon": "/assets/media/unbolt/icon.webp",
@@ -1491,29 +1801,36 @@
       "screenshots": [
         {
           "src": "/assets/media/unbolt/shot-1.webp",
-          "caption": "Gameplay 1"
+          "caption": "Tap a bolt to unscrew it"
         },
         {
           "src": "/assets/media/unbolt/shot-2.webp",
-          "caption": "Gameplay 2"
+          "caption": "Three bolts fill a tray"
         },
         {
           "src": "/assets/media/unbolt/shot-3.webp",
-          "caption": "Gameplay 3"
-        },
-        {
-          "src": "/assets/media/unbolt/shot-4.webp",
-          "caption": "Gameplay 4"
+          "caption": "Later boards get trickier"
         },
         {
           "src": "/assets/media/unbolt/shot-5.webp",
-          "caption": "Gameplay 5"
+          "caption": "Collect parts for the display shelf"
         },
         {
           "src": "/assets/media/unbolt/shot-6.webp",
-          "caption": "Gameplay 6"
+          "caption": "Clear every plate"
         }
-      ]
+      ],
+      "rule": "Tap a bolt, fill a tray, and drop the plates one by one.",
+      "moods": [
+        "hands",
+        "calm"
+      ],
+      "firstMinute": [
+        "Tap a bolt. It spins out.",
+        "Three the same, and the tray is gone.",
+        "The last plate drops. Very satisfying."
+      ],
+      "start": "On iPhone, with no forced adverts. The Master Workbench purchase adds an extra slot."
     }
   ]
 }

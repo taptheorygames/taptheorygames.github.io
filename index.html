@@ -3,24 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TapTheory Games: iPhone games for when you said &#x27;just 5 minutes&#x27;</title>
-<meta name="description" content="games for when you said &quot;just 5 minutes&quot; 🙃 it&#x27;s been 40. small iPhone games that are very hard to put down.">
+<title>TapTheory Games: iPhone games for whatever mood you&#x27;re in</title>
+<meta name="description" content="21 small iPhone games. Pick how you feel, watch each one being played, and find the one you want.">
 <link rel="canonical" href="https://taptheorygames.github.io/">
-<meta name="theme-color" content="#060b16">
+<meta name="theme-color" content="#121214">
 <meta property="og:site_name" content="TapTheory Games">
 <meta property="og:type" content="website">
-<meta property="og:title" content="TapTheory Games: iPhone games for when you said &#x27;just 5 minutes&#x27;">
-<meta property="og:description" content="games for when you said &quot;just 5 minutes&quot; 🙃 it&#x27;s been 40. small iPhone games that are very hard to put down.">
+<meta property="og:title" content="TapTheory Games: iPhone games for whatever mood you&#x27;re in">
+<meta property="og:description" content="21 small iPhone games. Pick how you feel, watch each one being played, and find the one you want.">
 <meta property="og:url" content="https://taptheorygames.github.io/">
 <meta property="og:image" content="https://taptheorygames.github.io/assets/media/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="TapTheory Games: iPhone games for when you said &#x27;just 5 minutes&#x27;">
-<meta name="twitter:description" content="games for when you said &quot;just 5 minutes&quot; 🙃 it&#x27;s been 40. small iPhone games that are very hard to put down.">
-<meta name="twitter:image" content="https://taptheorygames.github.io/assets/media/og-card.jpg">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bagel-fat-one.woff2" crossorigin>
+<link rel="preload" as="image" href="/assets/media/one-job/play.webp">
 <link rel="stylesheet" href="/assets/studio.css">
 <script type="application/ld+json">
 {
@@ -30,7 +26,7 @@
   "url": "https://taptheorygames.github.io",
   "logo": "https://taptheorygames.github.io/assets/favicon.svg",
   "email": "taptheorygames@gmail.com",
-  "description": "small iPhone games that are very hard to put down. pick your trap \ud83d\udc47",
+  "description": "Small iPhone games by one developer. Pick a mood and start playing.",
   "sameAs": [
     "https://www.instagram.com/taptheorygames/",
     "https://www.youtube.com/@taptheorygames",
@@ -39,1096 +35,334 @@
   ]
 }
 </script>
+<script>document.documentElement.className="js"</script>
 </head>
-<body>
-<a class="skip-link" href="#main-content">Skip to content</a>
-<header class="site-header">
-  <div class="container nav-inner">
-    <a class="brand-mark" href="/" aria-label="TapTheory Games home">
-      <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
-      <span class="brand-wordmark">
-        <span class="brand-title">TapTheory</span>
-        <span class="brand-sub">Games</span>
-      </span>
-    </a>
-    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav id="nav-links" class="nav-links" aria-label="Primary">
-      <a href="/#live-games" aria-current="page">Out Now</a>
-      <a href="/#story">Our Story</a>
-      <a href="/press/">Press Kit</a>
-      <a href="/support.html">Support</a>
-      <a class="nav-cta" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-        <span>App Store</span>
-      </a>
-    </nav>
-  </div>
+<body class="home">
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/"><svg class="star" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M32 4L38.4 25.6L60 32L38.4 38.4L32 60L25.6 38.4L4 32L25.6 25.6ZM32 26.5A5.5 5.5 0 1 0 32 37.5A5.5 5.5 0 1 0 32 26.5Z"/></svg><span>TapTheory Games</span></a>
+  <nav aria-label="Main">
+    <a href="/#live-games">Games</a>
+    <a href="/support.html">Help</a>
+  </nav>
 </header>
 
 <main id="main-content">
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <p class="hero-eyebrow">TapTheory Games</p>
-        <h1 class="hero-title">games for when you said &ldquo;just 5 minutes&rdquo; 🙃<br><em>it&rsquo;s been 40.</em></h1>
-        <p class="hero-copy">small iPhone games that are very hard to put down. pick your trap 👇</p>
-        <div class="hero-actions">
-          <a id="cta-explore-live" class="btn btn-primary" href="#live-games">
-            <span>pick your trap</span>
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-          </a>
-          <a id="cta-app-store-dev" class="btn btn-secondary" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-            <span>all games on the App Store</span>
-          </a>
+  <section class="hero" aria-label="Find a game by mood">
+    <div class="wrap">
+      <div class="ask">
+        <h1>What do you feel like playing?</h1>
+        <div class="moods" role="group" aria-label="Pick a mood"><button type="button" data-mood="any" class="dice" aria-pressed="false">Surprise me</button><button type="button" data-mood="calm" aria-pressed="false">Calm me down</button><button type="button" data-mood="think" aria-pressed="false">Make me think</button><button type="button" data-mood="rage" aria-pressed="false">Test my patience</button><button type="button" data-mood="mystery" aria-pressed="false">Tell me a mystery</button><button type="button" data-mood="hands" aria-pressed="false">Keep my hands busy</button><button type="button" data-mood="kid" aria-pressed="false">Play with my kid</button></div>
+      </div>
+      <div class="deck" id="deck" role="group" aria-label="Games for your mood">
+        <div class="cards">
+          <div class="card c3" aria-hidden="true"></div>
+          <div class="card c2" aria-hidden="true"></div>
+          <div class="card c1"><div class="win"><video data-src="/assets/media/one-job/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/one-job/play.webp" alt="One Job: Strict Teacher being played" fetchpriority="high"></div></div>
         </div>
-        <p class="hero-platform-note">on iPhone · Android coming soon</p>
-        <div class="hero-facts" aria-label="Studio highlights">
-          <div>
-            <span class="hero-fact-num">21</span>
-            <span class="hero-fact-label">live on the App Store</span>
-          </div>
-          <div>
-            <span class="hero-fact-num">2am</span>
-            <span class="hero-fact-label">peak &ldquo;one more level&rdquo; hour</span>
-          </div>
+        <div class="turn">
+          <button type="button" id="prev" aria-label="Previous game"><i style="rotate:-90deg"></i></button>
+          <p id="count" aria-hidden="true"></p>
+          <button type="button" id="next" aria-label="Next game"><i style="rotate:90deg"></i></button>
+          <button type="button" class="hush" aria-pressed="false">Pause videos</button>
         </div>
       </div>
-
-      <div id="hero-stage" class="hero-stage" aria-label="Featured live games">
-        <div class="stage-frame">
-          
-          <div class="stage-slide is-active">
-            <div class="stage-phone">
-              <img src="/assets/media/tapnetic/shot-1.webp" alt="Tapnetic: Magnet Puzzle gameplay screenshot">
-            </div>
-            <div class="stage-meta">
-              <span class="status-tag status-live">Out Now · iOS</span>
-              <div class="stage-head">
-                <img class="app-icon app-icon-sm" src="/assets/media/tapnetic/icon.webp" alt="Tapnetic: Magnet Puzzle icon" width="46" height="46">
-                <h2>Tapnetic: Magnet Puzzle</h2>
-              </div>
-              <p class="stage-tagline">tap a magnet. everything in line moves.</p>
-              <p class="stage-price">on iPhone · World 1 &amp; Daily Puzzle included</p>
-              <div class="stage-cta-row">
-                <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6838557509?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                  <span>App Store</span>
-                </a>
-                <a class="btn btn-secondary btn-sm" href="/tapnetic/">
-                  <span>Details</span>
-                </a>
-                <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/tapnetic/qr.svg" data-qr-title="Tapnetic: Magnet Puzzle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-              </div>
-            </div>
-          </div>
-          <div class="stage-slide">
-            <div class="stage-phone">
-              <img src="/assets/media/escape-the-manor/shot-1.webp" alt="Escape the Manor gameplay screenshot">
-            </div>
-            <div class="stage-meta">
-              <span class="status-tag status-live">Out Now · iOS</span>
-              <div class="stage-head">
-                <img class="app-icon app-icon-sm" src="/assets/media/escape-the-manor/icon.webp" alt="Escape the Manor icon" width="46" height="46">
-                <h2>Escape the Manor</h2>
-              </div>
-              <p class="stage-tagline">23 hand-painted escape rooms. &quot;one more room&quot; is a lie.</p>
-              <p class="stage-price">on iPhone · opening chapters included</p>
-              <div class="stage-cta-row">
-                <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6835403810?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                  <span>App Store</span>
-                </a>
-                <a class="btn btn-secondary btn-sm" href="/escape-the-manor/">
-                  <span>Details</span>
-                </a>
-                <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/escape-the-manor/qr.svg" data-qr-title="Escape the Manor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-              </div>
-            </div>
-          </div>
-          <div class="stage-slide">
-            <div class="stage-phone">
-              <img src="/assets/media/foldwright/shot-1.webp" alt="Foldwright: Jewel Garden gameplay screenshot">
-            </div>
-            <div class="stage-meta">
-              <span class="status-tag status-live">Out Now · iOS</span>
-              <div class="stage-head">
-                <img class="app-icon app-icon-sm" src="/assets/media/foldwright/icon.webp" alt="Foldwright: Jewel Garden icon" width="46" height="46">
-                <h2>Foldwright: Jewel Garden</h2>
-              </div>
-              <p class="stage-tagline">turn the garden, guide the jewel, turn it once more.</p>
-              <p class="stage-price">on iPhone · opening gardens included</p>
-              <div class="stage-cta-row">
-                <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6837651203?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                  <span>App Store</span>
-                </a>
-                <a class="btn btn-secondary btn-sm" href="/foldwright/">
-                  <span>Details</span>
-                </a>
-                <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/foldwright/qr.svg" data-qr-title="Foldwright: Jewel Garden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-              </div>
-            </div>
-          </div>
+      <div class="pitch" id="pitch">
+        <div class="who">
+          <h2>One Job: Strict Teacher</h2>
+          <p class="feel">One instruction. You&#x27;ll still get it wrong.</p>
         </div>
-        <p class="stage-trio-label">tap a trap to preview</p>
-        <div class="stage-switcher" role="tablist" aria-label="Choose featured live game">
-          
-          <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" id="stage-tab-tapnetic">
-            <img src="/assets/media/tapnetic/icon.webp" alt="" width="36" height="36">
-            <span class="stage-tab-text">
-              <span class="stage-tab-title">Tapnetic</span>
-              <span class="stage-tab-cat">Calm Puzzle</span>
-            </span>
-          </button>
-          <button type="button" class="stage-tab" role="tab" aria-selected="false" id="stage-tab-escape-the-manor">
-            <img src="/assets/media/escape-the-manor/icon.webp" alt="" width="36" height="36">
-            <span class="stage-tab-text">
-              <span class="stage-tab-title">Escape the Manor</span>
-              <span class="stage-tab-cat">Story &amp; Mystery</span>
-            </span>
-          </button>
-          <button type="button" class="stage-tab" role="tab" aria-selected="false" id="stage-tab-foldwright">
-            <img src="/assets/media/foldwright/icon.webp" alt="" width="36" height="36">
-            <span class="stage-tab-text">
-              <span class="stage-tab-title">Foldwright</span>
-              <span class="stage-tab-cat">Calm Puzzle</span>
-            </span>
-          </button>
-        </div>
+        <div class="act"><a class="btn " href="https://apps.apple.com/app/apple-store/id6840025324?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="Get it on the App Store: One Job: Strict Teacher"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>Get it on the App Store</span></a><a class="more" href="/one-job/">More about it</a></div>
+        <p class="start">Levels 1 to 15 are included. One purchase opens all 110.</p>
+        <div class="qr"><img src="/assets/media/one-job/qr.svg" alt="QR code that opens One Job: Strict Teacher on the App Store" width="92" height="92" loading="lazy"><p>Point your iPhone camera here to open it on the App Store.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- Browse by Category -->
-  <section id="categories" class="genre-strip-section" aria-label="Browse games by category">
-    <div class="container">
-      <div class="genre-strip-head">
-        <p class="section-kicker" style="margin:0">browse by mood</p>
-        <span class="android-note">pick a genre</span>
-      </div>
-      <div id="genre-grid" class="genre-grid" role="group" aria-label="Game categories">
-        
-        <button type="button" class="genre-card is-active" data-genre="all" aria-pressed="true">
-          <div class="genre-card-top">
-            <span class="genre-name">All Games</span>
-            <span class="genre-count">21</span>
-          </div>
-          <span class="genre-blurb">Every live release &amp; upcoming spotlight</span>
-        </button>
-        <button type="button" class="genre-card" data-genre="puzzles" aria-pressed="false">
-          <div class="genre-card-top">
-            <span class="genre-name">Calm Puzzles</span>
-            <span class="genre-count">15</span>
-          </div>
-          <span class="genre-blurb">mirrors, falling stones, gravity &amp; clever traps</span>
-        </button>
-        <button type="button" class="genre-card" data-genre="rage" aria-pressed="false">
-          <div class="genre-card-top">
-            <span class="genre-name">Rage &amp; Arcade</span>
-            <span class="genre-count">4</span>
-          </div>
-          <span class="genre-blurb">one instruction, zero mercy &amp; instant retries</span>
-        </button>
-        <button type="button" class="genre-card" data-genre="mystery" aria-pressed="false">
-          <div class="genre-card-top">
-            <span class="genre-name">Story &amp; Mystery</span>
-            <span class="genre-count">4</span>
-          </div>
-          <span class="genre-blurb">locked rooms, old letters &amp; late-night clues</span>
-        </button>
-        <button type="button" class="genre-card" data-genre="kids" aria-pressed="false">
-          <div class="genre-card-top">
-            <span class="genre-name">For Kids</span>
-            <span class="genre-count">1</span>
-          </div>
-          <span class="genre-blurb">gentle worlds with zero fail states</span>
-        </button>
-      </div>
+  <aside class="droid" hidden>
+    <div class="wrap">
+      <p><strong>You're on Android, and these games are only on iPhone.</strong> You can still play the five little puzzles here, or send your pick to someone with an iPhone.</p>
+      <button type="button" class="btn" data-share="https://taptheorygames.github.io/">Share the games</button>
     </div>
-  </section>
+  </aside>
 
-  <!-- Section 1: Out Now -->
-  <section id="live-games" class="section">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <p class="section-kicker">01 · out now</p>
-          <h2 class="section-title">live on the App Store</h2>
-          <p class="section-lead">open one for five minutes. look up 40 minutes later. download on the App Store (Android coming soon).</p>
-        </div>
-        <a class="btn btn-ghost" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">
-          <span>App Store developer page</span>
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-        </a>
+  <div class="intro wrap">
+    <h2>Five to try with your thumb</h2>
+    <p>Watch each one being played, then have a go right here.</p>
+  </div>
+
+  <section class="band" id="band-fallwise" aria-label="Fallwise">
+    <div class="wrap">
+      <div class="tell">
+        <h2>Fallwise</h2>
+        <p class="feel">Everything falls. You choose which way.</p>
+        <p>Give every object its own gravity. Swipe a crate and it falls sideways, up, or straight into the thing you wanted broken.</p>
+        <div class="act"><a class="btn " href="https://apps.apple.com/app/apple-store/id6838753073?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="Get it on the App Store: Fallwise"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>Get it on the App Store</span></a><a class="more" href="/fallwise/">More about it</a></div>
+        <p class="start">Chapter 1, the Daily Drop and the Tinker Table are included. One purchase opens the other 190 rooms.</p>
+        <div class="qr"><img src="/assets/media/fallwise/qr.svg" alt="QR code that opens Fallwise on the App Store" width="92" height="92" loading="lazy"><p>Point your iPhone camera here to open it on the App Store.</p></div>
       </div>
-
+      <div class="win"><video data-src="/assets/media/fallwise/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/fallwise/play.webp" alt="Fallwise being played" loading="lazy"></div>
       
-      <article class="flagship-card reveal" data-categories="puzzles">
-        <div class="flagship-media">
-          <img class="flagship-media-bg" src="/assets/media/tapnetic/shot-1.webp" alt="Tapnetic: Magnet Puzzle" loading="lazy">
-          <div class="flagship-media-fade"></div>
-          <div class="flagship-video-phone">
-            
-            <img src="/assets/media/tapnetic/shot-2.webp" alt="Trigger live-magnet chain reactions" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-          </div>
+      <div class="taste" id="taste-fall">
+        <h3>Get the crate to the bell</h3>
+        <div class="room" aria-hidden="true"><i class="shelf"></i><i class="bell"></i><i class="crate"><b></b></i></div>
+        <div class="pad" role="group" aria-label="Choose which way the crate falls">
+          <button type="button" data-d="-1,-1" aria-label="Up and left"><i style="rotate:-45deg"></i></button><button type="button" data-d="0,-1" aria-label="Up"><i style="rotate:0deg"></i></button><button type="button" data-d="1,-1" aria-label="Up and right"><i style="rotate:45deg"></i></button>
+          <button type="button" data-d="-1,0" aria-label="Left"><i style="rotate:-90deg"></i></button><span></span><button type="button" data-d="1,0" aria-label="Right"><i style="rotate:90deg"></i></button>
+          <button type="button" data-d="-1,1" aria-label="Down and left"><i style="rotate:-135deg"></i></button><button type="button" data-d="0,1" aria-label="Down"><i style="rotate:180deg"></i></button><button type="button" data-d="1,1" aria-label="Down and right"><i style="rotate:135deg"></i></button>
         </div>
-        <div class="flagship-body">
-          <span class="status-tag status-live">Flagship · Out Now</span>
-          <div class="flagship-title-row">
-            <img class="app-icon app-icon-md" src="/assets/media/tapnetic/icon.webp" alt="Tapnetic: Magnet Puzzle app icon" width="58" height="58" loading="lazy">
-            <div>
-              <h3>Tapnetic: Magnet Puzzle</h3>
-              <p class="flagship-sub">Calm Puzzle</p>
-            </div>
-          </div>
-          <p class="craft-specs"><span>100 levels</span><span>10 worlds</span><span>Daily Puzzle</span></p>
-          <p class="flagship-desc">red magnets pull, blue magnets shove, and live magnets set off chain reactions. out now on iPhone.</p>
-          <div class="pill-row"><span class="pill">on iPhone</span><span class="pill">100 levels</span><span class="pill">daily puzzle</span><span class="pill">plays offline</span></div>
-          <div class="flagship-actions">
-            <a class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6838557509?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-              <span>Download on App Store</span>
-            </a>
-            <a class="btn btn-secondary" href="/tapnetic/">
-              <span>Explore Game</span>
-              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-            </a>
-            <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/tapnetic/qr.svg" data-qr-title="Tapnetic: Magnet Puzzle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>Scan QR</span></button>
-          </div>
-          <p class="android-note">Available on iOS · Android coming soon</p>
+        <p class="say" role="status">Pick a direction. That way is down now.</p>
+        <p class="note">A small taste made for this page. The video shows the real game.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band flip" id="band-lighthouse-keeper" aria-label="Lighthouse Keeper: Mystery">
+    <div class="wrap">
+      <div class="tell">
+        <h2>Lighthouse Keeper: Mystery</h2>
+        <p class="feel">Quiet puzzles, and a keeper who never came home.</p>
+        <p>The great lamp on Kestrel Rock has been dark for eleven winters. Bend beams of light, bring the island back and find out what happened to the keeper.</p>
+        <div class="act"><a class="btn " href="https://apps.apple.com/app/apple-store/id6834683093?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="Get it on the App Store: Lighthouse Keeper: Mystery"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>Get it on the App Store</span></a><a class="more" href="/lighthouse-keeper/">More about it</a></div>
+        <p class="start">Chapters 1 to 3 and the Night Watch are included. One purchase opens the rest of the story.</p>
+        <div class="qr"><img src="/assets/media/lighthouse-keeper/qr.svg" alt="QR code that opens Lighthouse Keeper: Mystery on the App Store" width="92" height="92" loading="lazy"><p>Point your iPhone camera here to open it on the App Store.</p></div>
+      </div>
+      <div class="win"><video data-src="/assets/media/lighthouse-keeper/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/lighthouse-keeper/play.webp" alt="Lighthouse Keeper: Mystery being played" loading="lazy"></div>
+      
+      <div class="taste" id="taste-light">
+        <h3>Tap the mirrors to light the lamp</h3>
+        <svg viewBox="0 0 360 300" role="group" aria-label="Three mirrors and a dark lighthouse">
+          <path class="sea" d="M0 268q30-12 60 0t60 0 60 0 60 0 60 0 60 0v32H0z"/>
+          <g class="house"><path fill="#fff3d6" d="M273 268l7-74h40l7 74z"/><path fill="#e2503f" d="M278 214l-2 20h48l-2-20zM275 246l-2 22h54l-2-22z"/><path fill="#101a40" d="M272 186h56v9h-56zM282 150l18-15 18 15z"/><rect class="lamp" x="285" y="150" width="30" height="36" rx="3"/></g>
+          <path class="glow" d="M300 168L-30 40v256z"/>
+          <path class="beam" d="M26 210"/>
+          <circle cx="26" cy="210" r="13" fill="#ffd977"/><circle cx="26" cy="210" r="5" fill="#fff"/>
+          <g class="mirrors"></g>
+        </svg>
+        <p class="say" role="status">The light comes in from the left.</p>
+        <p class="note">A small taste made for this page. The video shows the real game.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="band-one-job" aria-label="One Job: Strict Teacher">
+    <div class="wrap">
+      <div class="tell">
+        <h2>One Job: Strict Teacher</h2>
+        <p class="feel">One instruction. You&#x27;ll still get it wrong.</p>
+        <p>Teacher gives you one tiny instruction at a time. It sounds easy until the button is lying, the substitute is lying and Dylan is shouting from the back row.</p>
+        <div class="act"><a class="btn " href="https://apps.apple.com/app/apple-store/id6840025324?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="Get it on the App Store: One Job: Strict Teacher"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>Get it on the App Store</span></a><a class="more" href="/one-job/">More about it</a></div>
+        <p class="start">Levels 1 to 15 are included. One purchase opens all 110.</p>
+        <div class="qr"><img src="/assets/media/one-job/qr.svg" alt="QR code that opens One Job: Strict Teacher on the App Store" width="92" height="92" loading="lazy"><p>Point your iPhone camera here to open it on the App Store.</p></div>
+      </div>
+      <div class="win"><video data-src="/assets/media/one-job/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/one-job/play.webp" alt="One Job: Strict Teacher being played" loading="lazy"></div>
+      
+      <div class="taste" id="taste-job">
+        <div class="paper">
+          <p class="order" role="status">Tap the green button.</p>
+          <div class="keys"></div>
         </div>
-      </article>
-
-      <div class="live-twin-grid">
-        
-        <article class="live-card reveal" data-categories="mystery,puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/escape-the-manor/shot-1.webp" alt="Welcome to the Manor" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/escape-the-manor/shot-2.webp" alt="Inspect clues inside the Study" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/escape-the-manor/shot-3.webp" alt="Chart secrets in the Map Room" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/escape-the-manor/icon.webp" alt="Escape the Manor app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Escape the Manor</h3>
-                <p class="flagship-sub">Story &amp; Mystery</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>23 painted rooms</span><span>hidden brass coins</span><span>no timers</span></p>
-            <p class="card-copy">23 hand-painted escape rooms. &quot;one more room&quot; is a lie.</p>
-            <div class="pill-row"><span class="pill">on iPhone</span><span class="pill">23 painted rooms</span><span class="pill">no timers</span><span class="pill">plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6835403810?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/escape-the-manor/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/escape-the-manor/qr.svg" data-qr-title="Escape the Manor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/foldwright/shot-1.webp" alt="Rotate through shimmering mirror portals" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/foldwright/shot-2.webp" alt="Unfold paper bridges to guide the fall" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/foldwright/shot-3.webp" alt="Copper magnets and brass shutters" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/foldwright/icon.webp" alt="Foldwright: Jewel Garden app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Foldwright: Jewel Garden</h3>
-                <p class="flagship-sub">Calm Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>100 puzzles</span><span>10 jewel gardens</span><span>Daily Jewel</span></p>
-            <p class="card-copy">turn the garden, guide the jewel, turn it once more.</p>
-            <div class="pill-row"><span class="pill">on iPhone</span><span class="pill">100 puzzles</span><span class="pill">Daily Jewel</span><span class="pill">plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6837651203?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/foldwright/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/foldwright/qr.svg" data-qr-title="Foldwright: Jewel Garden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/fallwise/shot-1.webp" alt="Every object obeys its own gravity" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/fallwise/shot-2.webp" alt="Swipe in any of eight directions" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/fallwise/shot-3.webp" alt="Set off tumbling physics chains" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/fallwise/icon.webp" alt="Fallwise app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Fallwise</h3>
-                <p class="flagship-sub">Physics Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>200 puzzles</span><span>20 chapters</span><span>Daily Drop</span></p>
-            <p class="card-copy">everything falls. you pick which way. again. and again.</p>
-            <div class="pill-row"><span class="pill">on iPhone</span><span class="pill">200 puzzles</span><span class="pill">Daily Drop</span><span class="pill">plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6838753073?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/fallwise/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/fallwise/qr.svg" data-qr-title="Fallwise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="rage">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/one-job/shot-1.webp" alt="Watch out when the Substitute walks in" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="/assets/media/one-job/shot-2.webp" aria-label="One Job: Strict Teacher gameplay clip">
-                <source src="/assets/media/one-job/preview.mp4" type="video/mp4">
-              </video>
-              <span class="video-badge">Gameplay</span>
-            </div>
-            <img class="phone-shot" src="/assets/media/one-job/shot-3.webp" alt="Shareable notes sent home by Teacher" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/one-job/icon.webp" alt="One Job: Strict Teacher app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>One Job: Strict Teacher</h3>
-                <p class="flagship-sub">Rage &amp; Arcade</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>110 classroom levels</span><span>instant retries</span><span>notes home</span></p>
-            <p class="card-copy">one instruction. you&#x27;ll still get it wrong.</p>
-            <div class="pill-row"><span class="pill">on iPhone</span><span class="pill">110 levels</span><span class="pill">shareable notes</span><span class="pill">plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6840025324?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/one-job/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/one-job/qr.svg" data-qr-title="One Job: Strict Teacher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/runefall/shot-1.webp" alt="One push starts the chain" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="/assets/media/runefall/shot-2.webp" aria-label="Runefall gameplay clip">
-                <source src="/assets/media/runefall/preview.mp4" type="video/mp4">
-              </video>
-              <span class="video-badge">Gameplay</span>
-            </div>
-            <img class="phone-shot" src="/assets/media/runefall/shot-3.webp" alt="Master rollstones and basalt blocks" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/runefall/icon.webp" alt="Runefall app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Runefall</h3>
-                <p class="flagship-sub">Calm Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>200 floating islands</span><span>20 chapters</span><span>Daily Stone</span></p>
-            <p class="card-copy">one push wakes every rune. 200 islands of &quot;just one more&quot;.</p>
-            <div class="pill-row"><span class="pill">on iPhone</span><span class="pill">200 islands</span><span class="pill">Daily Stone</span><span class="pill">plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6838557057?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/runefall/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/runefall/qr.svg" data-qr-title="Runefall"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles,mystery">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/lighthouse-keeper/shot-1.webp" alt="Kestrel Rock at dusk" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <video data-loop-preview autoplay muted loop playsinline preload="metadata" poster="/assets/media/lighthouse-keeper/shot-2.webp" aria-label="Lighthouse Keeper: Mystery gameplay clip">
-                <source src="/assets/media/lighthouse-keeper/preview.mp4" type="video/mp4">
-              </video>
-              <span class="video-badge">Gameplay</span>
-            </div>
-            <img class="phone-shot" src="/assets/media/lighthouse-keeper/shot-3.webp" alt="Split light through prisms and glass" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/lighthouse-keeper/icon.webp" alt="Lighthouse Keeper: Mystery app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Lighthouse Keeper: Mystery</h3>
-                <p class="flagship-sub">Calm Puzzle · Story</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>98 puzzles</span><span>10 chapters</span><span>Daily Night Watch</span></p>
-            <p class="card-copy">find the missing keeper. one more clue, then bed. sure.</p>
-            <div class="pill-row"><span class="pill">on iPhone</span><span class="pill">98 puzzles</span><span class="pill">Night Watch</span><span class="pill">plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6834683093?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/lighthouse-keeper/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/lighthouse-keeper/qr.svg" data-qr-title="Lighthouse Keeper: Mystery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="kids">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/little-pink-dragon/shot-1.webp" alt="Meet the Little Pink Dragon" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/little-pink-dragon/shot-2.webp" alt="Pop sparkling bubbles in sunlit gardens" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/little-pink-dragon/shot-3.webp" alt="Explore 20 bright, magical worlds" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/little-pink-dragon/icon.webp" alt="The Little Pink Dragon app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>The Little Pink Dragon</h3>
-                <p class="flagship-sub">For Kids 3+</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>20 enchanted worlds</span><span>140 gentle scenes</span><span>Zero losing</span></p>
-            <p class="card-copy">Join the Little Pink Dragon through 20 enchanted worlds and 140 warm scenes where every tap sparkles and there is never a way to lose.</p>
-            <div class="pill-row"><span class="pill">World 1 included</span><span class="pill">Parent-gated unlock</span><span class="pill">No losing</span><span class="pill">No ads</span><span class="pill">Plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6835402174?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/little-pink-dragon/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/little-pink-dragon/qr.svg" data-qr-title="The Little Pink Dragon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="rage">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/over-easy/shot-1.webp" alt="Climb 1,000 metres out of the kitchen" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/over-easy/shot-2.webp" alt="Precision fling-and-tuck physics" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/over-easy/shot-3.webp" alt="Sponges, butter, honey, and sneaky glass" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/over-easy/icon.webp" alt="Over Easy: 1,000m Egg Climb app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Over Easy: 1,000m Egg Climb</h3>
-                <p class="flagship-sub">Rage &amp; Arcade</p>
-              </div>
-            </div>
-            <p class="craft-specs"></p>
-            <p class="card-copy">Drag to aim, release to fling, and tap mid-air to tuck. Climb 1,000 vertical metres from the dish sink to the Golden Cloud Nest while Sir Alistair Crumb narrates every splat.</p>
-            <div class="pill-row"><span class="pill">First 25m included</span><span class="pill">1,000m tower</span><span class="pill">Offline play</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6840248107?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/over-easy/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/over-easy/qr.svg" data-qr-title="Over Easy: 1,000m Egg Climb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/stillwell/shot-1.webp" alt="Stillwell glass-dish fluid physics" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/stillwell/shot-2.webp" alt="Raise a Dome or pull a Dip" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/stillwell/shot-3.webp" alt="Steer around annealed glass walls" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/stillwell/icon.webp" alt="Stillwell: Water Puzzle app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Stillwell: Water Puzzle</h3>
-                <p class="flagship-sub">Physics Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"></p>
-            <p class="card-copy">Press and drag inside a glass dish to raise a Dome or pull a Dip, steering blue and amber beads gently into their matching wells across 125 fluid puzzles.</p>
-            <div class="pill-row"><span class="pill">First 10 levels included</span><span class="pill">125 puzzles</span><span class="pill">Offline play</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6839619258?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/stillwell/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/stillwell/qr.svg" data-qr-title="Stillwell: Water Puzzle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/moonlock/shot-1.webp" alt="The flooded observatory" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/moonlock/shot-2.webp" alt="Sun, Moon, and Star shift together" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/moonlock/shot-3.webp" alt="Unlock sluices and stone channels" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/moonlock/icon.webp" alt="Moonlock: Tide Puzzle app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Moonlock: Tide Puzzle</h3>
-                <p class="flagship-sub">Calm Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"></p>
-            <p class="card-copy">Every swipe shifts the tide across a flooded observatory: Sun sails with the tide, Moon sails against it, and Star turns a quarter clockwise.</p>
-            <div class="pill-row"><span class="pill">Chapter 1 included</span><span class="pill">Daily Tide</span><span class="pill">Offline play</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6838298827?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/moonlock/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/moonlock/qr.svg" data-qr-title="Moonlock: Tide Puzzle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/glowtide/shot-1.webp" alt="Guide the glowing pearl home" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/glowtide/shot-2.webp" alt="Place parts on glowing rings" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/glowtide/shot-3.webp" alt="Whirlpools, jellyfish and pufferfish" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/glowtide/icon.webp" alt="Glowtide app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Glowtide</h3>
-                <p class="flagship-sub">Deep-Sea Physics Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"></p>
-            <p class="card-copy">Drag coral ramps, current jets, bubble lifts and pufferfish onto glowing rings, press GO and guide a glowing pearl into its clam across 100 deep-sea puzzles.</p>
-            <div class="pill-row"><span class="pill">First 10 levels included</span><span class="pill">100 puzzles</span><span class="pill">Offline play</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6839603149?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/glowtide/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/glowtide/qr.svg" data-qr-title="Glowtide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/solstice/shot-1.webp" alt="The Outer Courtyard" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/solstice/shot-2.webp" alt="Sculpt shadow paths in the Stone Garden" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/solstice/shot-3.webp" alt="Braziers and light in the Ember Halls" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/solstice/icon.webp" alt="Solstice: Shadow Puzzle app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Solstice: Shadow Puzzle</h3>
-                <p class="flagship-sub">Calm Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"></p>
-            <p class="card-copy">Rotate the sun around 60 sunlit isometric courtyards to cast safe paths of shade for Umbra on its journey to the Moon Gate.</p>
-            <div class="pill-row"><span class="pill">First 15 included</span><span class="pill">60 courtyards</span><span class="pill">Offline play</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6838477633?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/solstice/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/solstice/qr.svg" data-qr-title="Solstice: Shadow Puzzle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/astrolabe/shot-1.webp" alt="Celestial brass charts" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/astrolabe/shot-2.webp" alt="Swing and swap pivots to ignite stars" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/astrolabe/shot-3.webp" alt="Bend routes through warp lenses" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/astrolabe/icon.webp" alt="Astrolabe: Clockwork Puzzle app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Astrolabe: Clockwork Puzzle</h3>
-                <p class="flagship-sub">Calm Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"></p>
-            <p class="card-copy">Swing the arm of a two-ended brass astrolabe around its anchor, swap the pivot, and light every star across five painted night skies.</p>
-            <div class="pill-row"><span class="pill">50 levels</span><span class="pill">Daily puzzle</span><span class="pill">Optional remove-ads unlock</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6838563257?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/astrolabe/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/astrolabe/qr.svg" data-qr-title="Astrolabe: Clockwork Puzzle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/afterwing/shot-1.webp" alt="Guide Gold and Blue through the Waking Tree" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/afterwing/shot-2.webp" alt="Plan one turn ahead on every gust of wind" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/afterwing/shot-2.webp" alt="Plan one turn ahead on every gust of wind" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/afterwing/icon.webp" alt="Afterwing: The Waking Tree app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Afterwing: The Waking Tree</h3>
-                <p class="flagship-sub">Calm Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"></p>
-            <p class="card-copy">Gold flies with the wind you choose right now; Blue remembers it and glides the same way one turn later. Land both on their seals together to wake the night garden.</p>
-            <div class="pill-row"><span class="pill">First chapter included</span><span class="pill">104 puzzles</span><span class="pill">Offline play</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6838393010?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/afterwing/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/afterwing/qr.svg" data-qr-title="Afterwing: The Waking Tree"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="mystery">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/the-last-message/shot-1.webp" alt="Case 001 begins at 2:17 AM" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/the-last-message/shot-2.webp" alt="Seal verified links on the evidence board" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/the-last-message/shot-3.webp" alt="File warrants and unlock hidden records" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/the-last-message/icon.webp" alt="The Last Message: Case Files app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>The Last Message: Case Files</h3>
-                <p class="flagship-sub">Evidence Thriller</p>
-              </div>
-            </div>
-            <p class="craft-specs"></p>
-            <p class="card-copy">An offline interactive evidence thriller. Examine records, pin contradictions on the case board, challenge witnesses, and build a theory that survives the night.</p>
-            <div class="pill-row"><span class="pill">Case 001 included</span><span class="pill">Age 13+</span><span class="pill">Offline play</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6837194496?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/the-last-message/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/the-last-message/qr.svg" data-qr-title="The Last Message: Case Files"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="mystery">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/case-of-the-day/shot-1.webp" alt="A new rainy-harbour case every day" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/case-of-the-day/shot-2.webp" alt="Search hand-painted scenes for clues" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/case-of-the-day/shot-3.webp" alt="Question every suspect closely" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/case-of-the-day/icon.webp" alt="Case of the Day app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Case of the Day</h3>
-                <p class="flagship-sub">Daily Detective</p>
-              </div>
-            </div>
-            <p class="craft-specs"></p>
-            <p class="card-copy">A short, cosy noir detective game set in rainy harbour towns. Search the painted scene, question suspects, spot the single lie, and make your one accusation.</p>
-            <div class="pill-row"><span class="pill">10-minute cases</span><span class="pill">Painted scenes</span><span class="pill">Offline play</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6837189429?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/case-of-the-day/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/case-of-the-day/qr.svg" data-qr-title="Case of the Day"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="rage,puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/brimful/shot-1.webp" alt="Gameplay 1" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/brimful/shot-2.webp" alt="Gameplay 2" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/brimful/shot-3.webp" alt="Gameplay 3" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/brimful/icon.webp" alt="Brimful: One More Coin app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Brimful: One More Coin</h3>
-                <p class="flagship-sub">Arcade · Physics</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>On iPhone</span><span>Plays offline</span></p>
-            <p class="card-copy">the glass is already full. tap to drop one more coin, serve, or risk the spill.</p>
-            <div class="pill-row"><span class="pill">On iPhone</span><span class="pill">Plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6840082664?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/brimful/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/brimful/qr.svg" data-qr-title="Brimful: One More Coin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="rage">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/last-bag-out/shot-1.webp" alt="Gameplay 1" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/last-bag-out/shot-2.webp" alt="Gameplay 2" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/last-bag-out/shot-3.webp" alt="Gameplay 3" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/last-bag-out/icon.webp" alt="Last Bag Out: World Tour app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Last Bag Out: World Tour</h3>
-                <p class="flagship-sub">Arcade · Platformer</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>On iPhone</span><span>Plays offline</span></p>
-            <p class="card-copy">race a lost suitcase around 12 chaotic airports before your flight leaves without you.</p>
-            <div class="pill-row"><span class="pill">On iPhone</span><span class="pill">Plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6840267546?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/last-bag-out/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/last-bag-out/qr.svg" data-qr-title="Last Bag Out: World Tour"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/bellwether/shot-1.webp" alt="Gameplay 1" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/bellwether/shot-2.webp" alt="Gameplay 2" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/bellwether/shot-3.webp" alt="Gameplay 3" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/bellwether/icon.webp" alt="Bellwether: Wind &amp; Bells app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>Bellwether: Wind &amp; Bells</h3>
-                <p class="flagship-sub">Wind &amp; Timing Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>On iPhone</span><span>Plays offline</span></p>
-            <p class="card-copy">48 quiet scenes of wind and chimes. wait for the exact moment, then let go.</p>
-            <div class="pill-row"><span class="pill">On iPhone</span><span class="pill">Plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6840246663?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/bellwether/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/bellwether/qr.svg" data-qr-title="Bellwether: Wind &amp; Bells"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
-        <article class="live-card reveal" data-categories="puzzles">
-          <div class="live-card-visual">
-            <img class="phone-shot" src="/assets/media/unbolt/shot-1.webp" alt="Gameplay 1" loading="lazy">
-            
-            <div class="live-card-video-frame">
-              <img src="/assets/media/unbolt/shot-2.webp" alt="Gameplay 2" loading="lazy" style="width:100%;height:100%;object-fit:cover">
-            </div>
-            <img class="phone-shot" src="/assets/media/unbolt/shot-3.webp" alt="Gameplay 3" loading="lazy">
-          </div>
-          <div class="live-card-content">
-            <div class="flagship-title-row">
-              <img class="app-icon app-icon-md" src="/assets/media/unbolt/icon.webp" alt="UNBOLT: Nuts &amp; Bolts app icon" width="58" height="58" loading="lazy">
-              <div>
-                <span class="status-tag status-live">Out Now</span>
-                <h3>UNBOLT: Nuts &amp; Bolts</h3>
-                <p class="flagship-sub">Calm Puzzle</p>
-              </div>
-            </div>
-            <p class="craft-specs"><span>On iPhone</span><span>Plays offline</span></p>
-            <p class="card-copy">tap bolts out of stacked plates and drop them into matching trays — without overflowing the dish below.</p>
-            <div class="pill-row"><span class="pill">On iPhone</span><span class="pill">Plays offline</span></div>
-            <div class="flagship-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6841930279?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
-                <span>Download on App Store</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="/unbolt/">
-                <span>Explore Game</span>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/></svg>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm desktop-only" data-qr-src="/assets/media/unbolt/qr.svg" data-qr-title="UNBOLT: Nuts &amp; Bolts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h3M20 20h1"/></svg><span>QR</span></button>
-            </div>
-            <p class="android-note">Available on iOS · Android coming soon</p>
-          </div>
-        </article>
+        <p class="note">A small taste made for this page. The video shows the real game.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band flip" id="band-escape-the-manor" aria-label="Escape the Manor">
+    <div class="wrap">
+      <div class="tell">
+        <h2>Escape the Manor</h2>
+        <p class="feel">Hand-painted rooms, and every one is hiding something.</p>
+        <p>An old family manor, painted by hand. Search it slowly, open its locks and find out why it was shut.</p>
+        <div class="act"><a class="btn " href="https://apps.apple.com/app/apple-store/id6835403810?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="Get it on the App Store: Escape the Manor"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>Get it on the App Store</span></a><a class="more" href="/escape-the-manor/">More about it</a></div>
+        <p class="start">The first three rooms are included. One purchase opens the rest of the manor.</p>
+        <div class="qr"><img src="/assets/media/escape-the-manor/qr.svg" alt="QR code that opens Escape the Manor on the App Store" width="92" height="92" loading="lazy"><p>Point your iPhone camera here to open it on the App Store.</p></div>
+      </div>
+      <div class="win"><video data-src="/assets/media/escape-the-manor/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/escape-the-manor/play.webp" alt="Escape the Manor being played" loading="lazy"></div>
+      
+      <div class="taste" id="taste-manor">
+        <h3>Take the candle and find three things</h3>
+        <div class="dark">
+          <img src="/assets/media/escape-the-manor/room.webp" alt="A painted study at night, with a portrait, a desk and an open drawer" width="880" height="880" loading="lazy">
+          <i class="shade" aria-hidden="true"></i>
+          <button type="button" data-n="The portrait" style="left:50%;top:25%" aria-label="Look at the portrait"></button>
+          <button type="button" data-n="The letter" style="left:49%;top:66%" aria-label="Look at the letter"></button>
+          <button type="button" data-n="The lock" style="left:50%;top:90%" aria-label="Look at the lock"></button>
+        </div>
+        <p class="say" role="status">Tap or drag to move the light.</p>
+        <p class="note">A small taste made for this page, using a room from the game.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="band-tapnetic" aria-label="Tapnetic: Magnet Puzzle">
+    <div class="wrap">
+      <div class="tell">
+        <h2>Tapnetic: Magnet Puzzle</h2>
+        <p class="feel">Tap a magnet. Everything in line moves.</p>
+        <p>Red magnets pull, blue magnets push, and live magnets set each other off. One tap can move the whole board.</p>
+        <div class="act"><a class="btn " href="https://apps.apple.com/app/apple-store/id6838557509?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="Get it on the App Store: Tapnetic: Magnet Puzzle"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>Get it on the App Store</span></a><a class="more" href="/tapnetic/">More about it</a></div>
+        <p class="start">World 1 and the Daily Puzzle are included. One purchase opens Worlds 2 to 10 and endless Free Play.</p>
+        <div class="qr"><img src="/assets/media/tapnetic/qr.svg" alt="QR code that opens Tapnetic: Magnet Puzzle on the App Store" width="92" height="92" loading="lazy"><p>Point your iPhone camera here to open it on the App Store.</p></div>
+      </div>
+      <div class="win"><video data-src="/assets/media/tapnetic/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/tapnetic/play.webp" alt="Tapnetic: Magnet Puzzle being played" loading="lazy"></div>
+      
+      <div class="taste" id="taste-magnet">
+        <h3>Two taps to park the orb</h3>
+        <div class="board"></div>
+        <p class="say" role="status">Tap a magnet. It pulls whatever is in line with it.</p>
+        <p class="note">A small taste made for this page. The video shows the real game.</p>
       </div>
     </div>
   </section>
 
-  <!-- Section 3: Studio Story -->
-  <section id="story" class="section">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <p class="section-kicker">02 · the studio</p>
-          <h2 class="section-title">built for &ldquo;just one more&rdquo;</h2>
-        </div>
-      </div>
-
-      <div class="story-grid">
-        <div class="story-prose reveal">
-          <p><strong>TapTheory Games is one developer — Alex — making small iPhone games in Abu Dhabi.</strong></p>
-          <p>every game starts with one rule you get in three seconds. turn a mirror. tip a standing stone. follow one strict instruction. then that single rule keeps escalating until you catch yourself saying &ldquo;okay, one last level, then bed.&rdquo;</p>
-          <p>no walls of text, no accounts to sign up for, and every game plays offline on flights, commutes, or at 2am.</p>
-          <div class="story-signature">
-            <div>
-              <div class="sig-name">Alex · TapTheory Games</div>
-              <div class="sig-role">Abu Dhabi</div>
-            </div>
-            <a class="btn btn-ghost" href="/press/">Press &amp; Fact Sheet →</a>
-          </div>
-        </div>
-
-        <div class="promise-ledger reveal" aria-label="How the games work">
-          <div class="promise-cell">
-            <span class="promise-num">01</span>
-            <h3>3-second rules</h3>
-            <p>no manuals. tap once, see how it works, and you&rsquo;re already playing.</p>
-          </div>
-          <div class="promise-cell">
-            <span class="promise-num">02</span>
-            <h3>the &ldquo;5 minute&rdquo; trap</h3>
-            <p>one more room. one more turn. one more clue, then bed. (sure.)</p>
-          </div>
-          <div class="promise-cell">
-            <span class="promise-num">03</span>
-            <h3>works offline</h3>
-            <p>flights, trains, waiting rooms, 2am. no accounts needed.</p>
-          </div>
-          <div class="promise-cell">
-            <span class="promise-num">04</span>
-            <h3>never the same twice</h3>
-            <p>escape rooms, falling stones, strict teachers, light beams. every game is its own thing.</p>
-          </div>
-        </div>
-      </div>
+  <section id="live-games" class="all" aria-label="All games">
+    <div class="wrap allhead">
+      <h2>All 21 games, being played</h2>
+      <div class="moods" role="group" aria-label="Show games by mood"><button type="button" data-filter="all" aria-pressed="true">Everything</button><button type="button" data-filter="calm" aria-pressed="false">Calm me down</button><button type="button" data-filter="think" aria-pressed="false">Make me think</button><button type="button" data-filter="rage" aria-pressed="false">Test my patience</button><button type="button" data-filter="mystery" aria-pressed="false">Tell me a mystery</button><button type="button" data-filter="hands" aria-pressed="false">Keep my hands busy</button><button type="button" data-filter="kid" aria-pressed="false">Play with my kid</button></div>
+      <p class="tally" role="status"></p>
     </div>
+    <div class="wall">
+    <article class="tile big" data-moods="rage">
+      <a class="look" href="/one-job/"><div class="win"><video data-src="/assets/media/one-job/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/one-job/play.webp" alt="One Job: Strict Teacher being played" loading="lazy"></div><h3>One Job</h3></a>
+      <p>One instruction. You&#x27;ll still get it wrong.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6840025324?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: One Job: Strict Teacher"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="mystery">
+      <a class="look" href="/escape-the-manor/"><div class="win"><video data-src="/assets/media/escape-the-manor/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/escape-the-manor/play.webp" alt="Escape the Manor being played" loading="lazy"></div><h3>Escape the Manor</h3></a>
+      <p>Hand-painted rooms, and every one is hiding something.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6835403810?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Escape the Manor"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="think hands">
+      <a class="look" href="/fallwise/"><div class="win"><video data-src="/assets/media/fallwise/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/fallwise/play.webp" alt="Fallwise being played" loading="lazy"></div><h3>Fallwise</h3></a>
+      <p>Everything falls. You choose which way.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6838753073?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Fallwise"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="calm mystery think">
+      <a class="look" href="/lighthouse-keeper/"><div class="win"><video data-src="/assets/media/lighthouse-keeper/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/lighthouse-keeper/play.webp" alt="Lighthouse Keeper: Mystery being played" loading="lazy"></div><h3>Lighthouse Keeper</h3></a>
+      <p>Quiet puzzles, and a keeper who never came home.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6834683093?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Lighthouse Keeper: Mystery"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="think hands">
+      <a class="look" href="/tapnetic/"><div class="win"><video data-src="/assets/media/tapnetic/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/tapnetic/play.webp" alt="Tapnetic: Magnet Puzzle being played" loading="lazy"></div><h3>Tapnetic</h3></a>
+      <p>Tap a magnet. Everything in line moves.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6838557509?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Tapnetic: Magnet Puzzle"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="rage hands">
+      <a class="look" href="/brimful/"><div class="win"><video data-src="/assets/media/brimful/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/brimful/play.webp" alt="Brimful: One More Coin being played" loading="lazy"></div><h3>Brimful</h3></a>
+      <p>The glass is already full. Drop one more coin anyway.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6840082664?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Brimful: One More Coin"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="calm">
+      <a class="look" href="/bellwether/"><div class="win"><video data-src="/assets/media/bellwether/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/bellwether/play.webp" alt="Bellwether: Wind &amp; Bells being played" loading="lazy"></div><h3>Bellwether</h3></a>
+      <p>You are the wind. All you choose is when.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6840246663?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Bellwether: Wind &amp; Bells"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="think">
+      <a class="look" href="/runefall/"><div class="win"><video data-src="/assets/media/runefall/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/runefall/play.webp" alt="Runefall being played" loading="lazy"></div><h3>Runefall</h3></a>
+      <p>One push, and the whole island goes off.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6838557057?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Runefall"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="rage">
+      <a class="look" href="/over-easy/"><div class="win"><video data-src="/assets/media/over-easy/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/over-easy/play.webp" alt="Over Easy: 1,000m Egg Climb being played" loading="lazy"></div><h3>Over Easy</h3></a>
+      <p>You are an egg. It is a very long way up.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6840248107?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Over Easy: 1,000m Egg Climb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="calm hands">
+      <a class="look" href="/stillwell/"><div class="win"><video data-src="/assets/media/stillwell/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/stillwell/play.webp" alt="Stillwell: Water Puzzle being played" loading="lazy"></div><h3>Stillwell</h3></a>
+      <p>Like stirring a pond with one finger.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6839619258?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Stillwell: Water Puzzle"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="mystery">
+      <a class="look" href="/case-of-the-day/"><div class="win"><video data-src="/assets/media/case-of-the-day/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/case-of-the-day/play.webp" alt="Case of the Day being played" loading="lazy"></div><h3>Case of the Day</h3></a>
+      <p>A small rainy mystery, about ten minutes long.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6837189429?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Case of the Day"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="rage">
+      <a class="look" href="/last-bag-out/"><div class="win"><video data-src="/assets/media/last-bag-out/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/last-bag-out/play.webp" alt="Last Bag Out: World Tour being played" loading="lazy"></div><h3>Last Bag Out</h3></a>
+      <p>You are a suitcase, and the airport hates you.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6840267546?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Last Bag Out: World Tour"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="calm think">
+      <a class="look" href="/glowtide/"><div class="win"><video data-src="/assets/media/glowtide/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/glowtide/play.webp" alt="Glowtide: Pearl Puzzle being played" loading="lazy"></div><h3>Glowtide</h3></a>
+      <p>Set it up, press go, and watch a pearl drift home.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6839603149?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Glowtide: Pearl Puzzle"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="think">
+      <a class="look" href="/solstice/"><div class="win"><video data-src="/assets/media/solstice/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/solstice/play.webp" alt="Solstice: Shadow Puzzle being played" loading="lazy"></div><h3>Solstice</h3></a>
+      <p>Move the sun, and the shadows become your path.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6838477633?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Solstice: Shadow Puzzle"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="mystery">
+      <a class="look" href="/the-last-message/"><div class="win pic"><img src="/assets/media/the-last-message/shot-1.webp" alt="The Last Message: Case Files screenshot" loading="lazy"></div><h3>The Last Message</h3></a>
+      <p>Her message arrived three years after the funeral.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6837194496?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: The Last Message: Case Files"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="kid">
+      <a class="look" href="/little-pink-dragon/"><div class="win"><video data-src="/assets/media/little-pink-dragon/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/little-pink-dragon/play.webp" alt="The Little Pink Dragon being played" loading="lazy"></div><h3>Little Pink Dragon</h3></a>
+      <p>Tap, and something lovely happens.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6835402174?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: The Little Pink Dragon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="think">
+      <a class="look" href="/foldwright/"><div class="win"><video data-src="/assets/media/foldwright/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/foldwright/play.webp" alt="Foldwright: Jewel Garden being played" loading="lazy"></div><h3>Foldwright</h3></a>
+      <p>Turn the whole board and let gravity do the rest.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6837651203?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Foldwright: Jewel Garden"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="hands calm">
+      <a class="look" href="/unbolt/"><div class="win"><video data-src="/assets/media/unbolt/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/unbolt/play.webp" alt="UNBOLT: Nuts &amp; Bolts being played" loading="lazy"></div><h3>UNBOLT</h3></a>
+      <p>Like taking things apart, without the lecture.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6841930279?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: UNBOLT: Nuts &amp; Bolts"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="think">
+      <a class="look" href="/moonlock/"><div class="win"><video data-src="/assets/media/moonlock/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/moonlock/play.webp" alt="Moonlock: Tide Puzzle being played" loading="lazy"></div><h3>Moonlock</h3></a>
+      <p>One swipe, three boats, three different ideas.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6838298827?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Moonlock: Tide Puzzle"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="calm think">
+      <a class="look" href="/afterwing/"><div class="win"><video data-src="/assets/media/afterwing/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/afterwing/play.webp" alt="Afterwing: The Waking Tree being played" loading="lazy"></div><h3>Afterwing</h3></a>
+      <p>Two moths, one breeze, one turn apart.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6838393010?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Afterwing: The Waking Tree"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article>
+    <article class="tile" data-moods="think calm">
+      <a class="look" href="/astrolabe/"><div class="win"><video data-src="/assets/media/astrolabe/play.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><img class="still" src="/assets/media/astrolabe/play.webp" alt="Astrolabe: Clockwork Puzzle being played" loading="lazy"></div><h3>Astrolabe</h3></a>
+      <p>A brass puzzle that swings, clicks and lights up.</p>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id6838563257?pt=129796386&amp;ct=website&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store: Astrolabe: Clockwork Puzzle"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg><span>App Store</span></a>
+    </article></div>
   </section>
 
-  <!-- Section 4: Social -->
-  <section id="connect" class="section-tight">
-    <div class="container">
-      <div class="connect-band reveal">
-        <div>
-          <p class="section-kicker">follow along</p>
-          <h2>new games and videos every week</h2>
-          <p>see the puzzles, the fails, and what&rsquo;s launching next — see you at 2am.</p>
-        </div>
-        <div class="social-links">
-          <a class="social-pill" href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-            <span>Instagram<small>@taptheorygames</small></span>
-          </a>
-          <a class="social-pill" href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
-            <span>YouTube<small>@taptheorygames</small></span>
-          </a>
-          <!-- TikTok: currently @showmesomewhereclips — update to @taptheorygames after ~20 Dec 2026 rename -->
-          <a class="social-pill" href="https://www.tiktok.com/@showmesomewhereclips" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
-            <span>TikTok<small>daily game clips</small></span>
-          </a>
-          <a class="social-pill" href="mailto:taptheorygames@gmail.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
-            <span>Email Support<small>taptheorygames@gmail.com</small></span>
-          </a>
-        </div>
+  <section id="story" class="story">
+    <div class="wrap">
+      <h2>One person makes all of these</h2>
+      <div>
+        <p>TapTheory Games is Alex, making small iPhone games in Abu Dhabi. Every game starts with one rule you can learn in a few seconds, and then the rule gets interesting.</p>
+        <p>There's nothing to sign up for, and you can play offline on a flight, on a train or in a waiting room.</p>
+        <p><a class="more" href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">See everything on the App Store</a></p>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <a class="brand-mark" href="/" aria-label="TapTheory Games home">
-        <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0d1527"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#f0be5b" stroke-opacity="0.38" stroke-width="1.5"/><circle cx="32" cy="32" r="19" stroke="#f0be5b" stroke-opacity="0.28" stroke-width="1.25"/><path d="M32 10L36.2 27.8L54 32L36.2 36.2L32 54L27.8 36.2L10 32L27.8 27.8L32 10Z" fill="#f0be5b"/><circle cx="32" cy="32" r="4.2" fill="#0d1527"/></svg>
-        <span class="brand-wordmark">
-          <span class="brand-title">TapTheory</span>
-          <span class="brand-sub">just 5 minutes</span>
-        </span>
-      </a>
-      <div class="footer-links" aria-label="Footer navigation">
-        <a href="/#live-games">Out Now</a>
-        <a href="/#story">Our Story</a>
-        <a href="/press/">Press Kit</a>
-        <a href="/support.html">Support</a>
-        <a href="/privacy.html">Privacy Policy</a>
-        <a href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener">YouTube</a>
-        <!-- TikTok: currently @showmesomewhereclips — update to @taptheorygames after ~20 Dec 2026 rename -->
-        <a href="https://www.tiktok.com/@showmesomewhereclips" target="_blank" rel="noopener">TikTok</a>
-      </div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="follow">
+      <h2>See the next one first</h2>
+      <p>New games and new clips every week.</p>
+      <p class="social">
+        <a href="https://www.instagram.com/taptheorygames/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+        <a href="https://www.youtube.com/@taptheorygames" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg><span>YouTube</span></a>
+        <!-- The TikTok account is being renamed. When it is, update studio.socials.tiktok in data/games.json and rebuild. -->
+        <a href="https://www.tiktok.com/@showmesomewhereclips" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg><span>TikTok</span></a>
+        <a href="mailto:taptheorygames@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg><span>Email</span></a>
+      </p>
     </div>
-    <div class="footer-bottom">
-      <span>new games and videos every week. see you at 2am.</span>
-      <span>© 2026 TapTheory Games · <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a></span>
-    </div>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/#live-games">All games</a>
+      <a href="/#story">About the studio</a>
+      <a href="/support.html">Help</a>
+      <a href="/press/">Press kit</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="https://apps.apple.com/us/developer/alexander-jacobs/id6834683095" target="_blank" rel="noopener">App Store page</a>
+    </nav>
+    <p class="fine">© 2026 TapTheory Games. <a href="mailto:taptheorygames@gmail.com">taptheorygames@gmail.com</a></p>
   </div>
 </footer>
 <script src="/assets/studio.js" defer></script>
+<script type="application/json" id="games">[{"slug": "one-job", "name": "One Job: Strict Teacher", "feel": "One instruction. You'll still get it wrong.", "start": "Levels 1 to 15 are included. One purchase opens all 110.", "store": "https://apps.apple.com/app/apple-store/id6840025324?pt=129796386&ct=website&mt=8", "href": "/one-job/", "moods": ["rage"], "clip": "/assets/media/one-job/play.mp4", "poster": "/assets/media/one-job/play.webp", "icon": "/assets/media/one-job/icon.webp", "qr": "/assets/media/one-job/qr.svg"}, {"slug": "escape-the-manor", "name": "Escape the Manor", "feel": "Hand-painted rooms, and every one is hiding something.", "start": "The first three rooms are included. One purchase opens the rest of the manor.", "store": "https://apps.apple.com/app/apple-store/id6835403810?pt=129796386&ct=website&mt=8", "href": "/escape-the-manor/", "moods": ["mystery"], "clip": "/assets/media/escape-the-manor/play.mp4", "poster": "/assets/media/escape-the-manor/play.webp", "icon": "/assets/media/escape-the-manor/icon.webp", "qr": "/assets/media/escape-the-manor/qr.svg"}, {"slug": "fallwise", "name": "Fallwise", "feel": "Everything falls. You choose which way.", "start": "Chapter 1, the Daily Drop and the Tinker Table are included. One purchase opens the other 190 rooms.", "store": "https://apps.apple.com/app/apple-store/id6838753073?pt=129796386&ct=website&mt=8", "href": "/fallwise/", "moods": ["think", "hands"], "clip": "/assets/media/fallwise/play.mp4", "poster": "/assets/media/fallwise/play.webp", "icon": "/assets/media/fallwise/icon.webp", "qr": "/assets/media/fallwise/qr.svg"}, {"slug": "lighthouse-keeper", "name": "Lighthouse Keeper: Mystery", "feel": "Quiet puzzles, and a keeper who never came home.", "start": "Chapters 1 to 3 and the Night Watch are included. One purchase opens the rest of the story.", "store": "https://apps.apple.com/app/apple-store/id6834683093?pt=129796386&ct=website&mt=8", "href": "/lighthouse-keeper/", "moods": ["calm", "mystery", "think"], "clip": "/assets/media/lighthouse-keeper/play.mp4", "poster": "/assets/media/lighthouse-keeper/play.webp", "icon": "/assets/media/lighthouse-keeper/icon.webp", "qr": "/assets/media/lighthouse-keeper/qr.svg"}, {"slug": "tapnetic", "name": "Tapnetic: Magnet Puzzle", "feel": "Tap a magnet. Everything in line moves.", "start": "World 1 and the Daily Puzzle are included. One purchase opens Worlds 2 to 10 and endless Free Play.", "store": "https://apps.apple.com/app/apple-store/id6838557509?pt=129796386&ct=website&mt=8", "href": "/tapnetic/", "moods": ["think", "hands"], "clip": "/assets/media/tapnetic/play.mp4", "poster": "/assets/media/tapnetic/play.webp", "icon": "/assets/media/tapnetic/icon.webp", "qr": "/assets/media/tapnetic/qr.svg"}, {"slug": "brimful", "name": "Brimful: One More Coin", "feel": "The glass is already full. Drop one more coin anyway.", "start": "On iPhone with adverts between trays. One purchase removes them.", "store": "https://apps.apple.com/app/apple-store/id6840082664?pt=129796386&ct=website&mt=8", "href": "/brimful/", "moods": ["rage", "hands"], "clip": "/assets/media/brimful/play.mp4", "poster": "/assets/media/brimful/play.webp", "icon": "/assets/media/brimful/icon.webp", "qr": "/assets/media/brimful/qr.svg"}, {"slug": "bellwether", "name": "Bellwether: Wind & Bells", "feel": "You are the wind. All you choose is when.", "start": "The first chapter is included. One purchase opens all eight.", "store": "https://apps.apple.com/app/apple-store/id6840246663?pt=129796386&ct=website&mt=8", "href": "/bellwether/", "moods": ["calm"], "clip": "/assets/media/bellwether/play.mp4", "poster": "/assets/media/bellwether/play.webp", "icon": "/assets/media/bellwether/icon.webp", "qr": "/assets/media/bellwether/qr.svg"}, {"slug": "runefall", "name": "Runefall", "feel": "One push, and the whole island goes off.", "start": "The first chapter and the Daily Stone are included. One purchase opens all 200 islands.", "store": "https://apps.apple.com/app/apple-store/id6838557057?pt=129796386&ct=website&mt=8", "href": "/runefall/", "moods": ["think"], "clip": "/assets/media/runefall/play.mp4", "poster": "/assets/media/runefall/play.webp", "icon": "/assets/media/runefall/icon.webp", "qr": "/assets/media/runefall/qr.svg"}, {"slug": "over-easy", "name": "Over Easy: 1,000m Egg Climb", "feel": "You are an egg. It is a very long way up.", "start": "The first 25 metres are included. One purchase opens the whole 1,000.", "store": "https://apps.apple.com/app/apple-store/id6840248107?pt=129796386&ct=website&mt=8", "href": "/over-easy/", "moods": ["rage"], "clip": "/assets/media/over-easy/play.mp4", "poster": "/assets/media/over-easy/play.webp", "icon": "/assets/media/over-easy/icon.webp", "qr": "/assets/media/over-easy/qr.svg"}, {"slug": "stillwell", "name": "Stillwell: Water Puzzle", "feel": "Like stirring a pond with one finger.", "start": "The first 10 levels are included. One purchase opens all 125.", "store": "https://apps.apple.com/app/apple-store/id6839619258?pt=129796386&ct=website&mt=8", "href": "/stillwell/", "moods": ["calm", "hands"], "clip": "/assets/media/stillwell/play.mp4", "poster": "/assets/media/stillwell/play.webp", "icon": "/assets/media/stillwell/icon.webp", "qr": "/assets/media/stillwell/qr.svg"}, {"slug": "case-of-the-day", "name": "Case of the Day", "feel": "A small rainy mystery, about ten minutes long.", "start": "The training case and the first three cases are included. One purchase opens them all.", "store": "https://apps.apple.com/app/apple-store/id6837189429?pt=129796386&ct=website&mt=8", "href": "/case-of-the-day/", "moods": ["mystery"], "clip": "/assets/media/case-of-the-day/play.mp4", "poster": "/assets/media/case-of-the-day/play.webp", "icon": "/assets/media/case-of-the-day/icon.webp", "qr": "/assets/media/case-of-the-day/qr.svg"}, {"slug": "last-bag-out", "name": "Last Bag Out: World Tour", "feel": "You are a suitcase, and the airport hates you.", "start": "London and the daily belt are included. One purchase opens all 12 airports.", "store": "https://apps.apple.com/app/apple-store/id6840267546?pt=129796386&ct=website&mt=8", "href": "/last-bag-out/", "moods": ["rage"], "clip": "/assets/media/last-bag-out/play.mp4", "poster": "/assets/media/last-bag-out/play.webp", "icon": "/assets/media/last-bag-out/icon.webp", "qr": "/assets/media/last-bag-out/qr.svg"}, {"slug": "glowtide", "name": "Glowtide: Pearl Puzzle", "feel": "Set it up, press go, and watch a pearl drift home.", "start": "The first 10 puzzles are included. One purchase opens all 100.", "store": "https://apps.apple.com/app/apple-store/id6839603149?pt=129796386&ct=website&mt=8", "href": "/glowtide/", "moods": ["calm", "think"], "clip": "/assets/media/glowtide/play.mp4", "poster": "/assets/media/glowtide/play.webp", "icon": "/assets/media/glowtide/icon.webp", "qr": "/assets/media/glowtide/qr.svg"}, {"slug": "solstice", "name": "Solstice: Shadow Puzzle", "feel": "Move the sun, and the shadows become your path.", "start": "The first chapter, 10 courtyards, is included. One purchase opens all 60.", "store": "https://apps.apple.com/app/apple-store/id6838477633?pt=129796386&ct=website&mt=8", "href": "/solstice/", "moods": ["think"], "clip": "/assets/media/solstice/play.mp4", "poster": "/assets/media/solstice/play.webp", "icon": "/assets/media/solstice/icon.webp", "qr": "/assets/media/solstice/qr.svg"}, {"slug": "the-last-message", "name": "The Last Message: Case Files", "feel": "Her message arrived three years after the funeral.", "start": "Case 001 is included in full. It takes about 20 minutes and has four endings.", "store": "https://apps.apple.com/app/apple-store/id6837194496?pt=129796386&ct=website&mt=8", "href": "/the-last-message/", "moods": ["mystery"], "clip": "", "poster": "/assets/media/the-last-message/shot-1.webp", "icon": "/assets/media/the-last-message/icon.webp", "qr": "/assets/media/the-last-message/qr.svg"}, {"slug": "little-pink-dragon", "name": "The Little Pink Dragon", "feel": "Tap, and something lovely happens.", "start": "World 1 is included. One purchase, behind a grown-up check, opens all 20 worlds.", "store": "https://apps.apple.com/app/apple-store/id6835402174?pt=129796386&ct=website&mt=8", "href": "/little-pink-dragon/", "moods": ["kid"], "clip": "/assets/media/little-pink-dragon/play.mp4", "poster": "/assets/media/little-pink-dragon/play.webp", "icon": "/assets/media/little-pink-dragon/icon.webp", "qr": "/assets/media/little-pink-dragon/qr.svg"}, {"slug": "foldwright", "name": "Foldwright: Jewel Garden", "feel": "Turn the whole board and let gravity do the rest.", "start": "The first three gardens and the Daily Jewel are included. One purchase opens all ten.", "store": "https://apps.apple.com/app/apple-store/id6837651203?pt=129796386&ct=website&mt=8", "href": "/foldwright/", "moods": ["think"], "clip": "/assets/media/foldwright/play.mp4", "poster": "/assets/media/foldwright/play.webp", "icon": "/assets/media/foldwright/icon.webp", "qr": "/assets/media/foldwright/qr.svg"}, {"slug": "unbolt", "name": "UNBOLT: Nuts & Bolts", "feel": "Like taking things apart, without the lecture.", "start": "On iPhone, with no forced adverts. The Master Workbench purchase adds an extra slot.", "store": "https://apps.apple.com/app/apple-store/id6841930279?pt=129796386&ct=website&mt=8", "href": "/unbolt/", "moods": ["hands", "calm"], "clip": "/assets/media/unbolt/play.mp4", "poster": "/assets/media/unbolt/play.webp", "icon": "/assets/media/unbolt/icon.webp", "qr": "/assets/media/unbolt/qr.svg"}, {"slug": "moonlock", "name": "Moonlock: Tide Puzzle", "feel": "One swipe, three boats, three different ideas.", "start": "Chapter 1 is included. One purchase opens all 50 puzzles and the Tide Trials.", "store": "https://apps.apple.com/app/apple-store/id6838298827?pt=129796386&ct=website&mt=8", "href": "/moonlock/", "moods": ["think"], "clip": "/assets/media/moonlock/play.mp4", "poster": "/assets/media/moonlock/play.webp", "icon": "/assets/media/moonlock/icon.webp", "qr": "/assets/media/moonlock/qr.svg"}, {"slug": "afterwing", "name": "Afterwing: The Waking Tree", "feel": "Two moths, one breeze, one turn apart.", "start": "The Glasshouse chapter is included. One purchase opens all five.", "store": "https://apps.apple.com/app/apple-store/id6838393010?pt=129796386&ct=website&mt=8", "href": "/afterwing/", "moods": ["calm", "think"], "clip": "/assets/media/afterwing/play.mp4", "poster": "/assets/media/afterwing/play.webp", "icon": "/assets/media/afterwing/icon.webp", "qr": "/assets/media/afterwing/qr.svg"}, {"slug": "astrolabe", "name": "Astrolabe: Clockwork Puzzle", "feel": "A brass puzzle that swings, clicks and lights up.", "start": "All 50 levels are open, with adverts between them. One purchase removes them.", "store": "https://apps.apple.com/app/apple-store/id6838563257?pt=129796386&ct=website&mt=8", "href": "/astrolabe/", "moods": ["think", "calm"], "clip": "/assets/media/astrolabe/play.mp4", "poster": "/assets/media/astrolabe/play.webp", "icon": "/assets/media/astrolabe/icon.webp", "qr": "/assets/media/astrolabe/qr.svg"}]</script>
 </body>
 </html>

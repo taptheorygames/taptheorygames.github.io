@@ -11,6 +11,17 @@ Running the zero-dependency Python builder regenerates the home page, all 20 gam
 python3 scripts/build.py
 ```
 
+## What each game brings to the page
+
+These fields in `data/games.json` are optional. `defaults()` in `scripts/build.py` fills them in, so a game added by the daily App Store sync still looks right.
+
+- `moods`: which mood buttons show it (`calm`, `think`, `rage`, `mystery`, `hands`, `kid`)
+- `tagline`, `rule`, `firstMinute`: how it feels, what you do, and the first three things that happen
+- `start`: what's included before the one-time purchase
+- A gameplay loop at `assets/media/<slug>/play.mp4` (silent, 560 px wide, 30 fps) with its first frame at `play.webp`. It is picked up by itself
+
+In `studio`, `homeOrder` sets the order of the deck and the wall, and `bands` picks the games with a playable taste.
+
 ## Social campaign attribution (`?src=`)
 
 Profile links on Instagram, TikTok and YouTube point at the hub with a source tag:
@@ -19,20 +30,20 @@ Profile links on Instagram, TikTok and YouTube point at the hub with a source ta
 - `?src=tiktok` → `ct=tiktok-web`, `?src=youtube` → `ct=youtube-web`
 - No tag, or an unknown one → `ct=website` (unchanged)
 
-`assets/studio.js` (section 9) does this at page load, keeps the source in `sessionStorage` so game pages opened from the hub keep the same token, and adds `pt`/`ct` to the developer-page links. When a source tag is present the hub also shows a "start with these" strip above the hero (One Job, Fallwise, Over Easy, Lighthouse Keeper). To change those four games, edit the `picks` list in that section. Nothing here needs `scripts/build.py`.
+`assets/studio.js` (section 1) does this at page load, keeps the source in `sessionStorage` so game pages opened from the hub keep the same token, and adds `pt`/`ct` to the developer-page links. When a source tag is present the hub also shows a "From the videos" strip above the hero (One Job, Fallwise, Over Easy, Lighthouse Keeper). To change those four games, edit the `picks` list in section 5. Nothing here needs `scripts/build.py`.
 
 ## Game statuses in `data/games.json`
 
-- `"live"` — Featured at the top of the home page with App Store link, looping gameplay preview, and desktop QR code.
-- `"pipeline"` — Shown in the 3-card **In the Pipeline** spotlight on the home page.
-- `"hidden"` — Kept off the public home page & sitemap until close to release, while keeping its direct `/<slug>/`, `/privacy/`, and `/support/` URLs active for store review.
+- `"live"`: in the deck, on the wall and in the press kit, with its App Store link
+- `"pipeline"`: in a "Coming soon" row on the home page
+- `"hidden"`: off the home page and sitemap, while its own page, privacy and support addresses keep working
 
 ## Common 2-minute updates
 
 ### Launch a game (move from Pipeline/Hidden to Live)
 1. Open [`data/games.json`](data/games.json) and find the game.
 2. Set `"status": "live"`, `"releaseDate": "Out Now"`, and `"appStoreId": "<numeric Apple ID>"`.
-3. *(Optional)* Add a muted MP4 preview at `assets/media/<slug>/preview.mp4` and QR SVG at `assets/media/<slug>/qr.svg`.
+3. *(Optional)* Add a muted MP4 preview at `assets/media/<slug>/play.mp4` and QR SVG at `assets/media/<slug>/qr.svg`.
 4. Run `python3 scripts/build.py`, commit, and push.
 
 ### Swap which 3 games appear in "In the Pipeline"

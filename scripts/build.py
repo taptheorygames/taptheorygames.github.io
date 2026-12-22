@@ -153,6 +153,7 @@ def tile(g: dict, studio: dict, big: bool = False) -> str:
     <article class="tile{' big' if big else ''}" data-moods="{e(' '.join(g['moods']))}">
       <a class="look" href="/{e(g['slug'])}/">{window(g)}<h3>{e(g['shortTitle'])}</h3></a>
       <p>{e(g['tagline'])}</p>
+      {'<p class="start">' + e(g['start']) + '</p>' if big else ''}
       {store_button(g, studio, 'small', 'App Store') if g['status'] == 'live' else ''}
     </article>"""
 

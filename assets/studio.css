@@ -81,7 +81,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .c1:active{cursor:grabbing}
 .c2{transform:rotate(6deg) translate(5%,1%)}
 .c3{transform:rotate(-7deg) translate(-5%,2%)}
-.turn{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:14px}
+.turn{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:32px}
 .turn p{min-width:74px;text-align:center;font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
 .turn button{min-width:48px;min-height:46px;display:grid;place-items:center;border-radius:15px;background:color-mix(in srgb,var(--ink) 13%,transparent)}
 .turn button:hover{background:color-mix(in srgb,var(--ink) 20%,transparent)}
@@ -101,6 +101,7 @@ html:not(.js) .turn,html:not(.js) .dice{display:none}
   .deck{grid-area:deck}
   .pitch{grid-area:pitch;align-self:start;padding-top:14px}
   .cards{width:min(100%,540px,64vh)}
+  .turn{margin-top:46px}
   .hero.solo .wrap{grid-template:"pitch win"/minmax(0,1fr) minmax(0,.9fr)}
   .solo .win{grid-area:win;width:min(100%,600px,74vh);justify-self:end;rotate:2deg}
   .solo .pitch{align-self:center}
@@ -214,6 +215,7 @@ html:not(.js) .turn,html:not(.js) .dice{display:none}
 .tile h3{font-size:clamp(19px,2vw,25px)}
 .tile p{font-size:clamp(15px,1.2vw,17px);line-height:1.4}
 .tile.big{grid-column:span 2}
+.big .start{display:none}
 .wall.filtered .big{grid-column:auto;grid-row:auto}
 .tile.in{animation:in .4s var(--ease) both}
 @keyframes in{from{opacity:0;scale:.92}}
@@ -222,7 +224,7 @@ html:not(.js) .turn,html:not(.js) .dice{display:none}
   .wall.four{grid-template-columns:repeat(4,minmax(0,1fr))}
   .tile{padding:20px 20px 24px}
   .wall:not(.filtered) .big{grid-row:span 2}
-  .big h3{font-size:36px}.big p{font-size:20px}
+  .big h3{font-size:44px}.big p{font-size:22px}.wall:not(.filtered) .big{grid-template-rows:auto auto 1fr auto}.wall:not(.filtered) .big .start{display:block;font-size:17px}.wall.filtered .big h3{font-size:clamp(19px,2vw,25px)}.wall.filtered .big p{font-size:clamp(15px,1.2vw,17px)}
 }
 @media (min-width:1080px){.wall{grid-template-columns:repeat(4,minmax(0,1fr))}}
 

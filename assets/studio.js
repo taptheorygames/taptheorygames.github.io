@@ -138,13 +138,21 @@
       if (calm) { at = (at + step + list.length) % list.length; show(); return; }
       busy = true;
       var gone = c1.cloneNode(true); gone.className = "card"; gone.style.zIndex = 3; gone.setAttribute("aria-hidden", "true");
-      var v = $("video", gone), live = $("video", c1); if (v && live) v.remove();
+      var v = $("video", gone), live = $("video", c1); if (v && live) {
+        /* leave the frame that was playing on the card as it flies off */
+        if (live.readyState > 1 && live.videoWidth) {
+          var shot = make("canvas"); shot.width = live.videoWidth; shot.height = live.videoHeight;
+          try { shot.getContext("2d").drawImage(live, 0, 0); v.parentNode.insertBefore(shot, v); } catch (e) { $(".win", gone).classList.remove("on"); }
+        } else $(".win", gone).classList.remove("on");
+        v.remove();
+      }
       var start = getComputedStyle(c1).transform;
       cards.appendChild(gone);
       c1.style.transform = "";
       at = (at + step + list.length) % list.length; show();
       var dir = from || (step > 0 ? -1 : 1);
-      gone.animate([{ transform: start === "none" ? "none" : start }, { transform: "translate(" + dir * 135 + "%,-6%) rotate(" + dir * 20 + "deg)", opacity: 0.9 }], { duration: 380, easing: "cubic-bezier(.4,0,.8,.6)" }).finished.then(end, end);
+      var wide = innerWidth >= 760; /* on a wide screen the text sits beside the cards, so fade before reaching it */
+      gone.animate([{ transform: start === "none" ? "none" : start }, { transform: "translate(" + dir * (wide ? 42 : 135) + "%,-6%) rotate(" + dir * (wide ? 11 : 20) + "deg)", opacity: wide ? 0 : 0.9 }], { duration: wide ? 300 : 380, easing: "cubic-bezier(.4,0,.8,.6)" }).finished.then(end, end);
       c1.animate([{ transform: "rotate(6deg) translate(5%,1%) scale(.97)" }, { transform: "none" }], { duration: 420, easing: "cubic-bezier(.2,.9,.25,1.2)" });
       function end() { gone.remove(); busy = false; }
     }

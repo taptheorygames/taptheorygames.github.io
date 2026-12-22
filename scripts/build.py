@@ -15,12 +15,26 @@ Usage: python3 scripts/build.py
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
+import re
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def fresh(page: str) -> str:
+    """Tag the style, script and gameplay loops with a short hash of their
+    contents, so a returning visitor never sees a new page with old files."""
+    def tag(m: re.Match) -> str:
+        f = ROOT / m.group(1).lstrip("/")
+        if not f.is_file():
+            return m.group(0)
+        return f"{m.group(1)}?v={hashlib.sha256(f.read_bytes()).hexdigest()[:8]}{m.group(2)}"
+    return re.sub(r'(/assets/(?:studio\.(?:css|js)|media/[\w-]+/play\.(?:mp4|webp)))(["&])', tag, page)
+
 DATA_PATH = ROOT / "data" / "games.json"
 
 APPLE_SVG = (
@@ -152,8 +166,7 @@ def tile(g: dict, studio: dict, big: bool = False) -> str:
     return f"""
     <article class="tile{' big' if big else ''}" data-moods="{e(' '.join(g['moods']))}">
       <a class="look" href="/{e(g['slug'])}/">{window(g)}<h3>{e(g['shortTitle'])}</h3></a>
-      <p>{e(g['tagline'])}</p>
-      {'<p class="start">' + e(g['start']) + '</p>' if big else ''}
+      <p>{e(g['tagline'])}</p>{'<p class="start">' + e(g['start']) + '</p>' if big else ''}
       {store_button(g, studio, 'small', 'App Store') if g['status'] == 'live' else ''}
     </article>"""
 
@@ -723,15 +736,15 @@ def main() -> None:
     studio = payload["studio"]
     games = [defaults(g) for g in payload["games"]]
 
-    (ROOT / "index.html").write_text(render_home(studio, games), encoding="utf-8")
+    (ROOT / "index.html").write_text(fresh(render_home(studio, games)), encoding="utf-8")
     for g in games:
         d = ROOT / g["slug"]
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(render_game_page(g, studio, games), encoding="utf-8")
-    (ROOT / "support.html").write_text(render_support_hub(studio, games), encoding="utf-8")
+        (d / "index.html").write_text(fresh(render_game_page(g, studio, games)), encoding="utf-8")
+    (ROOT / "support.html").write_text(fresh(render_support_hub(studio, games)), encoding="utf-8")
     (ROOT / "press").mkdir(exist_ok=True)
-    (ROOT / "press" / "index.html").write_text(render_press_page(studio, games), encoding="utf-8")
-    (ROOT / "404.html").write_text(render_404(studio, games), encoding="utf-8")
+    (ROOT / "press" / "index.html").write_text(fresh(render_press_page(studio, games)), encoding="utf-8")
+    (ROOT / "404.html").write_text(fresh(render_404(studio, games)), encoding="utf-8")
     (ROOT / "sitemap.xml").write_text(render_sitemap(studio, games), encoding="utf-8")
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {studio['url'].rstrip('/')}/sitemap.xml\n", encoding="utf-8"

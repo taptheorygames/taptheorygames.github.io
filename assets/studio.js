@@ -328,20 +328,21 @@
         p[k] += v[k] * dt;
         if (p[k] < 0) { p[k] = 0; v[k] *= -0.22; } else if (p[k] > max) { p[k] = max; v[k] *= -0.22; }
         if (hits()) {
-          if (k === "x") p.x = v.x > 0 ? was : shelf.x + shelf.w;
-          else p.y = v.y > 0 ? shelf.y - S : shelf.y + shelf.h;
+          /* rest against the side it came from */
+          var near = (k === "x" ? shelf.x : shelf.y) - S, far = k === "x" ? shelf.x + shelf.w : shelf.y + shelf.h;
+          p[k] = was <= near + 0.01 ? near : was >= far - 0.01 ? far : was;
           v[k] *= -0.22;
         }
         if (Math.abs(p[k] - was) > 0.12) still = false;
       });
       if (!won && p.x < 52 && p.y < 56) {
         won = true; el.classList.add("won");
-        say("Ding. " + (turns < 4 ? "Three turns, very tidy." : "Got there in " + turns + ".") + " There are 200 more rooms.");
+        say("Ding. " + (turns < 3 ? "Two turns, very tidy." : "Got there in " + turns + ".") + " There are 200 more rooms.");
       }
       return still;
     }
     function loop(now) {
-      var dt = Math.min(0.032, (now - last) / 1000), idle; last = now; idle = step(dt); put();
+      var dt = Math.max(0, Math.min(0.032, (now - last) / 1000)), idle; last = now; idle = step(dt); put();
       if (idle && ++quiet > 6) { run = false; return; }
       if (!idle) quiet = 0;
       requestAnimationFrame(loop);

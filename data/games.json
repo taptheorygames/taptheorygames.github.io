@@ -496,32 +496,33 @@
       "appStoreId": "6838557057",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "First chapter and the Daily Stone included",
+      "priceSummary": "First 25 islands included",
       "craftStats": [
-        "200 floating islands",
-        "20 chapters",
-        "Daily Stone"
+        "240 floating islands",
+        "24 chapters",
+        "Avalanche mode"
       ],
       "accent": "#d9a554",
       "featured": false,
       "summary": "Giant dominoes on floating islands. Find the one push that knocks over everything and lights every rune.",
       "storyParagraphs": [
         "A stone falls exactly as far as it is tall and knocks over whatever it lands on. Line up one clean push and the chain ripples across the whole island.",
-        "There are 200 islands across 20 chapters, with stones that turn, roll and leap, and a new Daily Stone every day."
+        "There are 240 islands across 24 chapters, with stones that turn, roll, leap and grow. In Avalanche you get one push per field, and you bring down as many stones as you can."
       ],
       "highlights": [
-        "200 isometric islands across 20 chapters",
+        "240 floating islands in 24 chapters, now in 3D",
         "one simple falling rule that builds into huge domino chains",
-        "turnstones, rollstones, skystones, sunstones, and deep runes",
-        "a new Daily Stone every day and a logbook of your best chains"
+        "turnstones, rollstones, skystones, sunstones, vinestones and sleepers",
+        "Avalanche: five fields, one push each",
+        "a new Daily Stone every day with the full game"
       ],
       "pills": [
-        "200 islands",
-        "Daily Stone",
+        "240 islands",
+        "Avalanche",
         "No ads",
         "Plays offline"
       ],
-      "fairDealNote": "The first chapter and the Daily Stone are included. One optional purchase opens all 200 islands. No ads.",
+      "fairDealNote": "The first 25 islands and an Avalanche run every day are included. One optional purchase opens all 240 islands, the Daily Stone and unlimited Avalanche. No ads.",
       "privacyPath": "/runefall/privacy/",
       "supportPath": "/runefall/support/",
       "icon": "/assets/media/runefall/icon.webp",
@@ -530,27 +531,27 @@
       "screenshots": [
         {
           "src": "/assets/media/runefall/shot-1.webp",
-          "caption": "One push starts the chain"
+          "caption": "One push, twelve stones"
         },
         {
           "src": "/assets/media/runefall/shot-2.webp",
-          "caption": "Ignite every rune across the island"
+          "caption": "Turnstones bend the chain"
         },
         {
           "src": "/assets/media/runefall/shot-3.webp",
-          "caption": "Master rollstones and basalt blocks"
+          "caption": "Rollstones keep going"
         },
         {
           "src": "/assets/media/runefall/shot-4.webp",
-          "caption": "Leap gaps with skystones"
+          "caption": "Skystones leap over flowers"
         },
         {
           "src": "/assets/media/runefall/shot-5.webp",
-          "caption": "Clean par clears and chain scores"
+          "caption": "Avalanche: one push per field"
         },
         {
           "src": "/assets/media/runefall/shot-6.webp",
-          "caption": "20 chapters of floating islands"
+          "caption": "The last island"
         }
       ],
       "rule": "A stone falls exactly as far as it is tall. Line up one push so it wakes every rune.",
@@ -560,9 +561,9 @@
       "firstMinute": [
         "Push one stone. It lands on the next one.",
         "The next one lands on three more.",
-        "Chain of fourteen. You planned that. Mostly."
+        "The whole island goes. You planned that. Mostly."
       ],
-      "start": "The first chapter and the Daily Stone are included. One purchase opens all 200 islands."
+      "start": "The first 25 islands and an Avalanche run every day are included. One purchase opens all 240 islands."
     },
     {
       "slug": "lighthouse-keeper",

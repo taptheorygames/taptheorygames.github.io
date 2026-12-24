@@ -414,33 +414,34 @@
       "appStoreId": "6840025324",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "Levels 1 to 15 included",
+      "priceSummary": "First 30 levels included",
       "craftStats": [
-        "110 classroom levels",
-        "instant retries",
+        "150 classroom levels",
+        "new answers on every retry",
         "notes home"
       ],
       "accent": "#e06452",
       "featured": false,
       "summary": "Teacher gives you one tiny instruction at a time. It sounds easy until the button is lying, the substitute is lying and Dylan is shouting from the back row.",
       "storyParagraphs": [
-        "\"Tap the green button.\" Easy. \"Now do nothing.\" Somehow much harder than it sounds.",
-        "Then the lying Substitute walks in, the Principal takes over the intercom, and Dylan gives terrible advice from the back row.",
-        "One slip sends you straight back to the start. Slip badly enough and Teacher writes a note home that you can share."
+        "\"Tap the green button.\" Easy, except the green one says RED. \"Now do nothing.\" Somehow much harder than it sounds.",
+        "Then the Substitute turns up and means the opposite of every word, the Principal overrules everyone, and Dylan shouts terrible advice from the back row.",
+        "One slip sends you back to the start of the level, and the answers change, so you can't learn them by heart. Slip badly enough and Teacher writes a note home that you can share."
       ],
       "highlights": [
-        "110 levels across ten grades, with 48 kinds of instruction",
-        "A lying Substitute, an overruling Principal and Dylan's bad advice",
-        "Instant restarts, so you fail, laugh and go again",
-        "Notes home you can share when it all goes wrong"
+        "150 levels in 15 classrooms, with 67 kinds of instruction",
+        "A backwards Substitute, an overruling Principal and Dylan's bad advice",
+        "Summer School: mirror writing, two orders at once and a tide that washes the words away",
+        "Pop Quiz, a new Detention every day, merits, a prize cupboard and class photos",
+        "Made for iPhone, iPhone Duo and iPad"
       ],
       "pills": [
-        "110 levels",
+        "150 levels",
         "Notes you can share",
         "No ads",
         "Plays offline"
       ],
-      "fairDealNote": "Levels 1 to 15, Pop Quiz and the Daily Detention are included. One optional purchase opens all 110 levels. No ads and no account.",
+      "fairDealNote": "The first 30 levels, Pop Quiz and Detention are included. One optional purchase opens all 150 levels and three more teachers. No ads and no account.",
       "privacyPath": "/one-job/privacy/",
       "supportPath": "/one-job/support/",
       "icon": "/assets/media/one-job/icon.webp",
@@ -449,7 +450,7 @@
       "screenshots": [
         {
           "src": "/assets/media/one-job/shot-1.webp",
-          "caption": "Watch out when the Substitute walks in"
+          "caption": "The green one says RED"
         },
         {
           "src": "/assets/media/one-job/shot-2.webp",
@@ -457,11 +458,11 @@
         },
         {
           "src": "/assets/media/one-job/shot-3.webp",
-          "caption": "Shareable notes sent home by Teacher"
+          "caption": "The Substitute means the opposite"
         },
         {
           "src": "/assets/media/one-job/shot-4.webp",
-          "caption": "The Principal overrules everything"
+          "caption": "Wait until Teacher turns around"
         },
         {
           "src": "/assets/media/one-job/shot-5.webp",
@@ -469,7 +470,7 @@
         },
         {
           "src": "/assets/media/one-job/shot-6.webp",
-          "caption": "Earn top marks across 110 levels"
+          "caption": "150 levels, up to Summer School"
         }
       ],
       "rule": "Teacher tells you to do one tiny thing. Do exactly that thing. Nothing else.",
@@ -479,9 +480,9 @@
       "firstMinute": [
         "Tap the green button. Fine.",
         "Now do nothing. Your thumb disagrees.",
-        "A substitute walks in and starts lying to you."
+        "Teacher turns around. There is a biscuit."
       ],
-      "start": "Levels 1 to 15 are included. One purchase opens all 110."
+      "start": "The first 30 levels are included. One purchase opens all 150."
     },
     {
       "slug": "runefall",
@@ -1180,45 +1181,56 @@
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "First 10 courtyards included",
+      "priceSummary": "First 20 levels included",
       "accent": "#e8a849",
-      "summary": "A small shadow in a very sunny place. Swing the sun around each courtyard and build a path out of shade.",
+      "summary": "A small shadow in a very sunny place. Drag the sun around each courtyard and every shadow swings with it, until there's a dark way across.",
       "storyParagraphs": [
-        "Umbra is a shadow spirit who can only step where shade falls. Swipe around the courtyard to move the sun, and pillars and walls throw new bridges of shadow.",
-        "There are 60 courtyards in six chapters, with obelisks to push, water basins, bronze plates, braziers and tiles that crumble behind you."
+        "Umbra is the last shadow, and one step into the light would burn it. Drag the sun and pillars and walls throw new paths of shade across the courtyard.",
+        "There are 100 levels in ten chapters, with stones to push, fires that burn the shade away, floors that hold only once, sunblooms, moon wells, and Dusk, who copies every step.",
+        "Tonight brings a new puzzle every night. In Sunchase the sun never stops, so neither can you."
       ],
       "highlights": [
-        "Move the sun itself to draw paths of shadow",
-        "60 courtyards across six painted chapters",
-        "Obelisks to push, bronze seals, braziers and crumbling floors",
-        "The first 10 courtyards are included"
+        "Drag the sun itself and watch the shadows move",
+        "100 levels across ten painted chapters",
+        "Tonight: a new puzzle every night",
+        "Sunchase: stay in the shade while the sun keeps moving",
+        "Nine looks for Umbra, earned with stars",
+        "Made for iPhone, iPhone Duo and iPad"
       ],
       "pills": [
-        "60 courtyards",
-        "Six chapters",
+        "100 levels",
+        "Ten chapters",
         "No ads",
         "Plays offline"
       ],
-      "fairDealNote": "The first 10 courtyards are included. One optional purchase opens all 60. No ads.",
+      "fairDealNote": "The first 20 levels, the nightly puzzle and Sunchase are included. One optional purchase opens all 100 levels and unlimited hints. No ads.",
       "privacyPath": "/solstice/privacy/",
       "supportPath": "/solstice/support/",
       "icon": "/assets/media/solstice/icon.webp",
       "screenshots": [
         {
           "src": "/assets/media/solstice/shot-1.webp",
-          "caption": "Painted art: the Outer Courtyard"
+          "caption": "Drag the sun, move the shadows"
         },
         {
           "src": "/assets/media/solstice/shot-2.webp",
-          "caption": "Painted art: the Stone Garden"
+          "caption": "Push stones to carry their shade"
         },
         {
           "src": "/assets/media/solstice/shot-3.webp",
-          "caption": "Painted art: the Ember Halls"
+          "caption": "Fires burn the shade away"
         },
         {
           "src": "/assets/media/solstice/shot-4.webp",
-          "caption": "Painted art: the Moon Gate"
+          "caption": "The Moon Gate, between day and night"
+        },
+        {
+          "src": "/assets/media/solstice/shot-5.webp",
+          "caption": "Sunflowers close in the dark"
+        },
+        {
+          "src": "/assets/media/solstice/shot-6.webp",
+          "caption": "Sunchase: the sun never stops"
         }
       ],
       "appStoreId": "6838477633",
@@ -1229,15 +1241,15 @@
         "think"
       ],
       "firstMinute": [
-        "Swipe. The sun slides round the sky.",
+        "Drag. The sun slides round the sky.",
         "A shadow stretches over the gap. Walk on it.",
         "Now something is in the light that shouldn't be."
       ],
-      "start": "The first chapter, 10 courtyards, is included. One purchase opens all 60.",
+      "start": "The first 20 levels are included. One purchase opens all 100.",
       "craftStats": [
-        "60 courtyards",
-        "Six chapters",
-        "No ads"
+        "100 levels",
+        "Ten chapters",
+        "A new puzzle every night"
       ]
     },
     {

@@ -470,7 +470,7 @@ def render_game_page(g: dict, studio: dict, all_games: list[dict]) -> str:
     facts = [
         ("Good for", ", ".join(m["label"].lower() for m in studio.get("moods", []) if m["id"] in g["moods"]).capitalize()),
         ("Kind of game", g["categoryLabel"]),
-        ("Plays on", "iPhone" if live else "Coming to iPhone"),
+        ("Plays on", g.get("playsOn", "iPhone") if live else "Coming to iPhone"),
         ("Age rating", g["ageRating"]),
     ]
     facts_html = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in facts if b)
@@ -520,7 +520,7 @@ def render_game_page(g: dict, studio: dict, all_games: list[dict]) -> str:
     </div>
   </section>
   <aside class="droid" hidden>
-    <div class="wrap"><p><strong>You're on Android, and this game is only on iPhone.</strong> You can share it with someone who has one.</p></div>
+    <div class="wrap"><p><strong>You're on Android, and this game is only on {'iPhone and iPad' if 'iPad' in g.get('playsOn', '') else 'iPhone'}.</strong> You can share it with someone who has one.</p></div>
   </aside>
 {minute}
   <section class="shots" aria-label="Pictures from {e(g['title'])}">

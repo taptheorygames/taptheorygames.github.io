@@ -18,6 +18,7 @@ These fields in `data/games.json` are optional. `defaults()` in `scripts/build.p
 - `moods`: which mood buttons show it (`calm`, `think`, `rage`, `mystery`, `hands`, `kid`)
 - `tagline`, `rule`, `firstMinute`: how it feels, what you do, and the first three things that happen
 - `start`: what's included before the one-time purchase
+- `playsOn`: the devices, when a game runs on more than iPhone
 - A gameplay loop at `assets/media/<slug>/play.mp4` (silent, 560 px wide, 30 fps) with its first frame at `play.webp`. It is picked up by itself
 
 In `studio`, `homeOrder` sets the order of the deck and the wall, and `bands` picks the games with a playable taste.

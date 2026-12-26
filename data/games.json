@@ -1772,7 +1772,7 @@
       "slug": "unbolt",
       "title": "UNBOLT: Nuts & Bolts",
       "shortTitle": "UNBOLT",
-      "tagline": "Like taking things apart, without the lecture.",
+      "tagline": "Take it apart. Put it on your shelf.",
       "status": "live",
       "categories": [
         "puzzles"
@@ -1781,31 +1781,34 @@
       "appStoreId": "6841930279",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "No forced adverts",
+      "priceSummary": "First 25 stages included",
       "craftStats": [
-        "No timers",
-        "60 parts to collect",
-        "One thumb"
+        "120 stages",
+        "24 machines",
+        "No timers"
       ],
       "accent": "#f0be5b",
-      "summary": "A quiet workbench full of plates and coloured bolts. Take the machine apart one bolt at a time.",
+      "summary": "Unscrew the coloured bolts, sort them into trays and strip a machine down to nothing. Then see it whole again on your own shelf.",
       "storyParagraphs": [
-        "Unscrew coloured bolts into matching trays, drop the plates and strip each machine down to its bare frame. It takes one thumb, and nothing is timed.",
-        "If there's no matching tray, the bolt waits in the overflow dish. Don't let it fill up. Later boards add sliding shutters, stacked bolts and brass bridges."
+        "A pocket radio, a typewriter, an espresso machine, a jukebox, a tin robot. Take out the bolts, drop the plates and look at what's underneath. It takes one thumb, and nothing is timed.",
+        "Three bolts of one colour fill a tray. A bolt with no tray yet waits in the dish, and the dish mustn't fill up. The next trays are always shown, so you can plan.",
+        "Later boards bring sliding doors, nuts on top of bolts, wires, rust, turning discs and taped bolts."
       ],
       "highlights": [
-        "Tap a bolt to unscrew it. It flies to the tray of its colour.",
-        "Three bolts fill a tray. Fill trays to clear the board.",
-        "No matching tray? The bolt waits in the overflow dish. Don't let it fill up.",
-        "Plates drop when their last bolt comes out, uncovering what's underneath."
+        "120 stages in 12 chapters, each with three stars to win",
+        "24 machines to take apart and collect on your shelf",
+        "A new board every day",
+        "The next trays are shown in order, so you can plan instead of guess",
+        "Three tools for when you're stuck: one more tray, a cleared dish or any bolt you like",
+        "Made for iPhone, iPhone Duo and iPad"
       ],
       "pills": [
+        "120 stages",
         "No timers",
         "No forced adverts",
-        "60 parts to collect",
         "Plays offline"
       ],
-      "fairDealNote": "There are no forced adverts. You can choose to watch one for a bonus. The Master Workbench purchase removes ads and adds a sixth slot, and there are other optional purchases in the app.",
+      "fairDealNote": "The first 25 stages and the daily board are included. One purchase, the Master Workbench, opens all 120 stages and 240 extra boards, adds a sixth slot to the dish and removes the ads. A video only plays when you choose one. Tools, parts and two workbenches can also be bought, and none of them is needed to finish the game. If you had UNBOLT before version 2.0, every stage stays open for you.",
       "privacyPath": "/unbolt/privacy/",
       "supportPath": "/unbolt/support/",
       "icon": "/assets/media/unbolt/icon.webp",
@@ -1814,7 +1817,7 @@
       "screenshots": [
         {
           "src": "/assets/media/unbolt/shot-1.webp",
-          "caption": "Tap a bolt to unscrew it"
+          "caption": "Take a tin robot apart"
         },
         {
           "src": "/assets/media/unbolt/shot-2.webp",
@@ -1822,18 +1825,22 @@
         },
         {
           "src": "/assets/media/unbolt/shot-3.webp",
-          "caption": "Later boards get trickier"
+          "caption": "The disc turns with every bolt"
+        },
+        {
+          "src": "/assets/media/unbolt/shot-4.webp",
+          "caption": "24 machines for your shelf"
         },
         {
           "src": "/assets/media/unbolt/shot-5.webp",
-          "caption": "Collect parts for the display shelf"
+          "caption": "All taken apart, then whole again"
         },
         {
           "src": "/assets/media/unbolt/shot-6.webp",
-          "caption": "Clear every plate"
+          "caption": "120 stages in 12 chapters"
         }
       ],
-      "rule": "Tap a bolt, fill a tray, and drop the plates one by one.",
+      "rule": "Tap a bolt, fill a tray, and don't let the dish fill up.",
       "moods": [
         "hands",
         "calm"
@@ -1841,9 +1848,10 @@
       "firstMinute": [
         "Tap a bolt. It spins out.",
         "Three the same, and the tray is gone.",
-        "The last plate drops. Very satisfying."
+        "The last plate drops. The radio is in pieces."
       ],
-      "start": "On iPhone, with no forced adverts. The Master Workbench purchase adds an extra slot."
+      "start": "The first 25 stages are included. One purchase opens all 120.",
+      "playsOn": "iPhone, iPhone Duo and iPad"
     }
   ]
 }

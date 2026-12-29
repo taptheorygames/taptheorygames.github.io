@@ -225,7 +225,6 @@ def render_footer(studio: dict) -> str:
       <p class="social">
         <a href="{e(soc['instagram']['url'])}" target="_blank" rel="noopener">{INSTAGRAM_SVG}<span>Instagram</span></a>
         <a href="{e(soc['youtube']['url'])}" target="_blank" rel="noopener">{YOUTUBE_SVG}<span>YouTube</span></a>
-        <!-- The TikTok account is being renamed. When it is, update studio.socials.tiktok in data/games.json and rebuild. -->
         <a href="{e(soc['tiktok']['url'])}" target="_blank" rel="noopener">{TIKTOK_SVG}<span>TikTok</span></a>
         <a href="mailto:{e(studio['email'])}">{MAIL_SVG}<span>Email</span></a>
       </p>

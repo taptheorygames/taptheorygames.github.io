@@ -42,6 +42,7 @@
       "bellwether",
       "runefall",
       "over-easy",
+      "trust-issues",
       "stillwell",
       "case-of-the-day",
       "last-bag-out",
@@ -797,53 +798,75 @@
       "title": "Trust Issues: Troll Swipe Maze",
       "shortTitle": "Trust Issues",
       "tagline": "1,000 rooms that lie to you.",
-      "status": "hidden",
+      "status": "live",
       "categories": [
         "rage"
       ],
       "categoryLabel": "Rage & Arcade",
-      "releaseDate": "Coming Soon",
-      "ageRating": "4+",
-      "priceSummary": "Rooms 1–200 included · Optional full unlock",
+      "releaseDate": "Out Now",
+      "ageRating": "9+",
+      "priceSummary": "First 20 rooms included",
       "accent": "#4cd4a9",
-      "summary": "Swipe to dash until you hit a wall — except some walls are fake, some exits have spikes, the tutorial arrows are outdated, and the victory screen has teeth.",
+      "summary": "Swipe to the exit. Simple, if everyone told the truth. Some walls are fake, some exits bite, and the helpful robot only tells the truth some of the time.",
       "storyParagraphs": [
-        "Swipe to dash until you hit a wall. Simple enough — except some walls are fake, some exits are spiked, the tutorial arrows are left over from an older build, and even the victory screen has teeth.",
-        "PATCH, your relentlessly cheerful UX support assistant, is always here to help. Probably."
+        "Swipe to dash until something stops you. Reach the exit. Simple, except that walls can be painted on, exits can bite, and even the \"Room cleared\" card can have teeth.",
+        "PATCH, your helpful robot, gives you a tip in every room. Watch the eyes: when PATCH looks away, it is a lie."
       ],
       "highlights": [
-        "1,000 devious swipe-maze rooms packed with unexpected twists",
-        "Fake walls, spiked exits, unreliable UI, and treacherous win screens",
-        "Commentary from PATCH, your suspiciously cheerful UX assistant",
-        "200 rooms on iPhone and completely offline"
+        "120 planned rooms on 12 floors, each floor with a new trick",
+        "880 more rooms in the Archive, every one checked solvable",
+        "A new daily room, floor races and 12 cubes to wear",
+        "Drop your own Pause button into the maze as a wall",
+        "Made for iPhone, iPhone Duo and iPad"
       ],
       "pills": [
-        "Rooms 1–200 included",
         "1,000 rooms",
-        "Offline play"
+        "A new daily room",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "Rooms 1–200 are included. One optional purchase unlocks all 1,000 rooms permanently.",
+      "fairDealNote": "The first 20 rooms and the daily room are included. One optional purchase opens all 1,000 rooms and 4 more cubes for good. A second, smaller purchase skips the room you are in, once, and you never need it. No ads and no account.",
       "privacyPath": "/trust-issues/privacy/",
       "supportPath": "/trust-issues/support/",
       "icon": "/assets/media/trust-issues/icon.webp",
       "screenshots": [
         {
           "src": "/assets/media/trust-issues/shot-1.webp",
-          "caption": "Nothing in this maze plays fair"
+          "caption": "One exit is lying"
         },
         {
           "src": "/assets/media/trust-issues/shot-2.webp",
-          "caption": "PATCH is here to 'help'"
+          "caption": "Watch the eyes"
         },
         {
           "src": "/assets/media/trust-issues/shot-3.webp",
-          "caption": "Question every wall and arrow"
+          "caption": "Drop PAUSE as a wall"
         },
         {
           "src": "/assets/media/trust-issues/shot-4.webp",
-          "caption": "1,000 hand-built troll rooms"
+          "caption": "Even winning bites"
         }
-      ]
+      ],
+      "appStoreId": "6840248020",
+      "craftStats": [
+        "1,000 rooms",
+        "12 floors",
+        "One lying robot"
+      ],
+      "rule": "Swipe to dash, reach the exit, and check who you're trusting.",
+      "moods": [
+        "rage",
+        "think"
+      ],
+      "firstMinute": [
+        "Swipe. The cube dashes until something stops it.",
+        "PATCH gives you a tip. Watch the eyes.",
+        "That exit had teeth."
+      ],
+      "start": "The first 20 rooms and the daily room are included. One purchase opens all 1,000.",
+      "playsOn": "iPhone, iPhone Duo and iPad",
+      "pressIcon": "/assets/media/trust-issues/icon-512.png",
+      "qrCode": "/assets/media/trust-issues/qr.svg"
     },
     {
       "slug": "dont-lift",

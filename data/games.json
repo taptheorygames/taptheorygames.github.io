@@ -483,7 +483,8 @@
         "Now do nothing. Your thumb disagrees.",
         "Teacher turns around. There is a biscuit."
       ],
-      "start": "The first 30 levels are included. One purchase opens all 150."
+      "start": "The first 30 levels are included. One purchase opens all 150.",
+      "playsOn": "iPhone, iPhone Duo and iPad"
     },
     {
       "slug": "runefall",
@@ -565,7 +566,8 @@
         "The next one lands on three more.",
         "The whole island goes. You planned that. Mostly."
       ],
-      "start": "The first 25 islands and an Avalanche run every day are included. One purchase opens all 240 islands."
+      "start": "The first 25 islands and an Avalanche run every day are included. One purchase opens all 240 islands.",
+      "playsOn": "iPhone, iPhone Duo and iPad"
     },
     {
       "slug": "lighthouse-keeper",
@@ -1078,45 +1080,54 @@
       "categoryLabel": "Deep-Sea Physics Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "First 10 puzzles included",
+      "priceSummary": "First 20 levels included",
       "accent": "#5ff2ff",
-      "summary": "Arrange coral, currents and bubbles, press go and watch a glowing pearl find its way into the clam.",
+      "summary": "Place coral, currents and bubbles in the dark, press play, and guide a glowing pearl home.",
       "storyParagraphs": [
-        "A glowing pearl sinks through the water. Place coral ramps, current jets, bubble lifts and pufferfish on the glowing rings, turn them, then press go and watch it roll, bounce and drift into its clam.",
-        "There are 100 puzzles across ten deep-sea zones, and each zone brings something new, from kelp and whirlpools to jellyfish and volcanic vents."
+        "The reef is dark and your pearl is the light. Put coral ramps, ledges, currents, bubble lifts, pufferfish and flip shells on the glowing rings, then let the pearl go. When it rides a bubble, one tap sets it free.",
+        "There are 120 levels in 12 places, each with its own look and music. Every place ends with a pearl rain: many pearls, one build."
       ],
       "highlights": [
-        "Calm, glowing deep-sea physics with a press-GO payoff",
-        "100 puzzles across ten zones, each with its own look and sound",
-        "Three stars per level: reach the clam, light every anemone, solve at par",
-        "Zero timers and completely offline"
+        "120 levels in 12 places, each with its own look and music",
+        "A new daily dive, with a pearl for your necklace",
+        "Twelve sea friends that wake up as you earn stars",
+        "See where the pearl will go first, and the path of your last try",
+        "Made for iPhone, iPhone Duo and iPad"
       ],
       "pills": [
-        "100 puzzles",
-        "Ten zones",
+        "120 levels",
+        "12 places",
         "No ads",
         "Plays offline"
       ],
-      "fairDealNote": "The first 10 puzzles are included. One optional purchase opens all 100. No ads.",
+      "fairDealNote": "The first 20 levels and the daily dive are included. One optional purchase opens all 120 levels for good. No ads, no account and no timers.",
       "privacyPath": "/glowtide/privacy/",
       "supportPath": "/glowtide/support/",
       "icon": "/assets/media/glowtide/icon.webp",
       "screenshots": [
         {
           "src": "/assets/media/glowtide/shot-1.webp",
-          "caption": "Guide the glowing pearl home"
+          "caption": "See where the pearl will go"
         },
         {
           "src": "/assets/media/glowtide/shot-2.webp",
-          "caption": "Place parts on glowing rings"
+          "caption": "Tap the bubble to set it free"
         },
         {
           "src": "/assets/media/glowtide/shot-3.webp",
-          "caption": "Whirlpools, jellyfish and pufferfish"
+          "caption": "Many pearls, one build"
         },
         {
           "src": "/assets/media/glowtide/shot-4.webp",
-          "caption": "Ten deep-sea zones"
+          "caption": "120 levels in 12 places"
+        },
+        {
+          "src": "/assets/media/glowtide/shot-5.webp",
+          "caption": "Wake twelve sea friends"
+        },
+        {
+          "src": "/assets/media/glowtide/shot-6.webp",
+          "caption": "A pearl for your necklace, every day"
         }
       ],
       "appStoreId": "6839603149",
@@ -1129,15 +1140,16 @@
       ],
       "firstMinute": [
         "Drop a coral ramp on a glowing ring.",
-        "Press go. The pearl sinks, rolls and glows.",
+        "Press play. The pearl sinks, rolls and glows.",
         "So close. Move the ramp one notch."
       ],
-      "start": "The first 10 puzzles are included. One purchase opens all 100.",
+      "start": "The first 20 levels and the daily dive are included. One purchase opens all 120.",
       "craftStats": [
-        "100 puzzles",
-        "Ten zones",
-        "No ads"
-      ]
+        "120 levels",
+        "12 places",
+        "A new dive every day"
+      ],
+      "playsOn": "iPhone, iPhone Duo and iPad"
     },
     {
       "slug": "cradle-and-cog",
@@ -1273,7 +1285,8 @@
         "100 levels",
         "Ten chapters",
         "A new puzzle every night"
-      ]
+      ],
+      "playsOn": "iPhone, iPhone Duo and iPad"
     },
     {
       "slug": "astrolabe",
@@ -1287,51 +1300,61 @@
       "categoryLabel": "Calm Puzzle",
       "releaseDate": "Out Now",
       "ageRating": "4+",
-      "priceSummary": "With adverts, or one purchase removes them",
+      "priceSummary": "First 20 levels included",
       "accent": "#e6c36e",
-      "summary": "Swing a two-ended brass arm across the night sky and light every star before you reach the crown.",
+      "summary": "One brass arm, a gold end and a silver end. One stands still while the other swings. Light every star and land on the crown.",
       "storyParagraphs": [
-        "Swing the arm of your brass astrolabe around its anchor, swap which end is holding on and light every star on the chart before you reach the crown.",
-        "There are 50 levels across five painted night skies, with warp lenses, sun and moon rules and a Daily Puzzle."
+        "One brass arm, a gold end and a silver end. One of them stands still while the other swings. Swing across the board, light every star and land on the crown.",
+        "It takes a minute to learn. Then the floor turns to glass, the bridges begin to fold, and one swing changes everything."
       ],
       "highlights": [
-        "Satisfying pivot-and-swing geometry across celestial charts",
-        "50 hand-built levels in five painted night-sky chapters",
-        "Warp lenses, dual-end constraints, and a fresh Daily Puzzle",
-        "No account needed; progress stays on your phone"
+        "120 levels in eight chapters, from an old observatory to a grand orrery",
+        "A new puzzle each night, gentle on Monday and hardest on Sunday",
+        "Meteors: an endless mode where every swing costs one and every star gives some back",
+        "Windmill bridges, flywheels, lenses, comets, and an arm that grows and shrinks",
+        "Seven looks for your brass, earned with stars",
+        "Made for iPhone, iPhone Duo and iPad"
       ],
       "pills": [
-        "50 levels",
-        "Daily Puzzle",
-        "No account",
-        "Night skies"
+        "120 levels",
+        "A new puzzle each night",
+        "No ads",
+        "Plays offline"
       ],
-      "fairDealNote": "There are adverts between levels. One optional purchase removes them for good. No account.",
+      "fairDealNote": "The first 20 levels and the nightly puzzle are included. One optional purchase opens all 120 levels, Meteors and endless hints for good. No ads and no account. If you played Astrolabe before version 2.0, every level stays open for you.",
       "privacyPath": "/astrolabe/privacy/",
       "supportPath": "/astrolabe/support/",
       "icon": "/assets/media/astrolabe/icon.webp",
       "screenshots": [
         {
           "src": "/assets/media/astrolabe/shot-1.webp",
-          "caption": "Celestial brass charts"
+          "caption": "Swing the brass arm"
         },
         {
           "src": "/assets/media/astrolabe/shot-2.webp",
-          "caption": "Swing and swap pivots to ignite stars"
+          "caption": "Light every star"
         },
         {
           "src": "/assets/media/astrolabe/shot-3.webp",
-          "caption": "Bend routes through warp lenses"
+          "caption": "Land on the crown"
         },
         {
           "src": "/assets/media/astrolabe/shot-4.webp",
-          "caption": "Balance sun and moon constellations"
+          "caption": "120 levels, 8 skies"
+        },
+        {
+          "src": "/assets/media/astrolabe/shot-5.webp",
+          "caption": "Endless Meteors"
+        },
+        {
+          "src": "/assets/media/astrolabe/shot-6.webp",
+          "caption": "A new puzzle each night"
         }
       ],
       "appStoreId": "6838563257",
       "pressIcon": "/assets/media/astrolabe/icon-512.png",
       "qrCode": "/assets/media/astrolabe/qr.svg",
-      "rule": "Swing the arm, swap the end that's holding on, and light every star.",
+      "rule": "Swing the arm, plant the other end, and light every star.",
       "moods": [
         "think",
         "calm"
@@ -1341,12 +1364,13 @@
         "Swap ends, and now the other side swings.",
         "The last star lights and the chart glows."
       ],
-      "start": "All 50 levels are open, with adverts between them. One purchase removes them.",
+      "start": "The first 20 levels and the nightly puzzle are included. One purchase opens all 120.",
       "craftStats": [
-        "50 levels",
-        "Five night skies",
-        "Daily Puzzle"
-      ]
+        "120 levels",
+        "Eight skies",
+        "A new puzzle each night"
+      ],
+      "playsOn": "iPhone, iPhone Duo and iPad"
     },
     {
       "slug": "afterwing",
@@ -1496,46 +1520,56 @@
       ],
       "categoryLabel": "Daily Detective",
       "releaseDate": "Out Now",
-      "ageRating": "12+",
+      "ageRating": "13+",
       "priceSummary": "Training case and first three cases included",
       "accent": "#d9a452",
-      "summary": "Cosy detective cases in rainy harbour towns. Search the painted scene, question the suspects and make one accusation.",
+      "summary": "Someone is lying, and you get to prove it. Search a painted scene, talk to the suspects, catch the lie and make your accusation.",
       "storyParagraphs": [
-        "Each case takes about ten minutes and has its own hand-painted scene and cast of suspects, along the rainy cobbles of Port Vesper and Lantern Quay.",
-        "Search the room, compare every alibi, ask Sgt. Moss for a nudge if you need one, then make your single accusation."
+        "Every day opens a new case. Search a painted scene, talk to the suspects, catch the lie, then say who, how and why, and show the proof.",
+        "There are 42 cases in Port Vesper, Lantern Quay and the Frost Fair, each with its own scene, suspects and ending. Sergeant Moss helps when you are stuck."
       ],
       "highlights": [
-        "Bite-sized 10-minute detective mysteries with hand-painted scenes",
-        "Question colourful suspects in Port Vesper and Lantern Quay",
-        "Catch the contradiction and make one decisive accusation",
-        "Gentle hints from Sgt. Moss and offline ready"
+        "42 cases, each with its own painted scene, suspects and ending",
+        "The Line-Up: a new two-minute logic puzzle every day",
+        "Fingerprints, torn letters and photographs that need a closer look",
+        "Pick the line that isn't true and show the clue that proves it",
+        "Stars, ranks, trophies and a daily streak",
+        "Made for iPhone, iPhone Duo and iPad"
       ],
       "pills": [
-        "About 10 minutes a case",
-        "Painted scenes",
+        "42 cases",
+        "A daily logic puzzle",
         "No ads",
         "Plays offline"
       ],
-      "fairDealNote": "The training case and the first three cases are included. One optional purchase opens every case. No ads and no account.",
+      "fairDealNote": "The training case, your first three cases and every daily Line-Up are included. One optional purchase opens every case and endless Line-Ups. No ads and no account.",
       "privacyPath": "/case-of-the-day/privacy/",
       "supportPath": "/case-of-the-day/support/",
       "icon": "/assets/media/case-of-the-day/icon.webp",
       "screenshots": [
         {
           "src": "/assets/media/case-of-the-day/shot-1.webp",
-          "caption": "A new rainy-harbour case every day"
+          "caption": "Search the scene"
         },
         {
           "src": "/assets/media/case-of-the-day/shot-2.webp",
-          "caption": "Search hand-painted scenes for clues"
+          "caption": "Catch the lie"
         },
         {
           "src": "/assets/media/case-of-the-day/shot-3.webp",
-          "caption": "Question every suspect closely"
+          "caption": "Name the culprit"
         },
         {
           "src": "/assets/media/case-of-the-day/shot-4.webp",
-          "caption": "Catch the lie and make your accusation"
+          "caption": "A new puzzle every day"
+        },
+        {
+          "src": "/assets/media/case-of-the-day/shot-5.webp",
+          "caption": "42 cases to solve"
+        },
+        {
+          "src": "/assets/media/case-of-the-day/shot-6.webp",
+          "caption": "No ads. Plays offline"
         }
       ],
       "appStoreId": "6837189429",
@@ -1550,12 +1584,13 @@
         "Four people were in the station. One is lying.",
         "You get one accusation. Make it count."
       ],
-      "start": "The training case and the first three cases are included. One purchase opens them all.",
+      "start": "The training case, your first three cases and the daily Line-Up are included. One purchase opens them all.",
       "craftStats": [
-        "26 cases",
-        "About 10 minutes each",
+        "42 cases",
+        "The Line-Up, every day",
         "No ads"
-      ]
+      ],
+      "playsOn": "iPhone, iPhone Duo and iPad"
     },
     {
       "slug": "brimful",
@@ -1573,29 +1608,31 @@
       "ageRating": "4+",
       "priceSummary": "With adverts, or one purchase removes them",
       "craftStats": [
-        "100 glasses",
-        "20 trays",
+        "30 guests",
+        "150 glasses",
         "Daily Glass"
       ],
       "accent": "#f0be5b",
-      "summary": "The water is above the rim and holding. Every coin is worth more than the last, right up to the one that spills it all.",
+      "summary": "The glass is full to the brim and you have one more coin. Drop it, or ring the bell while it's still dry.",
       "storyParagraphs": [
-        "The water domes above the rim. Every coin sends out ripples, and one ripple too many spills the lot.",
-        "Ring the bell to serve the glass and bank your score, or risk one more for a bigger multiplier. Fizz, honey, oil, slush and tea all behave in their own way."
+        "Every guest wants a fuller glass than the last. Pick a coin, an ice cube, a cherry or a frog. Toss it in, or lower it slowly and let go just above the water. Watch the ripples, wait for the calm, and stop before it spills.",
+        "The fuller the glass, the more it pays. Serve a guest well and their wish comes true."
       ],
       "highlights": [
-        "100 hand-tuned glasses across 20 trays",
-        "An endless Marathon and a new Daily Glass every day",
-        "Seven vessels, from tumblers to teacups and stem glasses",
-        "Six liquids that behave differently: fizz, honey, oil, slush, tea and water"
+        "30 guests in six places, from the Corner Café to the Wishing Rooftop",
+        "150 glasses, each one checked to be possible",
+        "A new Daily Glass every day, and Endless for when you can't stop",
+        "Ten kinds of glass, and eight drinks that move in their own way",
+        "Sugar that melts, sponges that drink, and frogs that leap out",
+        "Made for iPhone, iPhone Duo and iPad"
       ],
       "pills": [
-        "100 glasses",
+        "150 glasses",
         "Daily Glass",
-        "Marathon mode",
+        "No timers",
         "Plays offline"
       ],
-      "fairDealNote": "There are adverts between trays, never during a glass. One optional purchase removes them for good. No account.",
+      "fairDealNote": "Every guest and every glass is included. There are adverts between guests, never while you fill a glass. One optional purchase turns them off for good and gives you a spare napkin with every guest. No account.",
       "privacyPath": "/brimful/privacy/",
       "supportPath": "/brimful/support/",
       "icon": "/assets/media/brimful/icon.webp",
@@ -1604,26 +1641,30 @@
       "screenshots": [
         {
           "src": "/assets/media/brimful/shot-1.webp",
-          "caption": "The glass is already full"
+          "caption": "Don't spill!"
         },
         {
           "src": "/assets/media/brimful/shot-2.webp",
-          "caption": "Got greedy"
+          "caption": "One more coin?"
         },
         {
           "src": "/assets/media/brimful/shot-3.webp",
-          "caption": "Honey behaves differently"
+          "caption": "Make their wish"
         },
         {
           "src": "/assets/media/brimful/shot-4.webp",
-          "caption": "Sugar melts and makes room"
+          "caption": "Frogs, ice and cherries"
         },
         {
           "src": "/assets/media/brimful/shot-5.webp",
-          "caption": "100 glasses to serve"
+          "caption": "30 guests, 150 glasses"
+        },
+        {
+          "src": "/assets/media/brimful/shot-6.webp",
+          "caption": "Lower it gently"
         }
       ],
-      "rule": "Tap to drop a coin. Ring the bell before it spills, or push your luck.",
+      "rule": "Toss it in or lower it gently. Ring the bell before it spills, or push your luck.",
       "moods": [
         "rage",
         "hands"
@@ -1633,7 +1674,8 @@
         "One more coin. It wobbles. It holds.",
         "One more. Oh no."
       ],
-      "start": "On iPhone with adverts between trays. One purchase removes them."
+      "start": "Every glass is included, with adverts between guests. One purchase removes them.",
+      "playsOn": "iPhone, iPhone Duo and iPad"
     },
     {
       "slug": "last-bag-out",

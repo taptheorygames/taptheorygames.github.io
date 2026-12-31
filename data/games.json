@@ -45,6 +45,7 @@
       "trust-issues",
       "stillwell",
       "case-of-the-day",
+      "traywreck",
       "last-bag-out",
       "glowtide",
       "solstice",
@@ -869,6 +870,90 @@
       "playsOn": "iPhone, iPhone Duo and iPad",
       "pressIcon": "/assets/media/trust-issues/icon-512.png",
       "qrCode": "/assets/media/trust-issues/qr.svg"
+    },
+    {
+      "slug": "traywreck",
+      "title": "Traywreck: Five-Star Fiasco",
+      "shortTitle": "Traywreck",
+      "tagline": "One tray. A hotel that wants you to drop it.",
+      "status": "live",
+      "categories": [
+        "rage"
+      ],
+      "categoryLabel": "Rage & Arcade",
+      "releaseDate": "Out Now",
+      "ageRating": "4+",
+      "priceSummary": "First 10 courses included",
+      "accent": "#e8b551",
+      "summary": "Carry one wobbling tower of cakes, cloches and teacups to the table. It sounds easy. The hotel has other plans.",
+      "storyParagraphs": [
+        "Welcome to a grand hotel where the chandeliers are loose, the cat steals the carpet and the critic is hoping for a disaster.",
+        "You are Barnaby, the waiter. Walk under the lean to keep the tower up, and hop, duck, stop or walk back. Every trap has an answer, but it won't tell you."
+      ],
+      "highlights": [
+        "60 short courses in six wings, from the lobby to a night shift in the dark, each wing with a boss",
+        "Three medals on every course: serve it, keep it whole, be fast",
+        "Race the ghost of your best run, or take on ten courses in a row",
+        "31 ways to crash, collected in a museum",
+        "Buttons that get stolen, swap places or fall on your head",
+        "Made for iPhone, iPhone Duo and iPad"
+      ],
+      "pills": [
+        "60 courses",
+        "Six wings",
+        "No ads",
+        "Plays offline"
+      ],
+      "fairDealNote": "The first 10 courses are included, boss and all. One optional purchase opens the other 50 for good. No ads, no subscription and no account.",
+      "privacyPath": "/traywreck/privacy/",
+      "supportPath": "/traywreck/support/",
+      "icon": "/assets/media/traywreck/icon.webp",
+      "screenshots": [
+        {
+          "src": "/assets/media/traywreck/shot-1.webp",
+          "caption": "Don't drop dinner"
+        },
+        {
+          "src": "/assets/media/traywreck/shot-2.webp",
+          "caption": "Everything is a trap"
+        },
+        {
+          "src": "/assets/media/traywreck/shot-3.webp",
+          "caption": "Never trust the cat"
+        },
+        {
+          "src": "/assets/media/traywreck/shot-4.webp",
+          "caption": "Hop, duck, balance"
+        },
+        {
+          "src": "/assets/media/traywreck/shot-5.webp",
+          "caption": "Dress for disaster"
+        },
+        {
+          "src": "/assets/media/traywreck/shot-6.webp",
+          "caption": "Then the lights go out"
+        }
+      ],
+      "appStoreId": "6843317576",
+      "craftStats": [
+        "60 courses",
+        "Six wings",
+        "31 ways to crash"
+      ],
+      "rule": "Walk under the lean, dodge the traps, and reach the table.",
+      "moods": [
+        "rage",
+        "hands"
+      ],
+      "firstMinute": [
+        "Hold right. The tower starts to lean.",
+        "Walk under it. Saved.",
+        "The cat has taken the carpet."
+      ],
+      "start": "The first 10 courses are included. One purchase opens all 60.",
+      "playsOn": "iPhone, iPhone Duo and iPad",
+      "pressIcon": "/assets/media/traywreck/icon-512.png",
+      "qrCode": "/assets/media/traywreck/qr.svg"
     },
     {
       "slug": "dont-lift",

@@ -299,11 +299,14 @@ dialog button{min-height:48px;padding:0 20px;border-radius:15px;background:#fff;
 /* visitors from our own videos see those games first */
 .begin{background:var(--paper);color:var(--text)}
 .begin .wrap{padding-block:14px 16px}
-.begin ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.begin a{display:grid;justify-items:center;gap:6px;text-align:center;text-decoration:none;font-weight:600;font-size:14px;line-height:1.2}
+.begin ul{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(76px,1fr);gap:6px;overflow-x:auto;scrollbar-width:none}
+.begin ul::-webkit-scrollbar{display:none}
+.begin a{display:grid;justify-items:center;gap:6px;text-align:center;text-decoration:none;font-weight:600;font-size:13px;line-height:1.2}
+.begin b{font-weight:inherit}
 .begin img{width:60px;height:60px;border-radius:15px}
 .begin p{font-weight:700;padding-bottom:10px}
-@media (min-width:760px){.begin a{display:flex;font-size:16px;text-align:left;min-height:64px}}
+@media (max-width:759px){.begin b{display:none}}
+@media (min-width:760px){.begin ul{grid-auto-columns:minmax(0,1fr);gap:8px}.begin a{display:flex;font-size:16px;text-align:left;min-height:64px}}
 
 /* shades */
 .band.flip,.tile,.shots{--bg:var(--panel)}

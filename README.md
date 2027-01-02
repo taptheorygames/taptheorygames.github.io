@@ -27,11 +27,11 @@ In `studio`, `homeOrder` sets the order of the deck and the wall, and `bands` pi
 
 Profile links on Instagram, TikTok and YouTube point at the hub with a source tag:
 
-- `https://taptheorygames.github.io/?src=instagram` → every App Store link uses `ct=instagram-web`
-- `?src=tiktok` → `ct=tiktok-web`, `?src=youtube` → `ct=youtube-web`
+- `https://taptheorygames.github.io/?src=instagram` → every App Store link uses `ct=instagram`
+- `?src=tiktok` → `ct=tiktok`, `?src=youtube` → `ct=youtube`
 - No tag, or an unknown one → `ct=website` (unchanged)
 
-`assets/studio.js` (section 1) does this at page load, keeps the source in `sessionStorage` so game pages opened from the hub keep the same token, and adds `pt`/`ct` to the developer-page links. When a source tag is present the hub also shows a "From the videos" strip above the hero (Fallwise first, then One Job, Over Easy, Lighthouse Keeper). To change those four games or which one comes first, edit the `picks` list in section 5. Nothing here needs `scripts/build.py`.
+`assets/studio.js` (section 1) does this at page load, keeps the source in `sessionStorage` so game pages opened from the hub keep the same token, and adds `pt`/`ct` to the developer-page links. When a source tag is present the hub also shows a "From the videos" strip above the hero (One Job, Over Easy, Lighthouse Keeper, Escape the Manor, Fallwise; Fallwise goes first once 2.0 is on sale). To change those games or which one comes first, edit the `picks` list in section 5. Nothing here needs `scripts/build.py`.
 
 ## Game statuses in `data/games.json`
 

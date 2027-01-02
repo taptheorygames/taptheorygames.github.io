@@ -11,8 +11,8 @@
 
   /* ---- 1. Which of our own channels someone came from ----
      /?src=instagram|tiktok|youtube changes the App Store campaign on every store link
-     (ct=instagram-web and so on). Everyone else keeps ct=website. Kept for this tab only. */
-  var CT = { instagram: "instagram-web", tiktok: "tiktok-web", youtube: "youtube-web" };
+     (ct=instagram and so on). Everyone else keeps ct=website. Kept for this tab only. */
+  var CT = { instagram: "instagram", tiktok: "tiktok", youtube: "youtube" };
   var src = null;
   try {
     var q = (new URLSearchParams(location.search).get("src") || "").toLowerCase();
@@ -96,7 +96,7 @@
   /* ---- 5. The deck ---- */
   var data = $("#games"), deck = $("#deck");
   if (data && deck) (function () {
-    var all = JSON.parse(data.textContent), picks = ["fallwise", "one-job", "over-easy", "lighthouse-keeper"];
+    var all = JSON.parse(data.textContent), picks = ["one-job", "over-easy", "lighthouse-keeper", "escape-the-manor", "fallwise"];
     if (src) {
       all.sort(function (a, b) { var x = picks.indexOf(a.slug), y = picks.indexOf(b.slug); return (x < 0 ? 9 : x) - (y < 0 ? 9 : y); });
       begin(picks.map(function (s) { return all.filter(function (g) { return g.slug === s; })[0]; }).filter(Boolean));
@@ -225,7 +225,10 @@
         var li = make("li"), a = make("a"), i = make("img");
         a.href = storeUrl(g.store); a.target = "_blank"; a.rel = "noopener"; a.setAttribute("aria-label", g.name + " on the App Store");
         i.src = g.icon; i.alt = ""; i.width = i.height = 60;
-        a.appendChild(i); a.appendChild(make("span", "", g.name)); li.appendChild(a); ul.appendChild(li);
+        /* phones show the name up to the colon; the label above always has all of it */
+        var cut = g.name.indexOf(":"), label = make("span", "", cut < 0 ? g.name : g.name.slice(0, cut));
+        if (cut > 0) label.appendChild(make("b", "", g.name.slice(cut)));
+        a.appendChild(i); a.appendChild(label); li.appendChild(a); ul.appendChild(li);
       });
       w.appendChild(ul); s.appendChild(w); var m = $("#main-content"); m.insertBefore(s, m.firstChild);
     }

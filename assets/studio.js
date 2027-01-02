@@ -96,7 +96,7 @@
   /* ---- 5. The deck ---- */
   var data = $("#games"), deck = $("#deck");
   if (data && deck) (function () {
-    var all = JSON.parse(data.textContent), picks = ["one-job", "fallwise", "over-easy", "lighthouse-keeper"];
+    var all = JSON.parse(data.textContent), picks = ["fallwise", "one-job", "over-easy", "lighthouse-keeper"];
     if (src) {
       all.sort(function (a, b) { var x = picks.indexOf(a.slug), y = picks.indexOf(b.slug); return (x < 0 ? 9 : x) - (y < 0 ? 9 : y); });
       begin(picks.map(function (s) { return all.filter(function (g) { return g.slug === s; })[0]; }).filter(Boolean));
